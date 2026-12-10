@@ -1,0 +1,64 @@
+name: Pages
+
+# Builds the app for GitHub Pages (served under /transcript-auditor/).
+# - pull_request: build + base-path e2e only. Nothing is deployed from a PR.
+# - push to main and manual runs on main: build, then deploy.
+# Deploying needs GitHub Pages enabled for the repository (Settings > Pages > Source: GitHub Actions).
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  BASE_PATH: /transcript-auditor/
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build (base path ${{ env.BASE_PATH }})
+        run: npm run build
+      - name: Check the build is rooted at the base path
+        run: |
+          grep -q 'src="${{ env.BASE_PATH }}assets/' dist/index.html
+          if grep -oE '(src|href)="/[^"]*"' dist/index.html | grep -v '"${{ env.BASE_PATH }}'; then
+            echo "index.html has root-absolute URLs outside the base path"; exit 1
+          fi
+          echo "Largest files:"; find dist -type f -printf '%s %p\n' | sort -rn | head -3
+          du -sh dist
+      - name: E2E under the base path
+        run: |
+          npx playwright install --with-deps chromium
+          E2E_BASE_PATH=${{ env.BASE_PATH }} npm run e2e
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    # Never from a pull request: only a push to main, or a manual run on main.
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

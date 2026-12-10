@@ -1,0 +1,297 @@
+{
+  "note": "Whisper WER, measured. Normalization: eval/wer/wer.ts header. Edited (non-verbatim) references make WER an upper bound.",
+  "measuredAt": "2026-12-10T06:50:01.579Z",
+  "items": [
+    {
+      "id": "en-obama-nye-everglades",
+      "runPrefix": "obama",
+      "title": "President Obama & Bill Nye Talk Earth Day in the Everglades",
+      "lang": "en",
+      "date": "2015-04-24",
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/President_Obama_%26_Bill_Nye_Talk_Earth_Day_in_the_Everglades.webm",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:President_Obama_%26_Bill_Nye_Talk_Earth_Day_in_the_Everglades.webm",
+        "licence": "Public domain (PD-USGov-POTUS, per the Commons file page)",
+        "attribution": "The Obama White House, via Wikimedia Commons",
+        "howFetched": "Whole file (6:16) downloaded; audio decoded by ffmpeg."
+      },
+      "reference": {
+        "url": "https://commons.wikimedia.org/w/index.php?title=TimedText:President_Obama_%26_Bill_Nye_Talk_Earth_Day_in_the_Everglades.webm.en.srt&action=raw",
+        "kind": "srt",
+        "what": "Commons TimedText English subtitles with speaker labels (imported 2017-01-24, single revision). Speaker labels are stripped.",
+        "licence": "Commons TimedText page (Wikimedia text licence, CC BY-SA); not committed",
+        "verbatim": true
+      },
+      "runs": [
+        {
+          "run": "obama-fp32.json",
+          "model": "onnx-community/whisper-base_timestamped",
+          "dtype": "fp32",
+          "language": "not set (app default)",
+          "audioDurationSec": 376.1,
+          "modelLoadSec": 1.77,
+          "transcribeSec": 27.936,
+          "realTimeFactor": 0.074,
+          "wer": {
+            "primary": {
+              "refWords": 1101,
+              "hypWords": 1061,
+              "substitutions": 34,
+              "deletions": 53,
+              "insertions": 13,
+              "wer": 0.09082652134423251
+            }
+          },
+          "repetitionLoops": []
+        },
+        {
+          "run": "obama-q8.json",
+          "model": "onnx-community/whisper-base_timestamped",
+          "dtype": "q8",
+          "language": "not set (app default)",
+          "audioDurationSec": 376.1,
+          "modelLoadSec": 2.447,
+          "transcribeSec": 52.033,
+          "realTimeFactor": 0.138,
+          "wer": {
+            "primary": {
+              "refWords": 1101,
+              "hypWords": 1050,
+              "substitutions": 44,
+              "deletions": 73,
+              "insertions": 22,
+              "wer": 0.1262488646684832
+            }
+          },
+          "repetitionLoops": []
+        }
+      ]
+    },
+    {
+      "id": "es-moncloa-cmin-2026-12-01",
+      "runPrefix": "cmin",
+      "title": "Rueda de prensa tras el Consejo de Ministros, 1 de diciembre de 2026",
+      "lang": "es",
+      "date": "2026-12-01",
+      "media": {
+        "url": "https://smultimedia.lamoncloa.gob.es/presidencia/smil/videos/smil:20261201-CMIN.smil/playlist.m3u8",
+        "pageUrl": "https://www.lamoncloa.gob.es/consejodeministros/ruedas/Paginas/2026/20261201-transcripcion-rueda-de-prensa-ministros.aspx",
+        "licence": "La Moncloa legal notice: reproduction, modification and distribution authorised, except third-party IP",
+        "attribution": "Origen de los datos: sitio web de lamoncloa.gob.es. Ministerio de la Presidencia. Fecha: 1 de diciembre de 2026.",
+        "howFetched": "Audio only, whole stream (17:29), 480p HLS variant, ffmpeg -vn -ac 1 -ar 16000."
+      },
+      "reference": {
+        "url": "https://www.lamoncloa.gob.es/consejodeministros/ruedas/Paginas/2026/20261201-transcripcion-rueda-de-prensa-ministros.aspx",
+        "kind": "moncloa-html",
+        "what": "Official transcript, marked \"Transcripción editada por la Secretaría de Estado de Comunicación\". Turn labels stripped.",
+        "licence": "La Moncloa legal notice (as above); not committed (it names journalists)",
+        "verbatim": false,
+        "start": "Elma Saiz.",
+        "end": "(Transcripción editada"
+      },
+      "secondary": {
+        "url": "https://www.lamoncloa.gob.es/multimedia/videos/consejoministros/Documents/2026/20261201-CMIN.vtt",
+        "kind": "srt",
+        "what": "Official subtitle file published with the video (SRT syntax despite the .vtt name). How it was produced is not stated.",
+        "licence": "La Moncloa legal notice (as above); not committed",
+        "verbatim": false
+      },
+      "runs": [
+        {
+          "run": "cmin-fp32-default.json",
+          "model": "onnx-community/whisper-base_timestamped",
+          "dtype": "fp32",
+          "language": "not set (app default)",
+          "audioDurationSec": 1049.1,
+          "modelLoadSec": 1.592,
+          "transcribeSec": 99.011,
+          "realTimeFactor": 0.094,
+          "wer": {
+            "primary": {
+              "refWords": 2690,
+              "hypWords": 2976,
+              "substitutions": 2258,
+              "deletions": 14,
+              "insertions": 300,
+              "wer": 0.9561338289962825
+            },
+            "secondary": {
+              "refWords": 2692,
+              "hypWords": 2976,
+              "substitutions": 2261,
+              "deletions": 14,
+              "insertions": 298,
+              "wer": 0.9557949479940565
+            }
+          },
+          "repetitionLoops": []
+        },
+        {
+          "run": "cmin-fp32-es.json",
+          "model": "onnx-community/whisper-base_timestamped",
+          "dtype": "fp32",
+          "language": "es",
+          "audioDurationSec": 1049.1,
+          "modelLoadSec": 1.639,
+          "transcribeSec": 151.032,
+          "realTimeFactor": 0.144,
+          "wer": {
+            "primary": {
+              "refWords": 2690,
+              "hypWords": 3243,
+              "substitutions": 184,
+              "deletions": 57,
+              "insertions": 610,
+              "wer": 0.31635687732342005
+            },
+            "secondary": {
+              "refWords": 2692,
+              "hypWords": 3243,
+              "substitutions": 185,
+              "deletions": 63,
+              "insertions": 614,
+              "wer": 0.3202080237741456
+            }
+          },
+          "repetitionLoops": [
+            {
+              "timestamp": [
+                544,
+                547.52
+              ],
+              "words": 454
+            }
+          ],
+          "werExcludingLoops_diagnosticOnly": {
+            "primary": {
+              "refWords": 2690,
+              "hypWords": 2789,
+              "substitutions": 184,
+              "deletions": 57,
+              "insertions": 156,
+              "wer": 0.14758364312267658
+            },
+            "secondary": {
+              "refWords": 2692,
+              "hypWords": 2789,
+              "substitutions": 185,
+              "deletions": 63,
+              "insertions": 160,
+              "wer": 0.1515601783060921
+            }
+          }
+        },
+        {
+          "run": "cmin-q8-default.json",
+          "model": "onnx-community/whisper-base_timestamped",
+          "dtype": "q8",
+          "language": "not set (app default)",
+          "audioDurationSec": 1049.1,
+          "modelLoadSec": 0.776,
+          "transcribeSec": 181.131,
+          "realTimeFactor": 0.173,
+          "wer": {
+            "primary": {
+              "refWords": 2690,
+              "hypWords": 3129,
+              "substitutions": 2372,
+              "deletions": 7,
+              "insertions": 446,
+              "wer": 1.050185873605948
+            },
+            "secondary": {
+              "refWords": 2692,
+              "hypWords": 3129,
+              "substitutions": 2375,
+              "deletions": 7,
+              "insertions": 444,
+              "wer": 1.049777117384844
+            }
+          },
+          "repetitionLoops": [
+            {
+              "timestamp": [
+                263.44,
+                267.04
+              ],
+              "words": 59
+            }
+          ],
+          "werExcludingLoops_diagnosticOnly": {
+            "primary": {
+              "refWords": 2690,
+              "hypWords": 3070,
+              "substitutions": 2383,
+              "deletions": 6,
+              "insertions": 386,
+              "wer": 1.0315985130111525
+            },
+            "secondary": {
+              "refWords": 2692,
+              "hypWords": 3070,
+              "substitutions": 2386,
+              "deletions": 6,
+              "insertions": 384,
+              "wer": 1.0312035661218424
+            }
+          }
+        },
+        {
+          "run": "cmin-q8-es.json",
+          "model": "onnx-community/whisper-base_timestamped",
+          "dtype": "q8",
+          "language": "es",
+          "audioDurationSec": 1049.1,
+          "modelLoadSec": 0.81,
+          "transcribeSec": 178.328,
+          "realTimeFactor": 0.17,
+          "wer": {
+            "primary": {
+              "refWords": 2690,
+              "hypWords": 2834,
+              "substitutions": 347,
+              "deletions": 284,
+              "insertions": 428,
+              "wer": 0.3936802973977695
+            },
+            "secondary": {
+              "refWords": 2692,
+              "hypWords": 2834,
+              "substitutions": 349,
+              "deletions": 289,
+              "insertions": 431,
+              "wer": 0.39710252600297175
+            }
+          },
+          "repetitionLoops": [
+            {
+              "timestamp": [
+                545,
+                551.54
+              ],
+              "words": 103
+            }
+          ],
+          "werExcludingLoops_diagnosticOnly": {
+            "primary": {
+              "refWords": 2690,
+              "hypWords": 2731,
+              "substitutions": 347,
+              "deletions": 284,
+              "insertions": 325,
+              "wer": 0.3553903345724907
+            },
+            "secondary": {
+              "refWords": 2692,
+              "hypWords": 2731,
+              "substitutions": 349,
+              "deletions": 289,
+              "insertions": 328,
+              "wer": 0.3588410104011887
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

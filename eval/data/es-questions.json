@@ -1,0 +1,93 @@
+{
+  "transcript": "es-meeting.json",
+  "questions": [
+    {
+      "id": "es-01",
+      "question": "¿Qué porcentaje de las tareas del backend se ha terminado?",
+      "answerable": true,
+      "goldIds": [
+        "S-003"
+      ]
+    },
+    {
+      "id": "es-02",
+      "question": "¿Cuándo se entrega el módulo de pagos?",
+      "answerable": true,
+      "goldIds": [
+        "S-004"
+      ]
+    },
+    {
+      "id": "es-03",
+      "question": "¿Qué causó los retrasos?",
+      "answerable": true,
+      "goldIds": [
+        "S-006"
+      ]
+    },
+    {
+      "id": "es-04",
+      "question": "¿Cuánto dinero se ha gastado del presupuesto?",
+      "answerable": true,
+      "goldIds": [
+        "S-010"
+      ]
+    },
+    {
+      "id": "es-05",
+      "question": "¿Cuánto dinero queda?",
+      "answerable": true,
+      "goldIds": [
+        "S-011"
+      ]
+    },
+    {
+      "id": "es-06",
+      "question": "¿A quién propone Pablo para las pruebas?",
+      "answerable": true,
+      "goldIds": [
+        "S-014"
+      ]
+    },
+    {
+      "id": "es-07",
+      "question": "¿Cuándo es el lanzamiento?",
+      "answerable": true,
+      "goldIds": [
+        "S-017"
+      ]
+    },
+    {
+      "id": "es-08",
+      "question": "¿Cuándo es la próxima reunión?",
+      "answerable": true,
+      "goldIds": [
+        "S-019"
+      ]
+    },
+    {
+      "id": "es-09",
+      "question": "¿Cuántos empleados tiene la empresa?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "es-10",
+      "question": "¿Quién es el cliente del proyecto?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "es-11",
+      "question": "¿Dónde se celebra la reunión?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "es-12",
+      "question": "¿Qué tecnología se usa en el frontend?",
+      "answerable": false,
+      "goldIds": []
+    }
+  ]
+}

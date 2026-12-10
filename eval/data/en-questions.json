@@ -1,0 +1,184 @@
+{
+  "transcript": "en-job-interview.json",
+  "questions": [
+    {
+      "id": "en-01",
+      "question": "What position is the interview for?",
+      "answerable": true,
+      "goldIds": [
+        "S-001"
+      ]
+    },
+    {
+      "id": "en-02",
+      "question": "Where does Sam currently work?",
+      "answerable": true,
+      "goldIds": [
+        "S-004"
+      ]
+    },
+    {
+      "id": "en-03",
+      "question": "How many years has Sam worked at Brightside?",
+      "answerable": true,
+      "goldIds": [
+        "S-004"
+      ]
+    },
+    {
+      "id": "en-04",
+      "question": "Which language is the payments service written in?",
+      "answerable": true,
+      "goldIds": [
+        "S-006"
+      ]
+    },
+    {
+      "id": "en-05",
+      "question": "How many engineers does Sam lead?",
+      "answerable": true,
+      "goldIds": [
+        "S-006"
+      ]
+    },
+    {
+      "id": "en-06",
+      "question": "What was the checkout latency after the redesign?",
+      "answerable": true,
+      "goldIds": [
+        "S-008"
+      ]
+    },
+    {
+      "id": "en-07",
+      "question": "What did Sam move session data to?",
+      "answerable": true,
+      "goldIds": [
+        "S-010"
+      ]
+    },
+    {
+      "id": "en-08",
+      "question": "How long did the outage last?",
+      "answerable": true,
+      "goldIds": [
+        "S-012"
+      ]
+    },
+    {
+      "id": "en-09",
+      "question": "What did Sam add to the pipeline after the incident?",
+      "answerable": true,
+      "goldIds": [
+        "S-014"
+      ]
+    },
+    {
+      "id": "en-10",
+      "question": "In which cities does Northwind run warehouses?",
+      "answerable": true,
+      "goldIds": [
+        "S-018"
+      ]
+    },
+    {
+      "id": "en-11",
+      "question": "How many engineers are on the route planning team?",
+      "answerable": true,
+      "goldIds": [
+        "S-019"
+      ]
+    },
+    {
+      "id": "en-12",
+      "question": "How long has Sam used PostgreSQL?",
+      "answerable": true,
+      "goldIds": [
+        "S-022"
+      ]
+    },
+    {
+      "id": "en-13",
+      "question": "How many junior engineers has Sam mentored?",
+      "answerable": true,
+      "goldIds": [
+        "S-026"
+      ]
+    },
+    {
+      "id": "en-14",
+      "question": "Does Sam's salary expectation fit the range for the role?",
+      "answerable": true,
+      "goldIds": [
+        "S-028",
+        "S-029"
+      ]
+    },
+    {
+      "id": "en-15",
+      "question": "How many days a week is the office requirement?",
+      "answerable": true,
+      "goldIds": [
+        "S-031"
+      ]
+    },
+    {
+      "id": "en-16",
+      "question": "How often is the on-call rotation?",
+      "answerable": true,
+      "goldIds": [
+        "S-037"
+      ]
+    },
+    {
+      "id": "en-17",
+      "question": "When could Sam start?",
+      "answerable": true,
+      "goldIds": [
+        "S-034"
+      ]
+    },
+    {
+      "id": "en-18",
+      "question": "What is Sam's current salary?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "en-19",
+      "question": "Which university did Sam attend?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "en-20",
+      "question": "What code editor does Sam prefer?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "en-21",
+      "question": "How many other candidates were interviewed?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "en-22",
+      "question": "Does Northwind offer stock options?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "en-23",
+      "question": "What is the name of Dana's manager?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "en-24",
+      "question": "How many days of paid holiday come with the role?",
+      "answerable": false,
+      "goldIds": []
+    }
+  ]
+}

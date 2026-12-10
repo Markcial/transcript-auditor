@@ -1,0 +1,4230 @@
+{
+ "_source": {
+  "title": "Crew-9 Crew News Conference (26 Jul 2024)",
+  "credit": "Credit: NASA",
+  "item": "https://images.nasa.gov/details/jsc2024m000139_Crew-9_Crew_News_Conference",
+  "media": "https://images-assets.nasa.gov/video/jsc2024m000139_Crew-9_Crew_News_Conference/jsc2024m000139_Crew-9_Crew_News_Conference~mobile.mp4",
+  "note": "No endorsement implied. NASA captions not used.",
+  "transcript": "Unreviewed Whisper output (onnx-community/whisper-base_timestamped, fp32, CPU), made with eval/whisper/transcribe.ts on 2026-12-10. May contain recognition errors."
+ },
+ "id": "nasa-crew9",
+ "kind": "video",
+ "language": "en",
+ "durationSec": 1608.32,
+ "normalizationVersion": "1",
+ "segments": [
+  {
+   "id": "S-001",
+   "locator": {
+    "kind": "time",
+    "startSec": 0,
+    "endSec": 27
+   },
+   "speaker": null,
+   "text": "Music.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-002",
+   "locator": {
+    "kind": "time",
+    "startSec": 27,
+    "endSec": 34
+   },
+   "speaker": null,
+   "text": ".",
+   "source": "whisper"
+  },
+  {
+   "id": "S-003",
+   "locator": {
+    "kind": "time",
+    "startSec": 34,
+    "endSec": 40
+   },
+   "speaker": null,
+   "text": ".",
+   "source": "whisper"
+  },
+  {
+   "id": "S-004",
+   "locator": {
+    "kind": "time",
+    "startSec": 40,
+    "endSec": 52.36
+   },
+   "speaker": null,
+   "text": ". Good afternoon and welcome to NASA's Johnson Space Center for our crew 9 crew news conference",
+   "source": "whisper"
+  },
+  {
+   "id": "S-005",
+   "locator": {
+    "kind": "time",
+    "startSec": 52.36,
+    "endSec": 53.36
+   },
+   "speaker": null,
+   "text": "today.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-006",
+   "locator": {
+    "kind": "time",
+    "startSec": 53.36,
+    "endSec": 59
+   },
+   "speaker": null,
+   "text": "I am joined in studio by our crew 9 crew going down the line we have crew 9 commander Zina",
+   "source": "whisper"
+  },
+  {
+   "id": "S-007",
+   "locator": {
+    "kind": "time",
+    "startSec": 59,
+    "endSec": 66.04
+   },
+   "speaker": null,
+   "text": "Cardman, crew 9 pilot Nick Hague and crew nine mission specialist Stephanie Wilson and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-008",
+   "locator": {
+    "kind": "time",
+    "startSec": 66.04,
+    "endSec": 72.12
+   },
+   "speaker": null,
+   "text": "Alexander Gorbanov. We'll be taking questions from here in the room and on our",
+   "source": "whisper"
+  },
+  {
+   "id": "S-009",
+   "locator": {
+    "kind": "time",
+    "startSec": 72.12,
+    "endSec": 75.12
+   },
+   "speaker": null,
+   "text": "phone bridge but before we kick it off we'll start with opening remarks from",
+   "source": "whisper"
+  },
+  {
+   "id": "S-010",
+   "locator": {
+    "kind": "time",
+    "startSec": 75.12,
+    "endSec": 80.04
+   },
+   "speaker": null,
+   "text": "Zina. Go ahead. Thank you so much. Hello welcome. I'm so grateful to see",
+   "source": "whisper"
+  },
+  {
+   "id": "S-011",
+   "locator": {
+    "kind": "time",
+    "startSec": 80.04,
+    "endSec": 84.52
+   },
+   "speaker": null,
+   "text": "everyone here present in the room with us and also welcome to those tuning in",
+   "source": "whisper"
+  },
+  {
+   "id": "S-012",
+   "locator": {
+    "kind": "time",
+    "startSec": 84.52,
+    "endSec": 85.4
+   },
+   "speaker": null,
+   "text": "online. I am absolutely honored to be here with us and also welcome to those tuning in online.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-013",
+   "locator": {
+    "kind": "time",
+    "startSec": 85.4,
+    "endSec": 90.72
+   },
+   "speaker": null,
+   "text": "I am absolutely honored to be here with my crewmates who have been an incredible team, Nick, Stephanie,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-014",
+   "locator": {
+    "kind": "time",
+    "startSec": 90.72,
+    "endSec": 91.72
+   },
+   "speaker": null,
+   "text": "and Alex.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-015",
+   "locator": {
+    "kind": "time",
+    "startSec": 91.72,
+    "endSec": 93.92
+   },
+   "speaker": null,
+   "text": "They have shown so much technical excellence.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-016",
+   "locator": {
+    "kind": "time",
+    "startSec": 93.92,
+    "endSec": 98.76
+   },
+   "speaker": null,
+   "text": "They are also deeply kind and incredible teammates who have been really fun to work with,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-017",
+   "locator": {
+    "kind": "time",
+    "startSec": 98.76,
+    "endSec": 101.24
+   },
+   "speaker": null,
+   "text": "which has just made this a dream assignment for me.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-018",
+   "locator": {
+    "kind": "time",
+    "startSec": 101.24,
+    "endSec": 104.64
+   },
+   "speaker": null,
+   "text": "We're also just a part of the Expedition 72 crew.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-019",
+   "locator": {
+    "kind": "time",
+    "startSec": 104.64,
+    "endSec": 105.76
+   },
+   "speaker": null,
+   "text": "So our colleagues,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-020",
+   "locator": {
+    "kind": "time",
+    "startSec": 105.76,
+    "endSec": 110.96
+   },
+   "speaker": null,
+   "text": "Alexa, Yvonne and Don Pettit will be launching on a Soyuz in September. We're very thrilled",
+   "source": "whisper"
+  },
+  {
+   "id": "S-021",
+   "locator": {
+    "kind": "time",
+    "startSec": 110.96,
+    "endSec": 114.88
+   },
+   "speaker": null,
+   "text": "to be getting to work on the International Space Station yesterday, actually marked the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-022",
+   "locator": {
+    "kind": "time",
+    "startSec": 114.88,
+    "endSec": 120.56
+   },
+   "speaker": null,
+   "text": "end of a roughly 18-month training flow for us. And so right now we are excited and focused",
+   "source": "whisper"
+  },
+  {
+   "id": "S-023",
+   "locator": {
+    "kind": "time",
+    "startSec": 120.56,
+    "endSec": 125.76
+   },
+   "speaker": null,
+   "text": "as we turn towards this pre-launch phase of our mission. We're very excited to be here and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-024",
+   "locator": {
+    "kind": "time",
+    "startSec": 125.76,
+    "endSec": 132.24
+   },
+   "speaker": null,
+   "text": "looking forward to your questions. All right, well we will start with our first question here in the room.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-025",
+   "locator": {
+    "kind": "time",
+    "startSec": 136.96,
+    "endSec": 140.64
+   },
+   "speaker": null,
+   "text": "Hi, we'll Robinson Smith with Space Flight now. Thank you so much for taking the time to",
+   "source": "whisper"
+  },
+  {
+   "id": "S-026",
+   "locator": {
+    "kind": "time",
+    "startSec": 140.64,
+    "endSec": 145.12
+   },
+   "speaker": null,
+   "text": "join us and talk with us today. I wonder just going down the the row here, obviously, you know, have the opportunity to go into space is a time to bring us and talk with us today. Wonder just going down the row here,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-027",
+   "locator": {
+    "kind": "time",
+    "startSec": 145.12,
+    "endSec": 146.72
+   },
+   "speaker": null,
+   "text": "obviously, you know, having the opportunity",
+   "source": "whisper"
+  },
+  {
+   "id": "S-028",
+   "locator": {
+    "kind": "time",
+    "startSec": 146.72,
+    "endSec": 148.92
+   },
+   "speaker": null,
+   "text": "to go into space is a time to bring some special",
+   "source": "whisper"
+  },
+  {
+   "id": "S-029",
+   "locator": {
+    "kind": "time",
+    "startSec": 148.92,
+    "endSec": 150.2
+   },
+   "speaker": null,
+   "text": "mementos with you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-030",
+   "locator": {
+    "kind": "time",
+    "startSec": 150.2,
+    "endSec": 152.96
+   },
+   "speaker": null,
+   "text": "Wonder what things you're looking for to taking with you",
+   "source": "whisper"
+  },
+  {
+   "id": "S-031",
+   "locator": {
+    "kind": "time",
+    "startSec": 152.96,
+    "endSec": 155.6
+   },
+   "speaker": null,
+   "text": "and why you happen to choose those as special things.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-032",
+   "locator": {
+    "kind": "time",
+    "startSec": 155.6,
+    "endSec": 156.44
+   },
+   "speaker": null,
+   "text": "Thanks.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-033",
+   "locator": {
+    "kind": "time",
+    "startSec": 157.52,
+    "endSec": 160.2
+   },
+   "speaker": null,
+   "text": "We have a few personal items packed.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-034",
+   "locator": {
+    "kind": "time",
+    "startSec": 160.2,
+    "endSec": 163.32
+   },
+   "speaker": null,
+   "text": "Of course for me, one big item is photographs,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-035",
+   "locator": {
+    "kind": "time",
+    "startSec": 163.32,
+    "endSec": 165
+   },
+   "speaker": null,
+   "text": "memories from home,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-036",
+   "locator": {
+    "kind": "time",
+    "startSec": 165,
+    "endSec": 168
+   },
+   "speaker": null,
+   "text": "taking with me people who are deeply meaningful to me,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-037",
+   "locator": {
+    "kind": "time",
+    "startSec": 168,
+    "endSec": 171
+   },
+   "speaker": null,
+   "text": "family, friends, those who have supported us.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-038",
+   "locator": {
+    "kind": "time",
+    "startSec": 171,
+    "endSec": 174
+   },
+   "speaker": null,
+   "text": "I'm also taking things for our ground support teams,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-039",
+   "locator": {
+    "kind": "time",
+    "startSec": 174,
+    "endSec": 177
+   },
+   "speaker": null,
+   "text": "the instructors who have trained us, prepared us for our mission,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-040",
+   "locator": {
+    "kind": "time",
+    "startSec": 177,
+    "endSec": 180
+   },
+   "speaker": null,
+   "text": "and the people who really make human space flight happen on the ground.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-041",
+   "locator": {
+    "kind": "time",
+    "startSec": 180,
+    "endSec": 182
+   },
+   "speaker": null,
+   "text": "And so having a piece of them with us in orbit",
+   "source": "whisper"
+  },
+  {
+   "id": "S-042",
+   "locator": {
+    "kind": "time",
+    "startSec": 182,
+    "endSec": 185.92
+   },
+   "speaker": null,
+   "text": "is really special, a great opportunity.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-043",
+   "locator": {
+    "kind": "time",
+    "startSec": 189.08,
+    "endSec": 191.84
+   },
+   "speaker": null,
+   "text": "Yeah, one thing I'm taking different than last time is something that didn't exist last time,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-044",
+   "locator": {
+    "kind": "time",
+    "startSec": 191.84,
+    "endSec": 193.72
+   },
+   "speaker": null,
+   "text": "a Space Force flag.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-045",
+   "locator": {
+    "kind": "time",
+    "startSec": 193.72,
+    "endSec": 195.88
+   },
+   "speaker": null,
+   "text": "As an active duty Space Force officer,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-046",
+   "locator": {
+    "kind": "time",
+    "startSec": 195.88,
+    "endSec": 198.72
+   },
+   "speaker": null,
+   "text": "it's a privilege to be able to represent all the guardians",
+   "source": "whisper"
+  },
+  {
+   "id": "S-047",
+   "locator": {
+    "kind": "time",
+    "startSec": 198.72,
+    "endSec": 201.48
+   },
+   "speaker": null,
+   "text": "that help support human space flight",
+   "source": "whisper"
+  },
+  {
+   "id": "S-048",
+   "locator": {
+    "kind": "time",
+    "startSec": 201.48,
+    "endSec": 204.36
+   },
+   "speaker": null,
+   "text": "as they watch the skies and the cosmos",
+   "source": "whisper"
+  },
+  {
+   "id": "S-049",
+   "locator": {
+    "kind": "time",
+    "startSec": 204.36,
+    "endSec": 205.92
+   },
+   "speaker": null,
+   "text": "that surrounds the earth keeping us safe",
+   "source": "whisper"
+  },
+  {
+   "id": "S-050",
+   "locator": {
+    "kind": "time",
+    "startSec": 205.92,
+    "endSec": 211.92
+   },
+   "speaker": null,
+   "text": "every day. So that's one of the things I'm taking along. And similarly for me it's important to be",
+   "source": "whisper"
+  },
+  {
+   "id": "S-051",
+   "locator": {
+    "kind": "time",
+    "startSec": 211.92,
+    "endSec": 217.2
+   },
+   "speaker": null,
+   "text": "able to share this opportunity in the moment with family and friends and so I am also taking",
+   "source": "whisper"
+  },
+  {
+   "id": "S-052",
+   "locator": {
+    "kind": "time",
+    "startSec": 217.2,
+    "endSec": 223.04
+   },
+   "speaker": null,
+   "text": "personal photographs of family and friends to be reminded of them and to stay connected with them",
+   "source": "whisper"
+  },
+  {
+   "id": "S-053",
+   "locator": {
+    "kind": "time",
+    "startSec": 223.04,
+    "endSec": 227.4
+   },
+   "speaker": null,
+   "text": "and also to help me to tell the story of the mission",
+   "source": "whisper"
+  },
+  {
+   "id": "S-054",
+   "locator": {
+    "kind": "time",
+    "startSec": 227.4,
+    "endSec": 230.4
+   },
+   "speaker": null,
+   "text": "once it's all complete and when we return home.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-055",
+   "locator": {
+    "kind": "time",
+    "startSec": 242.8,
+    "endSec": 249.24
+   },
+   "speaker": null,
+   "text": "I will also be taking photographs of my family and my friends and there are also some other",
+   "source": "whisper"
+  },
+  {
+   "id": "S-056",
+   "locator": {
+    "kind": "time",
+    "startSec": 249.24,
+    "endSec": 254
+   },
+   "speaker": null,
+   "text": "items which are very important for me and which represent different milestones of my",
+   "source": "whisper"
+  },
+  {
+   "id": "S-057",
+   "locator": {
+    "kind": "time",
+    "startSec": 254,
+    "endSec": 255
+   },
+   "speaker": null,
+   "text": "life.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-058",
+   "locator": {
+    "kind": "time",
+    "startSec": 255,
+    "endSec": 267.6
+   },
+   "speaker": null,
+   "text": "For example, for example, the patch of our class, that's 2018 class.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-059",
+   "locator": {
+    "kind": "time",
+    "startSec": 267.6,
+    "endSec": 272.2
+   },
+   "speaker": null,
+   "text": "And also, Flag Institute, which I finished in 2014,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-060",
+   "locator": {
+    "kind": "time",
+    "startSec": 272.2,
+    "endSec": 276.4
+   },
+   "speaker": null,
+   "text": "with the last year Institute will be 95 years of worth of data.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-061",
+   "locator": {
+    "kind": "time",
+    "startSec": 276.4,
+    "endSec": 284
+   },
+   "speaker": null,
+   "text": "And also, the flag of the high education institution that I graduated from in 2014,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-062",
+   "locator": {
+    "kind": "time",
+    "startSec": 284,
+    "endSec": 286.5
+   },
+   "speaker": null,
+   "text": "and next year it will be the 95th anniversary",
+   "source": "whisper"
+  },
+  {
+   "id": "S-063",
+   "locator": {
+    "kind": "time",
+    "startSec": 286.5,
+    "endSec": 288.5
+   },
+   "speaker": null,
+   "text": "of this institution.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-064",
+   "locator": {
+    "kind": "time",
+    "startSec": 288.5,
+    "endSec": 292.04
+   },
+   "speaker": null,
+   "text": "Okay, we'll take another question from here in the room.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-065",
+   "locator": {
+    "kind": "time",
+    "startSec": 292.04,
+    "endSec": 293.04
+   },
+   "speaker": null,
+   "text": "Go ahead.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-066",
+   "locator": {
+    "kind": "time",
+    "startSec": 293.04,
+    "endSec": 297.64
+   },
+   "speaker": null,
+   "text": "Thank you Mark Corov from Maybeation Weekend Space Technology.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-067",
+   "locator": {
+    "kind": "time",
+    "startSec": 297.64,
+    "endSec": 304.4
+   },
+   "speaker": null,
+   "text": "My question is looking forward to some of the activities you'll be doing and particularly",
+   "source": "whisper"
+  },
+  {
+   "id": "S-068",
+   "locator": {
+    "kind": "time",
+    "startSec": 304.4,
+    "endSec": 307.2
+   },
+   "speaker": null,
+   "text": "interested in maybe the kinds of space walks",
+   "source": "whisper"
+  },
+  {
+   "id": "S-069",
+   "locator": {
+    "kind": "time",
+    "startSec": 307.2,
+    "endSec": 312.4
+   },
+   "speaker": null,
+   "text": "and the activities that you're prepared for during your months",
+   "source": "whisper"
+  },
+  {
+   "id": "S-070",
+   "locator": {
+    "kind": "time",
+    "startSec": 312.4,
+    "endSec": 314.7
+   },
+   "speaker": null,
+   "text": "on the station.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-071",
+   "locator": {
+    "kind": "time",
+    "startSec": 314.7,
+    "endSec": 317.7
+   },
+   "speaker": null,
+   "text": "We have a mission that is jam-packed full of science.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-072",
+   "locator": {
+    "kind": "time",
+    "startSec": 317.7,
+    "endSec": 320.7
+   },
+   "speaker": null,
+   "text": "Of course, the International Space Station is an orbiting laboratory.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-073",
+   "locator": {
+    "kind": "time",
+    "startSec": 320.7,
+    "endSec": 323.4
+   },
+   "speaker": null,
+   "text": "This is one of the most important things that we do.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-074",
+   "locator": {
+    "kind": "time",
+    "startSec": 323.4,
+    "endSec": 327.9
+   },
+   "speaker": null,
+   "text": "And so for me coming from a scientific background, I'm actually very much looking forward",
+   "source": "whisper"
+  },
+  {
+   "id": "S-075",
+   "locator": {
+    "kind": "time",
+    "startSec": 327.9,
+    "endSec": 334.32
+   },
+   "speaker": null,
+   "text": "to doing research that's very interdisciplinary, very integrated, and is at varying levels",
+   "source": "whisper"
+  },
+  {
+   "id": "S-076",
+   "locator": {
+    "kind": "time",
+    "startSec": 334.32,
+    "endSec": 336.04
+   },
+   "speaker": null,
+   "text": "of technological readiness.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-077",
+   "locator": {
+    "kind": "time",
+    "startSec": 336.04,
+    "endSec": 338
+   },
+   "speaker": null,
+   "text": "Some of it is very fundamental research.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-078",
+   "locator": {
+    "kind": "time",
+    "startSec": 338,
+    "endSec": 341
+   },
+   "speaker": null,
+   "text": "Some of it is more of a technology demonstration.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-079",
+   "locator": {
+    "kind": "time",
+    "startSec": 341,
+    "endSec": 345.5
+   },
+   "speaker": null,
+   "text": "A lot of the science that we'll be doing is actually research on ourselves as human bodies,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-080",
+   "locator": {
+    "kind": "time",
+    "startSec": 345.5,
+    "endSec": 351.04
+   },
+   "speaker": null,
+   "text": "the way that we respond to the spaceflight environment is incredibly interesting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-081",
+   "locator": {
+    "kind": "time",
+    "startSec": 351.04,
+    "endSec": 356.84
+   },
+   "speaker": null,
+   "text": "We're still looking to understand that as we move farther and farther beyond low-wurth orbit.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-082",
+   "locator": {
+    "kind": "time",
+    "startSec": 356.84,
+    "endSec": 361.84
+   },
+   "speaker": null,
+   "text": "And some of the effects that we experience, things like effects on our vascular system,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-083",
+   "locator": {
+    "kind": "time",
+    "startSec": 361.84,
+    "endSec": 367.64
+   },
+   "speaker": null,
+   "text": "on our genetics, are very similar to aging populations",
+   "source": "whisper"
+  },
+  {
+   "id": "S-084",
+   "locator": {
+    "kind": "time",
+    "startSec": 367.64,
+    "endSec": 371.56
+   },
+   "speaker": null,
+   "text": "and immunocompromised populations on Earth and a lot of the research that we will be doing",
+   "source": "whisper"
+  },
+  {
+   "id": "S-085",
+   "locator": {
+    "kind": "time",
+    "startSec": 371.56,
+    "endSec": 375.32
+   },
+   "speaker": null,
+   "text": "therefore helps people on the ground.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-086",
+   "locator": {
+    "kind": "time",
+    "startSec": 375.32,
+    "endSec": 380.96
+   },
+   "speaker": null,
+   "text": "Touching on the, you know, the spacewalk aspect and the content of some of the things we're",
+   "source": "whisper"
+  },
+  {
+   "id": "S-087",
+   "locator": {
+    "kind": "time",
+    "startSec": 380.96,
+    "endSec": 390.32
+   },
+   "speaker": null,
+   "text": "going to be doing up there, obviously there's been changes, spaceflight is dynamic and we're prepared to conduct not just what was originally planned for us,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-088",
+   "locator": {
+    "kind": "time",
+    "startSec": 390.32,
+    "endSec": 395.2
+   },
+   "speaker": null,
+   "text": "but we've been spending the last couple weeks coming up to speed on all those things that got",
+   "source": "whisper"
+  },
+  {
+   "id": "S-089",
+   "locator": {
+    "kind": "time",
+    "startSec": 395.2,
+    "endSec": 402.64
+   },
+   "speaker": null,
+   "text": "deferred from the summer. It's a testament to our training team to get us ready and to be ready",
+   "source": "whisper"
+  },
+  {
+   "id": "S-090",
+   "locator": {
+    "kind": "time",
+    "startSec": 402.64,
+    "endSec": 405.88
+   },
+   "speaker": null,
+   "text": "to respond and be flexible for all these things.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-091",
+   "locator": {
+    "kind": "time",
+    "startSec": 405.88,
+    "endSec": 408.92
+   },
+   "speaker": null,
+   "text": "It's also fun to have our chief training officer here",
+   "source": "whisper"
+  },
+  {
+   "id": "S-092",
+   "locator": {
+    "kind": "time",
+    "startSec": 408.92,
+    "endSec": 410.6
+   },
+   "speaker": null,
+   "text": "in the audience.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-093",
+   "locator": {
+    "kind": "time",
+    "startSec": 410.6,
+    "endSec": 413
+   },
+   "speaker": null,
+   "text": "Grant has done a phenomenal job getting us ready.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-094",
+   "locator": {
+    "kind": "time",
+    "startSec": 413,
+    "endSec": 413.84
+   },
+   "speaker": null,
+   "text": "So thank you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-095",
+   "locator": {
+    "kind": "time",
+    "startSec": 415.32,
+    "endSec": 417.92
+   },
+   "speaker": null,
+   "text": "Additionally, we will have cargo vehicles",
+   "source": "whisper"
+  },
+  {
+   "id": "S-096",
+   "locator": {
+    "kind": "time",
+    "startSec": 417.92,
+    "endSec": 420.8
+   },
+   "speaker": null,
+   "text": "that will visit us on the International Space Station.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-097",
+   "locator": {
+    "kind": "time",
+    "startSec": 420.8,
+    "endSec": 423.44
+   },
+   "speaker": null,
+   "text": "We'll have SpaceX 31, which will bring cargo",
+   "source": "whisper"
+  },
+  {
+   "id": "S-098",
+   "locator": {
+    "kind": "time",
+    "startSec": 423.44,
+    "endSec": 431.08
+   },
+   "speaker": null,
+   "text": "to the International Space Station. And additionally, Dream Chaser is also scheduled for 2024. So we'll be working",
+   "source": "whisper"
+  },
+  {
+   "id": "S-099",
+   "locator": {
+    "kind": "time",
+    "startSec": 431.08,
+    "endSec": 437.56
+   },
+   "speaker": null,
+   "text": "with those experiments and those new systems components that will arrive at the International",
+   "source": "whisper"
+  },
+  {
+   "id": "S-100",
+   "locator": {
+    "kind": "time",
+    "startSec": 437.56,
+    "endSec": 440.28
+   },
+   "speaker": null,
+   "text": "Space Station to complete the mission objectives.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-101",
+   "locator": {
+    "kind": "time",
+    "startSec": 440.28,
+    "endSec": 445.84
+   },
+   "speaker": null,
+   "text": "Okay, we have another question here in the room. Gina, go ahead.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-102",
+   "locator": {
+    "kind": "time",
+    "startSec": 445.84,
+    "endSec": 448.08
+   },
+   "speaker": null,
+   "text": "Gina Sonsari, ABC News for Nick.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-103",
+   "locator": {
+    "kind": "time",
+    "startSec": 448.08,
+    "endSec": 452.64
+   },
+   "speaker": null,
+   "text": "I'll, I'm sorry for Nick.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-104",
+   "locator": {
+    "kind": "time",
+    "startSec": 452.64,
+    "endSec": 454.32
+   },
+   "speaker": null,
+   "text": "You talked about the US Space Force.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-105",
+   "locator": {
+    "kind": "time",
+    "startSec": 454.32,
+    "endSec": 459.64
+   },
+   "speaker": null,
+   "text": "Tell me the advantage you have going to the Space Station to expand the US Space Force",
+   "source": "whisper"
+  },
+  {
+   "id": "S-106",
+   "locator": {
+    "kind": "time",
+    "startSec": 459.64,
+    "endSec": 462.6
+   },
+   "speaker": null,
+   "text": "presence and your guardian.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-107",
+   "locator": {
+    "kind": "time",
+    "startSec": 462.6,
+    "endSec": 464.92
+   },
+   "speaker": null,
+   "text": "How does this all play together for you?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-108",
+   "locator": {
+    "kind": "time",
+    "startSec": 464.92,
+    "endSec": 465
+   },
+   "speaker": null,
+   "text": "Yeah, so inside of the astronaut corps, we have, you know, cell... and your guardian, how does this all play together for you?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-109",
+   "locator": {
+    "kind": "time",
+    "startSec": 465,
+    "endSec": 467.68
+   },
+   "speaker": null,
+   "text": "Yeah, so inside of the astronaut corps,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-110",
+   "locator": {
+    "kind": "time",
+    "startSec": 467.68,
+    "endSec": 472.4
+   },
+   "speaker": null,
+   "text": "we have several active duty military members",
+   "source": "whisper"
+  },
+  {
+   "id": "S-111",
+   "locator": {
+    "kind": "time",
+    "startSec": 472.4,
+    "endSec": 474.24
+   },
+   "speaker": null,
+   "text": "that are assigned to work for NASA.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-112",
+   "locator": {
+    "kind": "time",
+    "startSec": 474.24,
+    "endSec": 476.84
+   },
+   "speaker": null,
+   "text": "And that's a, we've got a long history",
+   "source": "whisper"
+  },
+  {
+   "id": "S-113",
+   "locator": {
+    "kind": "time",
+    "startSec": 476.84,
+    "endSec": 478.12
+   },
+   "speaker": null,
+   "text": "of that level of cooperation.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-114",
+   "locator": {
+    "kind": "time",
+    "startSec": 478.12,
+    "endSec": 482.08
+   },
+   "speaker": null,
+   "text": "And so it's great to be able to serve not only in the space",
+   "source": "whisper"
+  },
+  {
+   "id": "S-115",
+   "locator": {
+    "kind": "time",
+    "startSec": 482.08,
+    "endSec": 485
+   },
+   "speaker": null,
+   "text": "force, but also serve my nation as part of the astronaut corps.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-116",
+   "locator": {
+    "kind": "time",
+    "startSec": 486.12,
+    "endSec": 487.8
+   },
+   "speaker": null,
+   "text": "Expanding the, you know,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-117",
+   "locator": {
+    "kind": "time",
+    "startSec": 487.8,
+    "endSec": 491.16
+   },
+   "speaker": null,
+   "text": "what I think the biggest impact of me being on this mission",
+   "source": "whisper"
+  },
+  {
+   "id": "S-118",
+   "locator": {
+    "kind": "time",
+    "startSec": 491.16,
+    "endSec": 494.32
+   },
+   "speaker": null,
+   "text": "as a guardian is gonna be is just raising awareness.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-119",
+   "locator": {
+    "kind": "time",
+    "startSec": 494.32,
+    "endSec": 496.8
+   },
+   "speaker": null,
+   "text": "There are a lot of things that the space force does",
+   "source": "whisper"
+  },
+  {
+   "id": "S-120",
+   "locator": {
+    "kind": "time",
+    "startSec": 496.8,
+    "endSec": 500.56
+   },
+   "speaker": null,
+   "text": "that are instrumental to making human space flight possible,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-121",
+   "locator": {
+    "kind": "time",
+    "startSec": 500.56,
+    "endSec": 503.48
+   },
+   "speaker": null,
+   "text": "whether that's providing us support to launch and land",
+   "source": "whisper"
+  },
+  {
+   "id": "S-122",
+   "locator": {
+    "kind": "time",
+    "startSec": 503.48,
+    "endSec": 510.38
+   },
+   "speaker": null,
+   "text": "or keeping us safe by moving us out of the way or warning us of potential debris. Okay we'll head",
+   "source": "whisper"
+  },
+  {
+   "id": "S-123",
+   "locator": {
+    "kind": "time",
+    "startSec": 510.38,
+    "endSec": 513.84
+   },
+   "speaker": null,
+   "text": "over to our phone bridge now but if there are any additional questions in the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-124",
+   "locator": {
+    "kind": "time",
+    "startSec": 513.84,
+    "endSec": 518.66
+   },
+   "speaker": null,
+   "text": "room please be sure to get our attention. We will start with Robert Perlman",
+   "source": "whisper"
+  },
+  {
+   "id": "S-125",
+   "locator": {
+    "kind": "time",
+    "startSec": 518.66,
+    "endSec": 526.48
+   },
+   "speaker": null,
+   "text": "with Collect Space. Thank you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-126",
+   "locator": {
+    "kind": "time",
+    "startSec": 526.48,
+    "endSec": 530.6
+   },
+   "speaker": null,
+   "text": "Looking at the patches that are representing your mission, the crew nine patches colorful",
+   "source": "whisper"
+  },
+  {
+   "id": "S-127",
+   "locator": {
+    "kind": "time",
+    "startSec": 530.6,
+    "endSec": 531.84
+   },
+   "speaker": null,
+   "text": "and full symbolism.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-128",
+   "locator": {
+    "kind": "time",
+    "startSec": 531.84,
+    "endSec": 537.24
+   },
+   "speaker": null,
+   "text": "And then you look at the exhibition 72 patch and it's almost the most straightforward patch",
+   "source": "whisper"
+  },
+  {
+   "id": "S-129",
+   "locator": {
+    "kind": "time",
+    "startSec": 537.24,
+    "endSec": 540.92
+   },
+   "speaker": null,
+   "text": "since exhibition one.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-130",
+   "locator": {
+    "kind": "time",
+    "startSec": 540.92,
+    "endSec": 546.16
+   },
+   "speaker": null,
+   "text": "Did your crew leave the design of both patches and how does that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-131",
+   "locator": {
+    "kind": "time",
+    "startSec": 547.76,
+    "endSec": 549.12
+   },
+   "speaker": null,
+   "text": "has those two come about?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-132",
+   "locator": {
+    "kind": "time",
+    "startSec": 553.28,
+    "endSec": 559.28
+   },
+   "speaker": null,
+   "text": "The crew nine patch of course was designed with inputs from crew nine. This one was designed by Blake Dumasnell who has done a lot of patches for NASA and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-133",
+   "locator": {
+    "kind": "time",
+    "startSec": 559.28,
+    "endSec": 563.36
+   },
+   "speaker": null,
+   "text": "crew flights in the past. There's a lot of symbolism in every patch.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-134",
+   "locator": {
+    "kind": "time",
+    "startSec": 563.36,
+    "endSec": 566.58
+   },
+   "speaker": null,
+   "text": "So for the crew nine patch we of course have Falcon.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-135",
+   "locator": {
+    "kind": "time",
+    "startSec": 566.58,
+    "endSec": 572.08
+   },
+   "speaker": null,
+   "text": "This is some synergy between a crew 9 and the Falcon 9 rocket on which we will launch.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-136",
+   "locator": {
+    "kind": "time",
+    "startSec": 572.08,
+    "endSec": 574.76
+   },
+   "speaker": null,
+   "text": "Our destination is the International Space Station.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-137",
+   "locator": {
+    "kind": "time",
+    "startSec": 574.76,
+    "endSec": 579.44
+   },
+   "speaker": null,
+   "text": "The constellation in the background is Draco as a nod to our Dragon spacecraft and the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-138",
+   "locator": {
+    "kind": "time",
+    "startSec": 579.44,
+    "endSec": 581.96
+   },
+   "speaker": null,
+   "text": "engines that will take us there.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-139",
+   "locator": {
+    "kind": "time",
+    "startSec": 581.96,
+    "endSec": 583.28
+   },
+   "speaker": null,
+   "text": "The colors are also symbolic.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-140",
+   "locator": {
+    "kind": "time",
+    "startSec": 583.28,
+    "endSec": 585.1
+   },
+   "speaker": null,
+   "text": "The red, yellow, white, and black",
+   "source": "whisper"
+  },
+  {
+   "id": "S-141",
+   "locator": {
+    "kind": "time",
+    "startSec": 585.1,
+    "endSec": 588.04
+   },
+   "speaker": null,
+   "text": "is actually a nod to the maritime signaling flag",
+   "source": "whisper"
+  },
+  {
+   "id": "S-142",
+   "locator": {
+    "kind": "time",
+    "startSec": 588.04,
+    "endSec": 590.16
+   },
+   "speaker": null,
+   "text": "for the number nine fun fact.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-143",
+   "locator": {
+    "kind": "time",
+    "startSec": 590.16,
+    "endSec": 591.64
+   },
+   "speaker": null,
+   "text": "And the purple was serendipitous,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-144",
+   "locator": {
+    "kind": "time",
+    "startSec": 591.64,
+    "endSec": 594.24
+   },
+   "speaker": null,
+   "text": "but we happen to have embraced it deeply.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-145",
+   "locator": {
+    "kind": "time",
+    "startSec": 594.24,
+    "endSec": 596.32
+   },
+   "speaker": null,
+   "text": "The Expedition 72 patch was actually",
+   "source": "whisper"
+  },
+  {
+   "id": "S-146",
+   "locator": {
+    "kind": "time",
+    "startSec": 596.32,
+    "endSec": 600.2
+   },
+   "speaker": null,
+   "text": "led by Don Pettit, who is already in star city",
+   "source": "whisper"
+  },
+  {
+   "id": "S-147",
+   "locator": {
+    "kind": "time",
+    "startSec": 600.2,
+    "endSec": 603.16
+   },
+   "speaker": null,
+   "text": "on his way to the International Space Station in September.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-148",
+   "locator": {
+    "kind": "time",
+    "startSec": 603.16,
+    "endSec": 605.92
+   },
+   "speaker": null,
+   "text": "And it really is a nod to the longstanding history",
+   "source": "whisper"
+  },
+  {
+   "id": "S-149",
+   "locator": {
+    "kind": "time",
+    "startSec": 605.92,
+    "endSec": 608.32
+   },
+   "speaker": null,
+   "text": "of the space station, which has been human occupied",
+   "source": "whisper"
+  },
+  {
+   "id": "S-150",
+   "locator": {
+    "kind": "time",
+    "startSec": 608.32,
+    "endSec": 610.12
+   },
+   "speaker": null,
+   "text": "for more than 20 years now.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-151",
+   "locator": {
+    "kind": "time",
+    "startSec": 610.12,
+    "endSec": 612.4
+   },
+   "speaker": null,
+   "text": "But you'll notice, of course, the space station looks",
+   "source": "whisper"
+  },
+  {
+   "id": "S-152",
+   "locator": {
+    "kind": "time",
+    "startSec": 612.4,
+    "endSec": 614.72
+   },
+   "speaker": null,
+   "text": "quite a bit different than it did in Expedition 1.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-153",
+   "locator": {
+    "kind": "time",
+    "startSec": 614.72,
+    "endSec": 616.76
+   },
+   "speaker": null,
+   "text": "And I'm very grateful to be flying with people",
+   "source": "whisper"
+  },
+  {
+   "id": "S-154",
+   "locator": {
+    "kind": "time",
+    "startSec": 616.76,
+    "endSec": 618.96
+   },
+   "speaker": null,
+   "text": "who actually helped in its construction.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-155",
+   "locator": {
+    "kind": "time",
+    "startSec": 621.56,
+    "endSec": 623.6
+   },
+   "speaker": null,
+   "text": "OK, we'll take our next question on the phone bridge",
+   "source": "whisper"
+  },
+  {
+   "id": "S-156",
+   "locator": {
+    "kind": "time",
+    "startSec": 623.6,
+    "endSec": 627
+   },
+   "speaker": null,
+   "text": "from Bill Harwood with CBS News.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-157",
+   "locator": {
+    "kind": "time",
+    "startSec": 627,
+    "endSec": 632.08
+   },
+   "speaker": null,
+   "text": "Thank you very much. This is a question for Nick, I think.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-158",
+   "locator": {
+    "kind": "time",
+    "startSec": 632.08,
+    "endSec": 638.08
+   },
+   "speaker": null,
+   "text": "Is the only guy there, I know, obviously, who's been through a rocket anomaly.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-159",
+   "locator": {
+    "kind": "time",
+    "startSec": 638.08,
+    "endSec": 642.96
+   },
+   "speaker": null,
+   "text": "How closely have you guys been able to follow the Falcon 9 anomaly investigation and how",
+   "source": "whisper"
+  },
+  {
+   "id": "S-160",
+   "locator": {
+    "kind": "time",
+    "startSec": 642.96,
+    "endSec": 645.58
+   },
+   "speaker": null,
+   "text": "confident are you in your rocket?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-161",
+   "locator": {
+    "kind": "time",
+    "startSec": 645.58,
+    "endSec": 648.18
+   },
+   "speaker": null,
+   "text": "And you thought you had a bit of a appreciate.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-162",
+   "locator": {
+    "kind": "time",
+    "startSec": 648.18,
+    "endSec": 654.92
+   },
+   "speaker": null,
+   "text": "Yeah, I'm extremely confident in the team, the approach that they've taken, the integrated",
+   "source": "whisper"
+  },
+  {
+   "id": "S-163",
+   "locator": {
+    "kind": "time",
+    "startSec": 654.92,
+    "endSec": 660.66
+   },
+   "speaker": null,
+   "text": "approach in which NASA has been incorporated into the response and I'm excited to strap",
+   "source": "whisper"
+  },
+  {
+   "id": "S-164",
+   "locator": {
+    "kind": "time",
+    "startSec": 660.66,
+    "endSec": 664.02
+   },
+   "speaker": null,
+   "text": "on to the rocket when the team decides it's time to go.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-165",
+   "locator": {
+    "kind": "time",
+    "startSec": 664.02,
+    "endSec": 666
+   },
+   "speaker": null,
+   "text": "Yeah, we've been integrated.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-166",
+   "locator": {
+    "kind": "time",
+    "startSec": 666,
+    "endSec": 670
+   },
+   "speaker": null,
+   "text": "We actually were out at SpaceX and Hawthorne training,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-167",
+   "locator": {
+    "kind": "time",
+    "startSec": 670,
+    "endSec": 674
+   },
+   "speaker": null,
+   "text": "and it was the day after the anomaly and from the get-go,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-168",
+   "locator": {
+    "kind": "time",
+    "startSec": 674,
+    "endSec": 678
+   },
+   "speaker": null,
+   "text": "they brought us into the conversation and told us everything that they knew.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-169",
+   "locator": {
+    "kind": "time",
+    "startSec": 678,
+    "endSec": 681
+   },
+   "speaker": null,
+   "text": "So it's been a spectacular response.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-170",
+   "locator": {
+    "kind": "time",
+    "startSec": 681,
+    "endSec": 683
+   },
+   "speaker": null,
+   "text": "Yeah, I completely agree.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-171",
+   "locator": {
+    "kind": "time",
+    "startSec": 683,
+    "endSec": 685.34
+   },
+   "speaker": null,
+   "text": "We've been so grateful for the transparency",
+   "source": "whisper"
+  },
+  {
+   "id": "S-172",
+   "locator": {
+    "kind": "time",
+    "startSec": 685.34,
+    "endSec": 689.2
+   },
+   "speaker": null,
+   "text": "and the collaborative nature of this as we understand",
+   "source": "whisper"
+  },
+  {
+   "id": "S-173",
+   "locator": {
+    "kind": "time",
+    "startSec": 689.2,
+    "endSec": 691.44
+   },
+   "speaker": null,
+   "text": "what happened and how we move forward.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-174",
+   "locator": {
+    "kind": "time",
+    "startSec": 691.44,
+    "endSec": 693.24
+   },
+   "speaker": null,
+   "text": "We are really confident.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-175",
+   "locator": {
+    "kind": "time",
+    "startSec": 693.24,
+    "endSec": 695.2
+   },
+   "speaker": null,
+   "text": "And we will go when the crew is ready,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-176",
+   "locator": {
+    "kind": "time",
+    "startSec": 695.2,
+    "endSec": 697.04
+   },
+   "speaker": null,
+   "text": "when the rocket is ready, the capsule is ready,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-177",
+   "locator": {
+    "kind": "time",
+    "startSec": 697.04,
+    "endSec": 698.72
+   },
+   "speaker": null,
+   "text": "and the space station is ready for us.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-178",
+   "locator": {
+    "kind": "time",
+    "startSec": 700.48,
+    "endSec": 702.16
+   },
+   "speaker": null,
+   "text": "Okay, we'll head back to the phone bridge.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-179",
+   "locator": {
+    "kind": "time",
+    "startSec": 702.16,
+    "endSec": 704.36
+   },
+   "speaker": null,
+   "text": "Our next question is from Elizabeth Howell",
+   "source": "whisper"
+  },
+  {
+   "id": "S-180",
+   "locator": {
+    "kind": "time",
+    "startSec": 704.36,
+    "endSec": 706.08
+   },
+   "speaker": null,
+   "text": "with space.com.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-181",
+   "locator": {
+    "kind": "time",
+    "startSec": 706.08,
+    "endSec": 710.2
+   },
+   "speaker": null,
+   "text": "Thanks everyone for finding the time.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-182",
+   "locator": {
+    "kind": "time",
+    "startSec": 710.2,
+    "endSec": 713.8
+   },
+   "speaker": null,
+   "text": "I was curious if you're going to be doing anything fun for some of the sports events that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-183",
+   "locator": {
+    "kind": "time",
+    "startSec": 713.8,
+    "endSec": 715.28
+   },
+   "speaker": null,
+   "text": "happen, especially in the fall.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-184",
+   "locator": {
+    "kind": "time",
+    "startSec": 715.28,
+    "endSec": 719.48
+   },
+   "speaker": null,
+   "text": "And so I was thinking maybe the world series or if you're staying that long for the Super Bowl.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-185",
+   "locator": {
+    "kind": "time",
+    "startSec": 719.48,
+    "endSec": 723.32
+   },
+   "speaker": null,
+   "text": "What do you, what do you folks want to do?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-186",
+   "locator": {
+    "kind": "time",
+    "startSec": 723.32,
+    "endSec": 726
+   },
+   "speaker": null,
+   "text": "We would love to be involved with any and all of the sports",
+   "source": "whisper"
+  },
+  {
+   "id": "S-187",
+   "locator": {
+    "kind": "time",
+    "startSec": 726,
+    "endSec": 731.2
+   },
+   "speaker": null,
+   "text": "events and there's a wonderful public affairs team at NASA that I'm sure will",
+   "source": "whisper"
+  },
+  {
+   "id": "S-188",
+   "locator": {
+    "kind": "time",
+    "startSec": 731.2,
+    "endSec": 735.48
+   },
+   "speaker": null,
+   "text": "work those events for us and tell us the best ways that we can contribute",
+   "source": "whisper"
+  },
+  {
+   "id": "S-189",
+   "locator": {
+    "kind": "time",
+    "startSec": 735.48,
+    "endSec": 740.88
+   },
+   "speaker": null,
+   "text": "what celebrating sports and wonderful events on earth is a nice way for us to",
+   "source": "whisper"
+  },
+  {
+   "id": "S-190",
+   "locator": {
+    "kind": "time",
+    "startSec": 740.88,
+    "endSec": 744.2
+   },
+   "speaker": null,
+   "text": "stay connected for us to have a little bit of fun aboard the International",
+   "source": "whisper"
+  },
+  {
+   "id": "S-191",
+   "locator": {
+    "kind": "time",
+    "startSec": 744.2,
+    "endSec": 745.32
+   },
+   "speaker": null,
+   "text": "Space Station.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-192",
+   "locator": {
+    "kind": "time",
+    "startSec": 745.32,
+    "endSec": 750.16
+   },
+   "speaker": null,
+   "text": "So we look forward to participating in those sporting events as we're able to and as",
+   "source": "whisper"
+  },
+  {
+   "id": "S-193",
+   "locator": {
+    "kind": "time",
+    "startSec": 750.16,
+    "endSec": 755.32
+   },
+   "speaker": null,
+   "text": "the PR team assembles that plan together for us.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-194",
+   "locator": {
+    "kind": "time",
+    "startSec": 755.32,
+    "endSec": 760.56
+   },
+   "speaker": null,
+   "text": "Okay, we'll take our next question from Sophie with Cosmic Chicago.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-195",
+   "locator": {
+    "kind": "time",
+    "startSec": 760.56,
+    "endSec": 761.56
+   },
+   "speaker": null,
+   "text": "Good afternoon.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-196",
+   "locator": {
+    "kind": "time",
+    "startSec": 761.56,
+    "endSec": 768.24
+   },
+   "speaker": null,
+   "text": "Thank you for taking my call. questions question is for Stephanie. Several years,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-197",
+   "locator": {
+    "kind": "time",
+    "startSec": 768.24,
+    "endSec": 772.64
+   },
+   "speaker": null,
+   "text": "about 14 have passed since your last space flight. And I noticed on your bio that you've",
+   "source": "whisper"
+  },
+  {
+   "id": "S-198",
+   "locator": {
+    "kind": "time",
+    "startSec": 772.64,
+    "endSec": 778.12
+   },
+   "speaker": null,
+   "text": "done a lot of behind the scenes work prior to different missions. A lot of us don't get",
+   "source": "whisper"
+  },
+  {
+   "id": "S-199",
+   "locator": {
+    "kind": "time",
+    "startSec": 778.12,
+    "endSec": 783
+   },
+   "speaker": null,
+   "text": "to see that work. One of the panels that you worked on was the, as a representative,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-200",
+   "locator": {
+    "kind": "time",
+    "startSec": 783,
+    "endSec": 786.28
+   },
+   "speaker": null,
+   "text": "to increase crew size generic operations panel.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-201",
+   "locator": {
+    "kind": "time",
+    "startSec": 786.28,
+    "endSec": 788.6
+   },
+   "speaker": null,
+   "text": "It doesn't have an acronym as long as the SPIRES I know.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-202",
+   "locator": {
+    "kind": "time",
+    "startSec": 788.6,
+    "endSec": 792.36
+   },
+   "speaker": null,
+   "text": "But can you tell me a little bit about some of the work that you've done?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-203",
+   "locator": {
+    "kind": "time",
+    "startSec": 792.36,
+    "endSec": 797.2
+   },
+   "speaker": null,
+   "text": "That's informed the current situation on the space station or what you hope to see.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-204",
+   "locator": {
+    "kind": "time",
+    "startSec": 797.2,
+    "endSec": 801.36
+   },
+   "speaker": null,
+   "text": "Given that right now we have a huge number of astronauts on station.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-205",
+   "locator": {
+    "kind": "time",
+    "startSec": 801.36,
+    "endSec": 802.36
+   },
+   "speaker": null,
+   "text": "Thank you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-206",
+   "locator": {
+    "kind": "time",
+    "startSec": 802.36,
+    "endSec": 803.76
+   },
+   "speaker": null,
+   "text": "Thank you for the question.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-207",
+   "locator": {
+    "kind": "time",
+    "startSec": 803.76,
+    "endSec": 808.28
+   },
+   "speaker": null,
+   "text": "And yes, as part of my work in between missions, I participated",
+   "source": "whisper"
+  },
+  {
+   "id": "S-208",
+   "locator": {
+    "kind": "time",
+    "startSec": 808.28,
+    "endSec": 816.96
+   },
+   "speaker": null,
+   "text": "in a panel, as you said, called the Seven Crew Joint Operations Panel. And at the time,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-209",
+   "locator": {
+    "kind": "time",
+    "startSec": 816.96,
+    "endSec": 821.16
+   },
+   "speaker": null,
+   "text": "we were building the International Space Station initially starting as a crew of three, building",
+   "source": "whisper"
+  },
+  {
+   "id": "S-210",
+   "locator": {
+    "kind": "time",
+    "startSec": 821.16,
+    "endSec": 827.16
+   },
+   "speaker": null,
+   "text": "up to a crew of six, and then having a team to look at how we would",
+   "source": "whisper"
+  },
+  {
+   "id": "S-211",
+   "locator": {
+    "kind": "time",
+    "startSec": 827.16,
+    "endSec": 832.56
+   },
+   "speaker": null,
+   "text": "in a stepwise manner, institute and build up the systems that could support seven crew.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-212",
+   "locator": {
+    "kind": "time",
+    "startSec": 832.56,
+    "endSec": 836.92
+   },
+   "speaker": null,
+   "text": "And so all of that work laid the foundation to our operations for today as we're able",
+   "source": "whisper"
+  },
+  {
+   "id": "S-213",
+   "locator": {
+    "kind": "time",
+    "startSec": 836.92,
+    "endSec": 842.8
+   },
+   "speaker": null,
+   "text": "to have seven crew members aboard the International Space Station as a steady state, as a steady",
+   "source": "whisper"
+  },
+  {
+   "id": "S-214",
+   "locator": {
+    "kind": "time",
+    "startSec": 842.8,
+    "endSec": 844.92
+   },
+   "speaker": null,
+   "text": "state operation.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-215",
+   "locator": {
+    "kind": "time",
+    "startSec": 844.92,
+    "endSec": 849.56
+   },
+   "speaker": null,
+   "text": "And so excited that it's part of being able to build",
+   "source": "whisper"
+  },
+  {
+   "id": "S-216",
+   "locator": {
+    "kind": "time",
+    "startSec": 849.56,
+    "endSec": 852.68
+   },
+   "speaker": null,
+   "text": "the International Space Station now having an opportunity",
+   "source": "whisper"
+  },
+  {
+   "id": "S-217",
+   "locator": {
+    "kind": "time",
+    "startSec": 852.68,
+    "endSec": 855.76
+   },
+   "speaker": null,
+   "text": "to return and to see it all assembled",
+   "source": "whisper"
+  },
+  {
+   "id": "S-218",
+   "locator": {
+    "kind": "time",
+    "startSec": 855.76,
+    "endSec": 860.16
+   },
+   "speaker": null,
+   "text": "and actually to have a chance to visit some of the components",
+   "source": "whisper"
+  },
+  {
+   "id": "S-219",
+   "locator": {
+    "kind": "time",
+    "startSec": 860.16,
+    "endSec": 862.24
+   },
+   "speaker": null,
+   "text": "that I brought up on earlier space lights.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-220",
+   "locator": {
+    "kind": "time",
+    "startSec": 862.24,
+    "endSec": 864.36
+   },
+   "speaker": null,
+   "text": "But to really see that ongoing presence,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-221",
+   "locator": {
+    "kind": "time",
+    "startSec": 864.36,
+    "endSec": 867.6
+   },
+   "speaker": null,
+   "text": "to see how the systems continue to operate,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-222",
+   "locator": {
+    "kind": "time",
+    "startSec": 867.6,
+    "endSec": 870.32
+   },
+   "speaker": null,
+   "text": "and in some cases some of the science experiments",
+   "source": "whisper"
+  },
+  {
+   "id": "S-223",
+   "locator": {
+    "kind": "time",
+    "startSec": 870.32,
+    "endSec": 872.96
+   },
+   "speaker": null,
+   "text": "also have continued or stopped for a portion,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-224",
+   "locator": {
+    "kind": "time",
+    "startSec": 872.96,
+    "endSec": 875.72
+   },
+   "speaker": null,
+   "text": "and then re-continued really looking forward",
+   "source": "whisper"
+  },
+  {
+   "id": "S-225",
+   "locator": {
+    "kind": "time",
+    "startSec": 875.72,
+    "endSec": 878.52
+   },
+   "speaker": null,
+   "text": "to seeing how things are operating now,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-226",
+   "locator": {
+    "kind": "time",
+    "startSec": 878.52,
+    "endSec": 880.92
+   },
+   "speaker": null,
+   "text": "and having a chance to experience that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-227",
+   "locator": {
+    "kind": "time",
+    "startSec": 880.92,
+    "endSec": 881.88
+   },
+   "speaker": null,
+   "text": "until the story.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-228",
+   "locator": {
+    "kind": "time",
+    "startSec": 883.52,
+    "endSec": 887
+   },
+   "speaker": null,
+   "text": "Okay, our next question is from Douglas with Payload.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-229",
+   "locator": {
+    "kind": "time",
+    "startSec": 887,
+    "endSec": 888
+   },
+   "speaker": null,
+   "text": "Yeah, hi.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-230",
+   "locator": {
+    "kind": "time",
+    "startSec": 888,
+    "endSec": 890
+   },
+   "speaker": null,
+   "text": "Can you hear me?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-231",
+   "locator": {
+    "kind": "time",
+    "startSec": 890,
+    "endSec": 894
+   },
+   "speaker": null,
+   "text": "Yes, we can hear you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-232",
+   "locator": {
+    "kind": "time",
+    "startSec": 894,
+    "endSec": 900.1
+   },
+   "speaker": null,
+   "text": "Okay, so my question, I think in Zena that mentions that a lot of the science would be",
+   "source": "whisper"
+  },
+  {
+   "id": "S-233",
+   "locator": {
+    "kind": "time",
+    "startSec": 900.1,
+    "endSec": 905
+   },
+   "speaker": null,
+   "text": "studying how their bodies react to a longer stay in space.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-234",
+   "locator": {
+    "kind": "time",
+    "startSec": 905.96,
+    "endSec": 908.6
+   },
+   "speaker": null,
+   "text": "I was wondering what the mentality is going into",
+   "source": "whisper"
+  },
+  {
+   "id": "S-235",
+   "locator": {
+    "kind": "time",
+    "startSec": 908.6,
+    "endSec": 912.44
+   },
+   "speaker": null,
+   "text": "a six month stay on the ISF knowing that your body's",
+   "source": "whisper"
+  },
+  {
+   "id": "S-236",
+   "locator": {
+    "kind": "time",
+    "startSec": 912.44,
+    "endSec": 914.32
+   },
+   "speaker": null,
+   "text": "going to be undergoing a lot of stress.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-237",
+   "locator": {
+    "kind": "time",
+    "startSec": 914.32,
+    "endSec": 918.08
+   },
+   "speaker": null,
+   "text": "And like you said, kind of mimicking the aging process.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-238",
+   "locator": {
+    "kind": "time",
+    "startSec": 918.08,
+    "endSec": 919.42
+   },
+   "speaker": null,
+   "text": "How do you kind of reconcile that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-239",
+   "locator": {
+    "kind": "time",
+    "startSec": 919.42,
+    "endSec": 923.04
+   },
+   "speaker": null,
+   "text": "and prepare yourself mentally for that aspect of the mission?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-240",
+   "locator": {
+    "kind": "time",
+    "startSec": 924.32,
+    "endSec": 927.8
+   },
+   "speaker": null,
+   "text": "For me personally, it's actually incredibly fulfilling.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-241",
+   "locator": {
+    "kind": "time",
+    "startSec": 927.8,
+    "endSec": 933.48
+   },
+   "speaker": null,
+   "text": "It's such a privilege to fly in space and if what our bodies are experiencing can then",
+   "source": "whisper"
+  },
+  {
+   "id": "S-242",
+   "locator": {
+    "kind": "time",
+    "startSec": 933.48,
+    "endSec": 940.88
+   },
+   "speaker": null,
+   "text": "also help us understand diseases and different effects to compromise populations on the earth.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-243",
+   "locator": {
+    "kind": "time",
+    "startSec": 940.88,
+    "endSec": 946.16
+   },
+   "speaker": null,
+   "text": "This is incredibly valuable and so for me this is just a giant privilege. Of course we know that our bodies are going to experience changes. This is incredibly valuable. And so for me, this is just a giant privilege.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-244",
+   "locator": {
+    "kind": "time",
+    "startSec": 946.16,
+    "endSec": 950.72
+   },
+   "speaker": null,
+   "text": "Of course, we know that our bodies are going to experience changes. We do so much to help mitigate",
+   "source": "whisper"
+  },
+  {
+   "id": "S-245",
+   "locator": {
+    "kind": "time",
+    "startSec": 950.72,
+    "endSec": 956.56
+   },
+   "speaker": null,
+   "text": "and prevent those changes from exercise, to support from nutritionists. I think it's fascinating,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-246",
+   "locator": {
+    "kind": "time",
+    "startSec": 956.56,
+    "endSec": 960.88
+   },
+   "speaker": null,
+   "text": "and I'm really looking forward to participating in research as both a scientist and a subject.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-247",
+   "locator": {
+    "kind": "time",
+    "startSec": 962.4,
+    "endSec": 964.96
+   },
+   "speaker": null,
+   "text": "Okay, we'll take our next question here in the room. Go ahead.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-248",
+   "locator": {
+    "kind": "time",
+    "startSec": 964.96,
+    "endSec": 965.04
+   },
+   "speaker": null,
+   "text": "this can be for whoever wants to answer this. and a subject. Okay, we'll take our next question here in the room. Go ahead.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-249",
+   "locator": {
+    "kind": "time",
+    "startSec": 966.8,
+    "endSec": 970.96
+   },
+   "speaker": null,
+   "text": "This can be for whoever wants to answer this. Over the last few",
+   "source": "whisper"
+  },
+  {
+   "id": "S-250",
+   "locator": {
+    "kind": "time",
+    "startSec": 970.96,
+    "endSec": 976.24
+   },
+   "speaker": null,
+   "text": "currotation missions we've seen some really interesting bites at the apple if you will of how to",
+   "source": "whisper"
+  },
+  {
+   "id": "S-251",
+   "locator": {
+    "kind": "time",
+    "startSec": 976.24,
+    "endSec": 980.48
+   },
+   "speaker": null,
+   "text": "share what you know the day in life is like on board station. Do any of you have anything",
+   "source": "whisper"
+  },
+  {
+   "id": "S-252",
+   "locator": {
+    "kind": "time",
+    "startSec": 980.48,
+    "endSec": 987.08
+   },
+   "speaker": null,
+   "text": "particular either in collaboration with some folks that are currently on station or have them on station that you're kind of you know",
+   "source": "whisper"
+  },
+  {
+   "id": "S-253",
+   "locator": {
+    "kind": "time",
+    "startSec": 987.08,
+    "endSec": 991.08
+   },
+   "speaker": null,
+   "text": "cooking up behind the scenes that you can share with us. Yes I think we all have",
+   "source": "whisper"
+  },
+  {
+   "id": "S-254",
+   "locator": {
+    "kind": "time",
+    "startSec": 991.08,
+    "endSec": 996.12
+   },
+   "speaker": null,
+   "text": "different approaches to this which I absolutely love on board during our",
+   "source": "whisper"
+  },
+  {
+   "id": "S-255",
+   "locator": {
+    "kind": "time",
+    "startSec": 996.12,
+    "endSec": 1000.08
+   },
+   "speaker": null,
+   "text": "expedition we will have crew members who were born in the 50's 60's 70's 80's and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-256",
+   "locator": {
+    "kind": "time",
+    "startSec": 1000.08,
+    "endSec": 1007.44
+   },
+   "speaker": null,
+   "text": "90's and so we all have a really complex story to tell. Don Pettit, our crewmate launching on Soyuz,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-257",
+   "locator": {
+    "kind": "time",
+    "startSec": 1007.44,
+    "endSec": 1009.04
+   },
+   "speaker": null,
+   "text": "is an incredible photographer.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-258",
+   "locator": {
+    "kind": "time",
+    "startSec": 1009.04,
+    "endSec": 1012.16
+   },
+   "speaker": null,
+   "text": "I'm really looking forward to not only seeing what he produces,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-259",
+   "locator": {
+    "kind": "time",
+    "startSec": 1012.16,
+    "endSec": 1015.52
+   },
+   "speaker": null,
+   "text": "but learning from him and hoping that I can get even a tiny",
+   "source": "whisper"
+  },
+  {
+   "id": "S-260",
+   "locator": {
+    "kind": "time",
+    "startSec": 1015.52,
+    "endSec": 1018.12
+   },
+   "speaker": null,
+   "text": "little bit of his expertise while we're there.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-261",
+   "locator": {
+    "kind": "time",
+    "startSec": 1018.12,
+    "endSec": 1021.04
+   },
+   "speaker": null,
+   "text": "And Stephanie, meanwhile, really wants to share the story",
+   "source": "whisper"
+  },
+  {
+   "id": "S-262",
+   "locator": {
+    "kind": "time",
+    "startSec": 1021.04,
+    "endSec": 1023.92
+   },
+   "speaker": null,
+   "text": "of how station has evolved since she started participating",
+   "source": "whisper"
+  },
+  {
+   "id": "S-263",
+   "locator": {
+    "kind": "time",
+    "startSec": 1023.92,
+    "endSec": 1025.32
+   },
+   "speaker": null,
+   "text": "in its construction.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-264",
+   "locator": {
+    "kind": "time",
+    "startSec": 1025.32,
+    "endSec": 1028.56
+   },
+   "speaker": null,
+   "text": "But I'll let other people add how they want to contribute.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-265",
+   "locator": {
+    "kind": "time",
+    "startSec": 1028.56,
+    "endSec": 1035.48
+   },
+   "speaker": null,
+   "text": "Yes, I would, as Zina mentioned, like to, in a way, chronicle the assembly of the International",
+   "source": "whisper"
+  },
+  {
+   "id": "S-266",
+   "locator": {
+    "kind": "time",
+    "startSec": 1035.48,
+    "endSec": 1043.9
+   },
+   "speaker": null,
+   "text": "Space Station and over the period highlight certain components or systems or payloads or",
+   "source": "whisper"
+  },
+  {
+   "id": "S-267",
+   "locator": {
+    "kind": "time",
+    "startSec": 1043.9,
+    "endSec": 1046.24
+   },
+   "speaker": null,
+   "text": "window facilities that we have added to the International",
+   "source": "whisper"
+  },
+  {
+   "id": "S-268",
+   "locator": {
+    "kind": "time",
+    "startSec": 1046.24,
+    "endSec": 1052.78
+   },
+   "speaker": null,
+   "text": "Space Station and try to tell the story of perhaps how that component flew and some initial",
+   "source": "whisper"
+  },
+  {
+   "id": "S-269",
+   "locator": {
+    "kind": "time",
+    "startSec": 1052.78,
+    "endSec": 1056.04
+   },
+   "speaker": null,
+   "text": "information about the background and then how it's being operating today.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-270",
+   "locator": {
+    "kind": "time",
+    "startSec": 1056.04,
+    "endSec": 1060.48
+   },
+   "speaker": null,
+   "text": "I think that that's a great way to tell the story of the International Space Station.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-271",
+   "locator": {
+    "kind": "time",
+    "startSec": 1060.48,
+    "endSec": 1066.34
+   },
+   "speaker": null,
+   "text": "It is a wonderful orbiting laboratory that we have the honor of working with our colleagues",
+   "source": "whisper"
+  },
+  {
+   "id": "S-272",
+   "locator": {
+    "kind": "time",
+    "startSec": 1066.34,
+    "endSec": 1070.16
+   },
+   "speaker": null,
+   "text": "or international colleagues in doing this international research.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-273",
+   "locator": {
+    "kind": "time",
+    "startSec": 1070.16,
+    "endSec": 1076.64
+   },
+   "speaker": null,
+   "text": "And it's just one way that we can tell our story and bring everyone along with us.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-274",
+   "locator": {
+    "kind": "time",
+    "startSec": 1076.64,
+    "endSec": 1080.84
+   },
+   "speaker": null,
+   "text": "Okay, we'll take another question here in the room.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-275",
+   "locator": {
+    "kind": "time",
+    "startSec": 1080.84,
+    "endSec": 1084.52
+   },
+   "speaker": null,
+   "text": "Gina Sincere, ABC News, actually for all of you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-276",
+   "locator": {
+    "kind": "time",
+    "startSec": 1084.52,
+    "endSec": 1085
+   },
+   "speaker": null,
+   "text": "You know, all of you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-277",
+   "locator": {
+    "kind": "time",
+    "startSec": 1085,
+    "endSec": 1088.2
+   },
+   "speaker": null,
+   "text": "Two of you have been to the space station before and last week we heard the plans on how",
+   "source": "whisper"
+  },
+  {
+   "id": "S-278",
+   "locator": {
+    "kind": "time",
+    "startSec": 1088.2,
+    "endSec": 1090.6
+   },
+   "speaker": null,
+   "text": "station will be deorbed.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-279",
+   "locator": {
+    "kind": "time",
+    "startSec": 1090.6,
+    "endSec": 1097.84
+   },
+   "speaker": null,
+   "text": "So is this a little bit of suite for you guys going up to station?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-280",
+   "locator": {
+    "kind": "time",
+    "startSec": 1097.84,
+    "endSec": 1100.76
+   },
+   "speaker": null,
+   "text": "You know, there's a lot of time before we get to 2030.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-281",
+   "locator": {
+    "kind": "time",
+    "startSec": 1100.76,
+    "endSec": 1105
+   },
+   "speaker": null,
+   "text": "And so I'm looking forward to all the things we're going to accomplish before we get there.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-282",
+   "locator": {
+    "kind": "time",
+    "startSec": 1105,
+    "endSec": 1114
+   },
+   "speaker": null,
+   "text": "It is amazing what you are able to get involved in over the course of six or seven months.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-283",
+   "locator": {
+    "kind": "time",
+    "startSec": 1114,
+    "endSec": 1118
+   },
+   "speaker": null,
+   "text": "It's just become part of this machine.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-284",
+   "locator": {
+    "kind": "time",
+    "startSec": 1118,
+    "endSec": 1126
+   },
+   "speaker": null,
+   "text": "This living, breathing laboratory that's up there and you feel the extension on the building and the building and the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-285",
+   "locator": {
+    "kind": "time",
+    "startSec": 1126,
+    "endSec": 1128
+   },
+   "speaker": null,
+   "text": "building and the building and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-286",
+   "locator": {
+    "kind": "time",
+    "startSec": 1128,
+    "endSec": 1130
+   },
+   "speaker": null,
+   "text": "the building and the building and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-287",
+   "locator": {
+    "kind": "time",
+    "startSec": 1130,
+    "endSec": 1132
+   },
+   "speaker": null,
+   "text": "the building and the building and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-288",
+   "locator": {
+    "kind": "time",
+    "startSec": 1132,
+    "endSec": 1135.72
+   },
+   "speaker": null,
+   "text": "almost forgotten everything that you did up there because you were going so fast",
+   "source": "whisper"
+  },
+  {
+   "id": "S-289",
+   "locator": {
+    "kind": "time",
+    "startSec": 1135.72,
+    "endSec": 1139.56
+   },
+   "speaker": null,
+   "text": "and chasing that red line and trying to get everything done that you could possibly",
+   "source": "whisper"
+  },
+  {
+   "id": "S-290",
+   "locator": {
+    "kind": "time",
+    "startSec": 1139.56,
+    "endSec": 1146
+   },
+   "speaker": null,
+   "text": "do. So I'm excited to grab the baton again and see what we can accomplish.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-291",
+   "locator": {
+    "kind": "time",
+    "startSec": 1146,
+    "endSec": 1165.82
+   },
+   "speaker": null,
+   "text": "And in that same vein, having lived through or been part of the Space Shuttle program and seeing that retire, of course, is bittersweet and then continuing the International Space Station program again with the deorbit vehicle and having the potential end of the International Space Station program will also be bittersweet.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-292",
+   "locator": {
+    "kind": "time",
+    "startSec": 1165.82,
+    "endSec": 1171.46
+   },
+   "speaker": null,
+   "text": "But in ending programs, that also means that we're able to extend our work in other programs.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-293",
+   "locator": {
+    "kind": "time",
+    "startSec": 1171.46,
+    "endSec": 1176.68
+   },
+   "speaker": null,
+   "text": "So looking forward then to the research and the long duration missions, deep space missions",
+   "source": "whisper"
+  },
+  {
+   "id": "S-294",
+   "locator": {
+    "kind": "time",
+    "startSec": 1176.68,
+    "endSec": 1182.48
+   },
+   "speaker": null,
+   "text": "that we will conduct with our lunar missions and our Mars missions after that.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-295",
+   "locator": {
+    "kind": "time",
+    "startSec": 1182.48,
+    "endSec": 1186.64
+   },
+   "speaker": null,
+   "text": "So of course, it does mean that we're closing the book so to speak on one phase,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-296",
+   "locator": {
+    "kind": "time",
+    "startSec": 1186.64,
+    "endSec": 1190
+   },
+   "speaker": null,
+   "text": "but it enables us to do more extensive work in the next phase.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-297",
+   "locator": {
+    "kind": "time",
+    "startSec": 1191.68,
+    "endSec": 1195.2
+   },
+   "speaker": null,
+   "text": "Okay, our next question is from David with About Space today.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-298",
+   "locator": {
+    "kind": "time",
+    "startSec": 1198.4,
+    "endSec": 1210.84
+   },
+   "speaker": null,
+   "text": "Good afternoon. I'd like just to talk to Alex about his impression of being possibly trained in a soil and now",
+   "source": "whisper"
+  },
+  {
+   "id": "S-299",
+   "locator": {
+    "kind": "time",
+    "startSec": 1210.84,
+    "endSec": 1214
+   },
+   "speaker": null,
+   "text": "going to fit in a dragon spacecraft.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-300",
+   "locator": {
+    "kind": "time",
+    "startSec": 1214,
+    "endSec": 1218.84
+   },
+   "speaker": null,
+   "text": "So what does it look like to him?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-301",
+   "locator": {
+    "kind": "time",
+    "startSec": 1218.84,
+    "endSec": 1242
+   },
+   "speaker": null,
+   "text": "I feel very happy and I'm ready. I have great impressions from Dragon and from training and anticipating the upcoming flight.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-302",
+   "locator": {
+    "kind": "time",
+    "startSec": 1242,
+    "endSec": 1246.16
+   },
+   "speaker": null,
+   "text": "Of course, it was a long preparation for the US",
+   "source": "whisper"
+  },
+  {
+   "id": "S-303",
+   "locator": {
+    "kind": "time",
+    "startSec": 1246.16,
+    "endSec": 1249.16
+   },
+   "speaker": null,
+   "text": "starting with the OKP.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-304",
+   "locator": {
+    "kind": "time",
+    "startSec": 1249.16,
+    "endSec": 1254
+   },
+   "speaker": null,
+   "text": "Of course, I had a very long training for Soyuz flights,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-305",
+   "locator": {
+    "kind": "time",
+    "startSec": 1254,
+    "endSec": 1258
+   },
+   "speaker": null,
+   "text": "starting from my ASCAN program.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-306",
+   "locator": {
+    "kind": "time",
+    "startSec": 1258,
+    "endSec": 1261.6
+   },
+   "speaker": null,
+   "text": "Now, almost a year ago,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-307",
+   "locator": {
+    "kind": "time",
+    "startSec": 1261.6,
+    "endSec": 1267
+   },
+   "speaker": null,
+   "text": "I was prepared for the Dragon and the American segment. And right now for about a year I had training mostly focused on Dragon and US segment.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-308",
+   "locator": {
+    "kind": "time",
+    "startSec": 1267,
+    "endSec": 1272
+   },
+   "speaker": null,
+   "text": "And of course there are aspects of training that I can compare between Soyuz and Dragon.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-309",
+   "locator": {
+    "kind": "time",
+    "startSec": 1272,
+    "endSec": 1277
+   },
+   "speaker": null,
+   "text": "And in general I would like to say that I have a lot of experience in training.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-310",
+   "locator": {
+    "kind": "time",
+    "startSec": 1277,
+    "endSec": 1282
+   },
+   "speaker": null,
+   "text": "And I would like to say that I have a lot of experience in training.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-311",
+   "locator": {
+    "kind": "time",
+    "startSec": 1282,
+    "endSec": 1288
+   },
+   "speaker": null,
+   "text": "And I would like to say that I can compare between Soyuz and Dragon.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-312",
+   "locator": {
+    "kind": "time",
+    "startSec": 1288,
+    "endSec": 1307.32
+   },
+   "speaker": null,
+   "text": "And I think it's better to Thank you. For example, in the United States, this is the second board of engineers, who are currently working on the Dragon, not a specialist mission.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-313",
+   "locator": {
+    "kind": "time",
+    "startSec": 1307.32,
+    "endSec": 1315.12
+   },
+   "speaker": null,
+   "text": "And I think it's better to compare not training on Soyuz versus training on Dragon,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-314",
+   "locator": {
+    "kind": "time",
+    "startSec": 1315.12,
+    "endSec": 1318.36
+   },
+   "speaker": null,
+   "text": "but more training for specific roles.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-315",
+   "locator": {
+    "kind": "time",
+    "startSec": 1318.36,
+    "endSec": 1322.6
+   },
+   "speaker": null,
+   "text": "Like, for example, on Soyuz, Flight Engineer 2, which is right-seat,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-316",
+   "locator": {
+    "kind": "time",
+    "startSec": 1322.6,
+    "endSec": 1327
+   },
+   "speaker": null,
+   "text": "is similar to a mission specialist on Dragon.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-317",
+   "locator": {
+    "kind": "time",
+    "startSec": 1327,
+    "endSec": 1341.04
+   },
+   "speaker": null,
+   "text": "In terms of time needed for this training and the responsibilities, these two positions",
+   "source": "whisper"
+  },
+  {
+   "id": "S-318",
+   "locator": {
+    "kind": "time",
+    "startSec": 1341.04,
+    "endSec": 1363.04
+   },
+   "speaker": null,
+   "text": "is there pretty similar. The main responsibility is for both mission specialists on Dragon and Flight Engineer",
+   "source": "whisper"
+  },
+  {
+   "id": "S-319",
+   "locator": {
+    "kind": "time",
+    "startSec": 1363.04,
+    "endSec": 1368.24
+   },
+   "speaker": null,
+   "text": "to on Soyuz, that's to provide their own safety during the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-320",
+   "locator": {
+    "kind": "time",
+    "startSec": 1368.24,
+    "endSec": 1371.52
+   },
+   "speaker": null,
+   "text": "flight, whether it's a nominal flight or during off-normal",
+   "source": "whisper"
+  },
+  {
+   "id": "S-321",
+   "locator": {
+    "kind": "time",
+    "startSec": 1371.52,
+    "endSec": 1372.52
+   },
+   "speaker": null,
+   "text": "situations.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-322",
+   "locator": {
+    "kind": "time",
+    "startSec": 1382.2,
+    "endSec": 1385
+   },
+   "speaker": null,
+   "text": "So this is going to be my first mission and I hope not my last one.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-323",
+   "locator": {
+    "kind": "time",
+    "startSec": 1385,
+    "endSec": 1394
+   },
+   "speaker": null,
+   "text": "So I still hope to have an opportunity late in the future to compare training and flying on Soyuz and Dragon.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-324",
+   "locator": {
+    "kind": "time",
+    "startSec": 1394,
+    "endSec": 1397
+   },
+   "speaker": null,
+   "text": "Okay.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-325",
+   "locator": {
+    "kind": "time",
+    "startSec": 1397,
+    "endSec": 1409.44
+   },
+   "speaker": null,
+   "text": "My question would be going a little bit beyond that is, is it like from being in a soyos like a small apartment and now going to a luxury apartment",
+   "source": "whisper"
+  },
+  {
+   "id": "S-326",
+   "locator": {
+    "kind": "time",
+    "startSec": 1409.44,
+    "endSec": 1410.28
+   },
+   "speaker": null,
+   "text": "in comparison?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-327",
+   "locator": {
+    "kind": "time",
+    "startSec": 1416.76,
+    "endSec": 1418.92
+   },
+   "speaker": null,
+   "text": "I don't have a translation.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-328",
+   "locator": {
+    "kind": "time",
+    "startSec": 1418.92,
+    "endSec": 1420.2
+   },
+   "speaker": null,
+   "text": "Repeat the question.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-329",
+   "locator": {
+    "kind": "time",
+    "startSec": 1420.2,
+    "endSec": 1421.88
+   },
+   "speaker": null,
+   "text": "Can you repeat the question, please?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-330",
+   "locator": {
+    "kind": "time",
+    "startSec": 1424.56,
+    "endSec": 1460
+   },
+   "speaker": null,
+   "text": "Through training in a soyos, it is that like being in a small apartment and now getting, but don't forget that so use has a smaller and smaller vehicle.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-331",
+   "locator": {
+    "kind": "time",
+    "startSec": 1460,
+    "endSec": 1461.28
+   },
+   "speaker": null,
+   "text": "Yes, that's correct.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-332",
+   "locator": {
+    "kind": "time",
+    "startSec": 1461.28,
+    "endSec": 1463.6
+   },
+   "speaker": null,
+   "text": "The size of the vehicle is different.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-333",
+   "locator": {
+    "kind": "time",
+    "startSec": 1463.6,
+    "endSec": 1467.64
+   },
+   "speaker": null,
+   "text": "So use a smaller and regular larger. But the vehicle is different. So use a smaller and dragon is larger, but don't forget that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-334",
+   "locator": {
+    "kind": "time",
+    "startSec": 1468.76,
+    "endSec": 1475.04
+   },
+   "speaker": null,
+   "text": "so use has basically two rooms, two smaller rooms and dragon has one larger room.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-335",
+   "locator": {
+    "kind": "time",
+    "startSec": 1477.68,
+    "endSec": 1481.08
+   },
+   "speaker": null,
+   "text": "Okay, our next question comes from Reed Kisselbach.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-336",
+   "locator": {
+    "kind": "time",
+    "startSec": 1481.08,
+    "endSec": 1486
+   },
+   "speaker": null,
+   "text": "All right. Thank you for taking the call. First of all, I just want to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-337",
+   "locator": {
+    "kind": "time",
+    "startSec": 1482,
+    "endSec": 1486
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-338",
+   "locator": {
+    "kind": "time",
+    "startSec": 1486,
+    "endSec": 1488
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-339",
+   "locator": {
+    "kind": "time",
+    "startSec": 1486,
+    "endSec": 1488
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-340",
+   "locator": {
+    "kind": "time",
+    "startSec": 1488,
+    "endSec": 1490
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-341",
+   "locator": {
+    "kind": "time",
+    "startSec": 1488,
+    "endSec": 1490
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-342",
+   "locator": {
+    "kind": "time",
+    "startSec": 1490,
+    "endSec": 1492
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-343",
+   "locator": {
+    "kind": "time",
+    "startSec": 1490,
+    "endSec": 1492
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-344",
+   "locator": {
+    "kind": "time",
+    "startSec": 1492,
+    "endSec": 1494
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-345",
+   "locator": {
+    "kind": "time",
+    "startSec": 1492,
+    "endSec": 1494
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-346",
+   "locator": {
+    "kind": "time",
+    "startSec": 1494,
+    "endSec": 1496
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-347",
+   "locator": {
+    "kind": "time",
+    "startSec": 1494,
+    "endSec": 1496
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-348",
+   "locator": {
+    "kind": "time",
+    "startSec": 1496,
+    "endSec": 1498
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-349",
+   "locator": {
+    "kind": "time",
+    "startSec": 1496,
+    "endSec": 1498
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-350",
+   "locator": {
+    "kind": "time",
+    "startSec": 1498,
+    "endSec": 1500
+   },
+   "speaker": null,
+   "text": "meeting. I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-351",
+   "locator": {
+    "kind": "time",
+    "startSec": 1498,
+    "endSec": 1500
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-352",
+   "locator": {
+    "kind": "time",
+    "startSec": 1500,
+    "endSec": 1502
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-353",
+   "locator": {
+    "kind": "time",
+    "startSec": 1500,
+    "endSec": 1502
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-354",
+   "locator": {
+    "kind": "time",
+    "startSec": 1502,
+    "endSec": 1504
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-355",
+   "locator": {
+    "kind": "time",
+    "startSec": 1502,
+    "endSec": 1504
+   },
+   "speaker": null,
+   "text": "meeting.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-356",
+   "locator": {
+    "kind": "time",
+    "startSec": 1504,
+    "endSec": 1505.04
+   },
+   "speaker": null,
+   "text": "I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back to the meeting. I'm going to go back there's any message you'd like to share with them and any advice",
+   "source": "whisper"
+  },
+  {
+   "id": "S-357",
+   "locator": {
+    "kind": "time",
+    "startSec": 1505.04,
+    "endSec": 1507.48
+   },
+   "speaker": null,
+   "text": "you would like to give to kids from our areas",
+   "source": "whisper"
+  },
+  {
+   "id": "S-358",
+   "locator": {
+    "kind": "time",
+    "startSec": 1507.48,
+    "endSec": 1509.4
+   },
+   "speaker": null,
+   "text": "who may have similar aspirations",
+   "source": "whisper"
+  },
+  {
+   "id": "S-359",
+   "locator": {
+    "kind": "time",
+    "startSec": 1509.4,
+    "endSec": 1510.72
+   },
+   "speaker": null,
+   "text": "to one day end up like you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-360",
+   "locator": {
+    "kind": "time",
+    "startSec": 1511.72,
+    "endSec": 1516.72
+   },
+   "speaker": null,
+   "text": "Yes, I very much enjoyed my time growing up in Western mass",
+   "source": "whisper"
+  },
+  {
+   "id": "S-361",
+   "locator": {
+    "kind": "time",
+    "startSec": 1516.72,
+    "endSec": 1519.8
+   },
+   "speaker": null,
+   "text": "and I miss that part of the country.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-362",
+   "locator": {
+    "kind": "time",
+    "startSec": 1519.8,
+    "endSec": 1522.12
+   },
+   "speaker": null,
+   "text": "It's a beautiful area.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-363",
+   "locator": {
+    "kind": "time",
+    "startSec": 1522.12,
+    "endSec": 1526.24
+   },
+   "speaker": null,
+   "text": "I miss the weather and the snow and the skiing and the change of seasons",
+   "source": "whisper"
+  },
+  {
+   "id": "S-364",
+   "locator": {
+    "kind": "time",
+    "startSec": 1526.24,
+    "endSec": 1532.64
+   },
+   "speaker": null,
+   "text": "and the wonderful community that's there. For my high school, to Connick High School,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-365",
+   "locator": {
+    "kind": "time",
+    "startSec": 1532.64,
+    "endSec": 1539.92
+   },
+   "speaker": null,
+   "text": "or other students in the area, it is a small town and when I was growing up there about 40,000",
+   "source": "whisper"
+  },
+  {
+   "id": "S-366",
+   "locator": {
+    "kind": "time",
+    "startSec": 1539.92,
+    "endSec": 1546.52
+   },
+   "speaker": null,
+   "text": "people living in a town of Pittsfield, Massachusetts. And I'd like to say that big dreams",
+   "source": "whisper"
+  },
+  {
+   "id": "S-367",
+   "locator": {
+    "kind": "time",
+    "startSec": 1546.52,
+    "endSec": 1548.6
+   },
+   "speaker": null,
+   "text": "can come from small places.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-368",
+   "locator": {
+    "kind": "time",
+    "startSec": 1548.6,
+    "endSec": 1551.24
+   },
+   "speaker": null,
+   "text": "And I had great support from my family,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-369",
+   "locator": {
+    "kind": "time",
+    "startSec": 1551.24,
+    "endSec": 1555.52
+   },
+   "speaker": null,
+   "text": "from my parents, for whom education was very important.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-370",
+   "locator": {
+    "kind": "time",
+    "startSec": 1555.52,
+    "endSec": 1558.44
+   },
+   "speaker": null,
+   "text": "And so I'm very thankful that they were encouraging",
+   "source": "whisper"
+  },
+  {
+   "id": "S-371",
+   "locator": {
+    "kind": "time",
+    "startSec": 1558.44,
+    "endSec": 1560.56
+   },
+   "speaker": null,
+   "text": "of me throughout my education.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-372",
+   "locator": {
+    "kind": "time",
+    "startSec": 1560.56,
+    "endSec": 1563.28
+   },
+   "speaker": null,
+   "text": "And the teachers that I had in that community",
+   "source": "whisper"
+  },
+  {
+   "id": "S-373",
+   "locator": {
+    "kind": "time",
+    "startSec": 1563.28,
+    "endSec": 1565.32
+   },
+   "speaker": null,
+   "text": "were also very supportive and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-374",
+   "locator": {
+    "kind": "time",
+    "startSec": 1565.32,
+    "endSec": 1570.96
+   },
+   "speaker": null,
+   "text": "instructive and my message is really find your dream, find what you're",
+   "source": "whisper"
+  },
+  {
+   "id": "S-375",
+   "locator": {
+    "kind": "time",
+    "startSec": 1570.96,
+    "endSec": 1576.84
+   },
+   "speaker": null,
+   "text": "passionate about, pursue it with all that you can and even though you might come",
+   "source": "whisper"
+  },
+  {
+   "id": "S-376",
+   "locator": {
+    "kind": "time",
+    "startSec": 1576.84,
+    "endSec": 1582.36
+   },
+   "speaker": null,
+   "text": "from a small place remember that big dreams can come from small places. A great",
+   "source": "whisper"
+  },
+  {
+   "id": "S-377",
+   "locator": {
+    "kind": "time",
+    "startSec": 1582.36,
+    "endSec": 1586
+   },
+   "speaker": null,
+   "text": "message to end on and that's all the questions we have for today. Thank you all",
+   "source": "whisper"
+  },
+  {
+   "id": "S-378",
+   "locator": {
+    "kind": "time",
+    "startSec": 1586,
+    "endSec": 1590.56
+   },
+   "speaker": null,
+   "text": "for tuning in. Thanks to our crew for being here and answering the questions. You can follow the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-379",
+   "locator": {
+    "kind": "time",
+    "startSec": 1590.56,
+    "endSec": 1596.08
+   },
+   "speaker": null,
+   "text": "latest on crew nines mission to the International Space Station on NASA.gov slash commercial crew.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-380",
+   "locator": {
+    "kind": "time",
+    "startSec": 1596.08,
+    "endSec": 1601.28
+   },
+   "speaker": null,
+   "text": "And a quick note for our media, Don Pettit will be available for live shots remotely from star city",
+   "source": "whisper"
+  },
+  {
+   "id": "S-381",
+   "locator": {
+    "kind": "time",
+    "startSec": 1601.28,
+    "endSec": 1606.4
+   },
+   "speaker": null,
+   "text": "Russia on August 16th and we have more information about that coming soon.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-382",
+   "locator": {
+    "kind": "time",
+    "startSec": 1606.4,
+    "endSec": 1607.32
+   },
+   "speaker": null,
+   "text": "Thanks for joining.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-383",
+   "locator": {
+    "kind": "time",
+    "startSec": 1607.32,
+    "endSec": 1608.32
+   },
+   "speaker": null,
+   "text": "We'll be back soon.",
+   "source": "whisper"
+  }
+ ]
+}

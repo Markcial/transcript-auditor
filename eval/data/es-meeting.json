@@ -1,0 +1,252 @@
+{
+  "_synthetic": true,
+  "_note": "SYNTHETIC Spanish project meeting (eval set), written by the assistant. All people, companies and figures are invented. Not third-party material.",
+  "id": "eval-es-meeting",
+  "kind": "text",
+  "language": "es",
+  "normalizationVersion": "1",
+  "segments": [
+    {
+      "id": "S-001",
+      "locator": {
+        "kind": "offset",
+        "startChar": 0,
+        "endChar": 75
+      },
+      "speaker": "Laura",
+      "text": "Buenos días a todos. Empezamos la reunión de seguimiento del proyecto Faro.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-002",
+      "locator": {
+        "kind": "offset",
+        "startChar": 76,
+        "endChar": 110
+      },
+      "speaker": "Laura",
+      "text": "Hoy somos tres: Pablo, Marta y yo.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-003",
+      "locator": {
+        "kind": "offset",
+        "startChar": 111,
+        "endChar": 203
+      },
+      "speaker": "Pablo",
+      "text": "Buenos días. Primero el estado del backend: hemos terminado el 70 % de las tareas previstas.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-004",
+      "locator": {
+        "kind": "offset",
+        "startChar": 204,
+        "endChar": 267
+      },
+      "speaker": "Pablo",
+      "text": "El módulo de pagos está listo y lo entregamos el 12 de febrero.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-005",
+      "locator": {
+        "kind": "offset",
+        "startChar": 268,
+        "endChar": 311
+      },
+      "speaker": "Laura",
+      "text": "Perfecto. ¿Qué problemas habéis encontrado?",
+      "source": "user-text"
+    },
+    {
+      "id": "S-006",
+      "locator": {
+        "kind": "offset",
+        "startChar": 312,
+        "endChar": 404
+      },
+      "speaker": "Pablo",
+      "text": "La integración con el banco ha tenido retrasos y ha tardado tres semanas más de lo previsto.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-007",
+      "locator": {
+        "kind": "offset",
+        "startChar": 405,
+        "endChar": 491
+      },
+      "speaker": "Marta",
+      "text": "En diseño hemos terminado las pantallas principales, pero faltan las de configuración.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-008",
+      "locator": {
+        "kind": "offset",
+        "startChar": 492,
+        "endChar": 552
+      },
+      "speaker": "Marta",
+      "text": "Necesitamos que Pablo nos confirme la API antes del viernes.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-009",
+      "locator": {
+        "kind": "offset",
+        "startChar": 553,
+        "endChar": 592
+      },
+      "speaker": "Pablo",
+      "text": "Te la confirmo el jueves por la mañana.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-010",
+      "locator": {
+        "kind": "offset",
+        "startChar": 593,
+        "endChar": 670
+      },
+      "speaker": "Laura",
+      "text": "Hablemos del presupuesto. Hemos gastado 42.000 euros de los 60.000 aprobados.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-011",
+      "locator": {
+        "kind": "offset",
+        "startChar": 671,
+        "endChar": 719
+      },
+      "speaker": "Laura",
+      "text": "Quedan 18.000 euros para los próximos dos meses.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-012",
+      "locator": {
+        "kind": "offset",
+        "startChar": 720,
+        "endChar": 779
+      },
+      "speaker": "Marta",
+      "text": "¿Podemos contratar a una persona de apoyo para las pruebas?",
+      "source": "user-text"
+    },
+    {
+      "id": "S-013",
+      "locator": {
+        "kind": "offset",
+        "startChar": 780,
+        "endChar": 849
+      },
+      "speaker": "Laura",
+      "text": "Sí, aprobamos un contratista de pruebas por un máximo de 4.000 euros.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-014",
+      "locator": {
+        "kind": "offset",
+        "startChar": 850,
+        "endChar": 915
+      },
+      "speaker": "Pablo",
+      "text": "Propongo a Lucía Navarro, que trabajó con nosotros el año pasado.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-015",
+      "locator": {
+        "kind": "offset",
+        "startChar": 916,
+        "endChar": 957
+      },
+      "speaker": "Laura",
+      "text": "De acuerdo, yo me encargo de contactarla.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-016",
+      "locator": {
+        "kind": "offset",
+        "startChar": 958,
+        "endChar": 993
+      },
+      "speaker": "Marta",
+      "text": "¿Cuándo es la fecha de lanzamiento?",
+      "source": "user-text"
+    },
+    {
+      "id": "S-017",
+      "locator": {
+        "kind": "offset",
+        "startChar": 994,
+        "endChar": 1041
+      },
+      "speaker": "Laura",
+      "text": "El lanzamiento está fijado para el 30 de abril.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-018",
+      "locator": {
+        "kind": "offset",
+        "startChar": 1042,
+        "endChar": 1123
+      },
+      "speaker": "Pablo",
+      "text": "Es ajustado, pero creo que llegamos si cerramos la integración bancaria en marzo.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-019",
+      "locator": {
+        "kind": "offset",
+        "startChar": 1124,
+        "endChar": 1182
+      },
+      "speaker": "Laura",
+      "text": "Entonces la próxima reunión será el 5 de marzo a las diez.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-020",
+      "locator": {
+        "kind": "offset",
+        "startChar": 1183,
+        "endChar": 1226
+      },
+      "speaker": "Marta",
+      "text": "Anotado. Yo preparo la demo para esa fecha.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-021",
+      "locator": {
+        "kind": "offset",
+        "startChar": 1227,
+        "endChar": 1325
+      },
+      "speaker": "Laura",
+      "text": "Resumen de acuerdos: Pablo confirma la API el jueves, yo contacto a Lucía y Marta prepara la demo.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-022",
+      "locator": {
+        "kind": "offset",
+        "startChar": 1326,
+        "endChar": 1360
+      },
+      "speaker": "Laura",
+      "text": "Gracias a todos, hasta la próxima.",
+      "source": "user-text"
+    }
+  ]
+}

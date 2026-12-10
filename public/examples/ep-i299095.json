@@ -1,0 +1,3295 @@
+{
+ "_source": {
+  "title": "EP press conference on parliamentary midterms (9 Dec 2026), item I299095",
+  "credit": "© European Union, 2026 – Source: European Parliament",
+  "item": "https://multimedia.europarl.europa.eu/en/video/AV_I299095",
+  "media": "https://s3.eu-de.cloud-object-storage.appdomain.cloud/cos-ep-mp-multimedia-prod/I299095/I299095%5Bor-lo%5D.mp3",
+  "note": "Complete item, unedited.",
+  "transcript": "Unreviewed Whisper output (onnx-community/whisper-base_timestamped, fp32, CPU), made with eval/whisper/transcribe.ts on 2026-12-10. May contain recognition errors."
+ },
+ "id": "ep-i299095",
+ "kind": "audio",
+ "language": "en",
+ "durationSec": 1247.76,
+ "normalizationVersion": "1",
+ "segments": [
+  {
+   "id": "S-001",
+   "locator": {
+    "kind": "time",
+    "startSec": 0,
+    "endSec": 9.68
+   },
+   "speaker": null,
+   "text": "Good morning, everyone, and welcome to this joint press conference of EPP, S&D and Renew Europe.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-002",
+   "locator": {
+    "kind": "time",
+    "startSec": 9.68,
+    "endSec": 15.08
+   },
+   "speaker": null,
+   "text": "The chairs will make the opening remarks in order of group size, and then we take a",
+   "source": "whisper"
+  },
+  {
+   "id": "S-003",
+   "locator": {
+    "kind": "time",
+    "startSec": 15.08,
+    "endSec": 21.48
+   },
+   "speaker": null,
+   "text": "handful of questions. We will collect the questions, and then the leaders can respond.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-004",
+   "locator": {
+    "kind": "time",
+    "startSec": 21.48,
+    "endSec": 26.6
+   },
+   "speaker": null,
+   "text": "I'll give you the floor now to each chair in turn starting with",
+   "source": "whisper"
+  },
+  {
+   "id": "S-005",
+   "locator": {
+    "kind": "time",
+    "startSec": 26.6,
+    "endSec": 30.48
+   },
+   "speaker": null,
+   "text": "the largest group, EPP Chair, please, to have the floor.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-006",
+   "locator": {
+    "kind": "time",
+    "startSec": 30.48,
+    "endSec": 36.56
+   },
+   "speaker": null,
+   "text": "Yes, thank you so much. Thank you for your interest and for us a great moment in the middle",
+   "source": "whisper"
+  },
+  {
+   "id": "S-007",
+   "locator": {
+    "kind": "time",
+    "startSec": 36.56,
+    "endSec": 44.48
+   },
+   "speaker": null,
+   "text": "of this mandate. Having always in mind that in the European Parliament we have the people",
+   "source": "whisper"
+  },
+  {
+   "id": "S-008",
+   "locator": {
+    "kind": "time",
+    "startSec": 44.48,
+    "endSec": 45.76
+   },
+   "speaker": null,
+   "text": "in our constituency in mind. So people of Europe, 180 million people people in our constituency in mind.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-009",
+   "locator": {
+    "kind": "time",
+    "startSec": 45.76,
+    "endSec": 49
+   },
+   "speaker": null,
+   "text": "So people of Europe, 180 million people participated",
+   "source": "whisper"
+  },
+  {
+   "id": "S-010",
+   "locator": {
+    "kind": "time",
+    "startSec": 49,
+    "endSec": 53.36
+   },
+   "speaker": null,
+   "text": "in the last European elections, 180 million people.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-011",
+   "locator": {
+    "kind": "time",
+    "startSec": 53.36,
+    "endSec": 56.48
+   },
+   "speaker": null,
+   "text": "The second biggest democracy we represent in this house.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-012",
+   "locator": {
+    "kind": "time",
+    "startSec": 56.48,
+    "endSec": 58.16
+   },
+   "speaker": null,
+   "text": "So that is our responsibility.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-013",
+   "locator": {
+    "kind": "time",
+    "startSec": 58.16,
+    "endSec": 61.76
+   },
+   "speaker": null,
+   "text": "And the three groups in this house here on the podium",
+   "source": "whisper"
+  },
+  {
+   "id": "S-014",
+   "locator": {
+    "kind": "time",
+    "startSec": 61.76,
+    "endSec": 64.84
+   },
+   "speaker": null,
+   "text": "have a special responsibility to deal with these issues.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-015",
+   "locator": {
+    "kind": "time",
+    "startSec": 64.84,
+    "endSec": 71.28
+   },
+   "speaker": null,
+   "text": "And that's by today's also common in press conference, also, but we present a day to the public.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-016",
+   "locator": {
+    "kind": "time",
+    "startSec": 71.28,
+    "endSec": 72.72
+   },
+   "speaker": null,
+   "text": "We see a platform agreement.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-017",
+   "locator": {
+    "kind": "time",
+    "startSec": 72.72,
+    "endSec": 74.76
+   },
+   "speaker": null,
+   "text": "We negotiated in the last weeks.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-018",
+   "locator": {
+    "kind": "time",
+    "startSec": 74.76,
+    "endSec": 79.52
+   },
+   "speaker": null,
+   "text": "We assure that we are committed to deliver in the perspective of the citizens of Europe.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-019",
+   "locator": {
+    "kind": "time",
+    "startSec": 79.52,
+    "endSec": 83.56
+   },
+   "speaker": null,
+   "text": "And we are even ready to improve our cooperation for the next two and a half years, having the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-020",
+   "locator": {
+    "kind": "time",
+    "startSec": 83.56,
+    "endSec": 89.7
+   },
+   "speaker": null,
+   "text": "challenges until 2020, nine in mind. We need a strong, we need a modern Europe. We have competitiveness",
+   "source": "whisper"
+  },
+  {
+   "id": "S-021",
+   "locator": {
+    "kind": "time",
+    "startSec": 89.7,
+    "endSec": 94.34
+   },
+   "speaker": null,
+   "text": "questions, chop losses all over Europe. We have to fight for peace in Europe, Ukraine,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-022",
+   "locator": {
+    "kind": "time",
+    "startSec": 94.34,
+    "endSec": 98.86
+   },
+   "speaker": null,
+   "text": "in our mind. We have to fight now for a strong budget, MFF next week. So a lot of issues",
+   "source": "whisper"
+  },
+  {
+   "id": "S-023",
+   "locator": {
+    "kind": "time",
+    "startSec": 98.86,
+    "endSec": 105
+   },
+   "speaker": null,
+   "text": "are on the table. And in the platform, we are as EPP ready to deliver on these things,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-024",
+   "locator": {
+    "kind": "time",
+    "startSec": 105,
+    "endSec": 107.68
+   },
+   "speaker": null,
+   "text": "being also ready for being open to other groups.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-025",
+   "locator": {
+    "kind": "time",
+    "startSec": 107.68,
+    "endSec": 111.2
+   },
+   "speaker": null,
+   "text": "So we are the starting point, but also ready open for other groups.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-026",
+   "locator": {
+    "kind": "time",
+    "startSec": 111.2,
+    "endSec": 116.2
+   },
+   "speaker": null,
+   "text": "Uncertainty is in a way the new normal in our times,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-027",
+   "locator": {
+    "kind": "time",
+    "startSec": 116.2,
+    "endSec": 120
+   },
+   "speaker": null,
+   "text": "and that's why the message of today is also a message of stability,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-028",
+   "locator": {
+    "kind": "time",
+    "startSec": 120,
+    "endSec": 124
+   },
+   "speaker": null,
+   "text": "responsible governance, predictability,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-029",
+   "locator": {
+    "kind": "time",
+    "startSec": 124,
+    "endSec": 126.88
+   },
+   "speaker": null,
+   "text": "stop of fragmentation in the landscape, in",
+   "source": "whisper"
+  },
+  {
+   "id": "S-030",
+   "locator": {
+    "kind": "time",
+    "startSec": 126.88,
+    "endSec": 132.08
+   },
+   "speaker": null,
+   "text": "politics in our societies, a stable Europe under a strong leadership that is what we are",
+   "source": "whisper"
+  },
+  {
+   "id": "S-031",
+   "locator": {
+    "kind": "time",
+    "startSec": 132.08,
+    "endSec": 136.84
+   },
+   "speaker": null,
+   "text": "standing for. As an EPP group leader, I can report to you that a minute ago or a few minutes",
+   "source": "whisper"
+  },
+  {
+   "id": "S-032",
+   "locator": {
+    "kind": "time",
+    "startSec": 136.84,
+    "endSec": 143
+   },
+   "speaker": null,
+   "text": "ago we nominated Roberta Metzola again for being the candidate for the president of",
+   "source": "whisper"
+  },
+  {
+   "id": "S-033",
+   "locator": {
+    "kind": "time",
+    "startSec": 143,
+    "endSec": 148.84
+   },
+   "speaker": null,
+   "text": "this house. The last five years she gave a proof that she is a great president.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-034",
+   "locator": {
+    "kind": "time",
+    "startSec": 148.84,
+    "endSec": 152.4
+   },
+   "speaker": null,
+   "text": "She's a modern face representing a modern democracy,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-035",
+   "locator": {
+    "kind": "time",
+    "startSec": 152.4,
+    "endSec": 154.76
+   },
+   "speaker": null,
+   "text": "inspiring also people, young people.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-036",
+   "locator": {
+    "kind": "time",
+    "startSec": 154.76,
+    "endSec": 158
+   },
+   "speaker": null,
+   "text": "And I can report to you that the nomination",
+   "source": "whisper"
+  },
+  {
+   "id": "S-037",
+   "locator": {
+    "kind": "time",
+    "startSec": 158,
+    "endSec": 161.12
+   },
+   "speaker": null,
+   "text": "brought the result that we nominated her is 100% support.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-038",
+   "locator": {
+    "kind": "time",
+    "startSec": 161.12,
+    "endSec": 166.44
+   },
+   "speaker": null,
+   "text": "So full support inside and a secret ballot inside of the EPP family.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-039",
+   "locator": {
+    "kind": "time",
+    "startSec": 166.44,
+    "endSec": 170.8
+   },
+   "speaker": null,
+   "text": "And finally, this is also a message of stability",
+   "source": "whisper"
+  },
+  {
+   "id": "S-040",
+   "locator": {
+    "kind": "time",
+    "startSec": 170.8,
+    "endSec": 172.24
+   },
+   "speaker": null,
+   "text": "beyond the European Parliament.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-041",
+   "locator": {
+    "kind": "time",
+    "startSec": 172.24,
+    "endSec": 175.92
+   },
+   "speaker": null,
+   "text": "The three groups showed that we are ready to work together",
+   "source": "whisper"
+  },
+  {
+   "id": "S-042",
+   "locator": {
+    "kind": "time",
+    "startSec": 175.92,
+    "endSec": 178.24
+   },
+   "speaker": null,
+   "text": "is also a signal to the other institutions.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-043",
+   "locator": {
+    "kind": "time",
+    "startSec": 178.24,
+    "endSec": 181
+   },
+   "speaker": null,
+   "text": "We have, as was Al-Affandalein, a successful commission",
+   "source": "whisper"
+  },
+  {
+   "id": "S-044",
+   "locator": {
+    "kind": "time",
+    "startSec": 181,
+    "endSec": 184.08
+   },
+   "speaker": null,
+   "text": "president, and we're Santoni Acosta, a president of the council",
+   "source": "whisper"
+  },
+  {
+   "id": "S-045",
+   "locator": {
+    "kind": "time",
+    "startSec": 184.08,
+    "endSec": 186.5
+   },
+   "speaker": null,
+   "text": "who has to be reelected in a few months.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-046",
+   "locator": {
+    "kind": "time",
+    "startSec": 186.5,
+    "endSec": 191
+   },
+   "speaker": null,
+   "text": "So from a parliament's point of view we give also the signal of stability.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-047",
+   "locator": {
+    "kind": "time",
+    "startSec": 191,
+    "endSec": 201
+   },
+   "speaker": null,
+   "text": "And if you allow me to say as an EPP president I'm proud that we have two female presidents of the EPP institutions and one of them is from the biggest country, one of them is from the smallest country.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-048",
+   "locator": {
+    "kind": "time",
+    "startSec": 201,
+    "endSec": 207.4
+   },
+   "speaker": null,
+   "text": "So all of this is from an EPP point of view, a matter of recognition.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-049",
+   "locator": {
+    "kind": "time",
+    "startSec": 207.4,
+    "endSec": 208.88
+   },
+   "speaker": null,
+   "text": "So we are politically families.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-050",
+   "locator": {
+    "kind": "time",
+    "startSec": 208.88,
+    "endSec": 212.48
+   },
+   "speaker": null,
+   "text": "We represent different ideas, different office to our citizens.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-051",
+   "locator": {
+    "kind": "time",
+    "startSec": 212.48,
+    "endSec": 215.48
+   },
+   "speaker": null,
+   "text": "But we want to assure that we have one common idea.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-052",
+   "locator": {
+    "kind": "time",
+    "startSec": 215.48,
+    "endSec": 218.76
+   },
+   "speaker": null,
+   "text": "And that is, we believe in Europe, we love Europe.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-053",
+   "locator": {
+    "kind": "time",
+    "startSec": 218.76,
+    "endSec": 221
+   },
+   "speaker": null,
+   "text": "We want to develop Europe for the future.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-054",
+   "locator": {
+    "kind": "time",
+    "startSec": 221,
+    "endSec": 225.36
+   },
+   "speaker": null,
+   "text": "And that is, obviously, the big battle in front of us for the upcoming elections.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-055",
+   "locator": {
+    "kind": "time",
+    "startSec": 225.36,
+    "endSec": 227.88
+   },
+   "speaker": null,
+   "text": "So that's why I'm happy to be here together.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-056",
+   "locator": {
+    "kind": "time",
+    "startSec": 227.88,
+    "endSec": 228.88
+   },
+   "speaker": null,
+   "text": "This is the other group, colleagues,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-057",
+   "locator": {
+    "kind": "time",
+    "startSec": 228.88,
+    "endSec": 231.16
+   },
+   "speaker": null,
+   "text": "group, president, colleagues to present",
+   "source": "whisper"
+  },
+  {
+   "id": "S-058",
+   "locator": {
+    "kind": "time",
+    "startSec": 231.16,
+    "endSec": 232.16
+   },
+   "speaker": null,
+   "text": "the platform agreement.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-059",
+   "locator": {
+    "kind": "time",
+    "startSec": 234.08,
+    "endSec": 235.76
+   },
+   "speaker": null,
+   "text": "Hasn't he, Chair, please?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-060",
+   "locator": {
+    "kind": "time",
+    "startSec": 236.88,
+    "endSec": 238.28
+   },
+   "speaker": null,
+   "text": "Thank you and good afternoon.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-061",
+   "locator": {
+    "kind": "time",
+    "startSec": 238.28,
+    "endSec": 239.64
+   },
+   "speaker": null,
+   "text": "Good morning everybody.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-062",
+   "locator": {
+    "kind": "time",
+    "startSec": 239.64,
+    "endSec": 244.6
+   },
+   "speaker": null,
+   "text": "Thank you for to be here in this press conference",
+   "source": "whisper"
+  },
+  {
+   "id": "S-063",
+   "locator": {
+    "kind": "time",
+    "startSec": 244.6,
+    "endSec": 247
+   },
+   "speaker": null,
+   "text": "in an important moment for all of us and for",
+   "source": "whisper"
+  },
+  {
+   "id": "S-064",
+   "locator": {
+    "kind": "time",
+    "startSec": 247,
+    "endSec": 248
+   },
+   "speaker": null,
+   "text": "the European project.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-065",
+   "locator": {
+    "kind": "time",
+    "startSec": 248,
+    "endSec": 255.16
+   },
+   "speaker": null,
+   "text": "Today, we are here to present no just an agreement, but a major achievement for these three political",
+   "source": "whisper"
+  },
+  {
+   "id": "S-066",
+   "locator": {
+    "kind": "time",
+    "startSec": 255.16,
+    "endSec": 256.16
+   },
+   "speaker": null,
+   "text": "groups.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-067",
+   "locator": {
+    "kind": "time",
+    "startSec": 256.16,
+    "endSec": 261.5
+   },
+   "speaker": null,
+   "text": "We have reached an strong and forced cooperation agreement, and this is not a simple",
+   "source": "whisper"
+  },
+  {
+   "id": "S-068",
+   "locator": {
+    "kind": "time",
+    "startSec": 261.5,
+    "endSec": 264.16
+   },
+   "speaker": null,
+   "text": "agreement between political leaders.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-069",
+   "locator": {
+    "kind": "time",
+    "startSec": 264.16,
+    "endSec": 268.04
+   },
+   "speaker": null,
+   "text": "It is an agreement that goes from top to bottom,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-070",
+   "locator": {
+    "kind": "time",
+    "startSec": 268.04,
+    "endSec": 271.92
+   },
+   "speaker": null,
+   "text": "involving different levels of our political groups",
+   "source": "whisper"
+  },
+  {
+   "id": "S-071",
+   "locator": {
+    "kind": "time",
+    "startSec": 271.92,
+    "endSec": 275.32
+   },
+   "speaker": null,
+   "text": "and ensuring a cooperation across the board.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-072",
+   "locator": {
+    "kind": "time",
+    "startSec": 275.32,
+    "endSec": 279.6
+   },
+   "speaker": null,
+   "text": "We had a responsibility as a political family",
+   "source": "whisper"
+  },
+  {
+   "id": "S-073",
+   "locator": {
+    "kind": "time",
+    "startSec": 279.6,
+    "endSec": 282.32
+   },
+   "speaker": null,
+   "text": "to make this platform work.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-074",
+   "locator": {
+    "kind": "time",
+    "startSec": 282.32,
+    "endSec": 285.7
+   },
+   "speaker": null,
+   "text": "And to do that, we need a right agreement,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-075",
+   "locator": {
+    "kind": "time",
+    "startSec": 285.7,
+    "endSec": 288.14
+   },
+   "speaker": null,
+   "text": "a compie by a public presentation,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-076",
+   "locator": {
+    "kind": "time",
+    "startSec": 288.14,
+    "endSec": 290.04
+   },
+   "speaker": null,
+   "text": "and a clear public commitment.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-077",
+   "locator": {
+    "kind": "time",
+    "startSec": 290.04,
+    "endSec": 292.94
+   },
+   "speaker": null,
+   "text": "And this is what we are doing today.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-078",
+   "locator": {
+    "kind": "time",
+    "startSec": 292.94,
+    "endSec": 296.94
+   },
+   "speaker": null,
+   "text": "This is about policies and about politics.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-079",
+   "locator": {
+    "kind": "time",
+    "startSec": 296.94,
+    "endSec": 300.46
+   },
+   "speaker": null,
+   "text": "What we did that we want to see,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-080",
+   "locator": {
+    "kind": "time",
+    "startSec": 300.46,
+    "endSec": 302.62
+   },
+   "speaker": null,
+   "text": "first, a clear public commitment",
+   "source": "whisper"
+  },
+  {
+   "id": "S-081",
+   "locator": {
+    "kind": "time",
+    "startSec": 302.62,
+    "endSec": 305.92
+   },
+   "speaker": null,
+   "text": "for all three political groups to work together on the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-082",
+   "locator": {
+    "kind": "time",
+    "startSec": 305.92,
+    "endSec": 313.48
+   },
+   "speaker": null,
+   "text": "main policy areas and priorities. Second, a solid structure and clear working methods",
+   "source": "whisper"
+  },
+  {
+   "id": "S-083",
+   "locator": {
+    "kind": "time",
+    "startSec": 313.48,
+    "endSec": 320.2
+   },
+   "speaker": null,
+   "text": "to ensure that this cooperation is not just a political declaration, but something that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-084",
+   "locator": {
+    "kind": "time",
+    "startSec": 320.2,
+    "endSec": 326.36
+   },
+   "speaker": null,
+   "text": "delivers concrete results. But even more important content.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-085",
+   "locator": {
+    "kind": "time",
+    "startSec": 326.36,
+    "endSec": 331.2
+   },
+   "speaker": null,
+   "text": "We now have the century that we will be able to deliver",
+   "source": "whisper"
+  },
+  {
+   "id": "S-086",
+   "locator": {
+    "kind": "time",
+    "startSec": 331.2,
+    "endSec": 335.32
+   },
+   "speaker": null,
+   "text": "on the priorities that matter most to our citizens,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-087",
+   "locator": {
+    "kind": "time",
+    "startSec": 335.32,
+    "endSec": 337.24
+   },
+   "speaker": null,
+   "text": "because this is what we have to do.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-088",
+   "locator": {
+    "kind": "time",
+    "startSec": 337.24,
+    "endSec": 340.88
+   },
+   "speaker": null,
+   "text": "Think and work for our citizens.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-089",
+   "locator": {
+    "kind": "time",
+    "startSec": 340.88,
+    "endSec": 344.76
+   },
+   "speaker": null,
+   "text": "Concrete measures to reduce the cost of living.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-090",
+   "locator": {
+    "kind": "time",
+    "startSec": 344.76,
+    "endSec": 351.72
+   },
+   "speaker": null,
+   "text": "We have also secured the creation of a special committee on the cost of living and affordability.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-091",
+   "locator": {
+    "kind": "time",
+    "startSec": 351.72,
+    "endSec": 359.24
+   },
+   "speaker": null,
+   "text": "The support of a digital task is a new resource because we cannot do more with less.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-092",
+   "locator": {
+    "kind": "time",
+    "startSec": 359.24,
+    "endSec": 366.44
+   },
+   "speaker": null,
+   "text": "And we have secure commitment to the European social fund in the next multi-annual financial framework",
+   "source": "whisper"
+  },
+  {
+   "id": "S-093",
+   "locator": {
+    "kind": "time",
+    "startSec": 366.44,
+    "endSec": 373.64
+   },
+   "speaker": null,
+   "text": "because social investment, solidarity and support for people must remain at the heart of the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-094",
+   "locator": {
+    "kind": "time",
+    "startSec": 373.64,
+    "endSec": 375.52
+   },
+   "speaker": null,
+   "text": "European project.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-095",
+   "locator": {
+    "kind": "time",
+    "startSec": 375.52,
+    "endSec": 382.64
+   },
+   "speaker": null,
+   "text": "This is an instrument for cooperation but also an instrument to defend our political priorities,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-096",
+   "locator": {
+    "kind": "time",
+    "startSec": 382.64,
+    "endSec": 385.4
+   },
+   "speaker": null,
+   "text": "deliver for European citizens",
+   "source": "whisper"
+  },
+  {
+   "id": "S-097",
+   "locator": {
+    "kind": "time",
+    "startSec": 385.4,
+    "endSec": 388.36
+   },
+   "speaker": null,
+   "text": "and prevent populists from determining",
+   "source": "whisper"
+  },
+  {
+   "id": "S-098",
+   "locator": {
+    "kind": "time",
+    "startSec": 388.36,
+    "endSec": 390.92
+   },
+   "speaker": null,
+   "text": "the direction of our policies.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-099",
+   "locator": {
+    "kind": "time",
+    "startSec": 390.92,
+    "endSec": 391.76
+   },
+   "speaker": null,
+   "text": "Thank you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-100",
+   "locator": {
+    "kind": "time",
+    "startSec": 393.76,
+    "endSec": 395.76
+   },
+   "speaker": null,
+   "text": "Renews, Chair, please you have the floor.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-101",
+   "locator": {
+    "kind": "time",
+    "startSec": 395.76,
+    "endSec": 397.52
+   },
+   "speaker": null,
+   "text": "Thank you for being here this morning.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-102",
+   "locator": {
+    "kind": "time",
+    "startSec": 397.52,
+    "endSec": 400.64
+   },
+   "speaker": null,
+   "text": "So this is first.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-103",
+   "locator": {
+    "kind": "time",
+    "startSec": 400.64,
+    "endSec": 405
+   },
+   "speaker": null,
+   "text": "This is you having the three of us here on the stage.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-104",
+   "locator": {
+    "kind": "time",
+    "startSec": 405.72,
+    "endSec": 408.72
+   },
+   "speaker": null,
+   "text": "That's the spirit, the center holds.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-105",
+   "locator": {
+    "kind": "time",
+    "startSec": 408.72,
+    "endSec": 410.82
+   },
+   "speaker": null,
+   "text": "I think this is a good day for Europe,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-106",
+   "locator": {
+    "kind": "time",
+    "startSec": 410.82,
+    "endSec": 414.68
+   },
+   "speaker": null,
+   "text": "a unity giving us the power to move Europe forward.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-107",
+   "locator": {
+    "kind": "time",
+    "startSec": 414.68,
+    "endSec": 417.04
+   },
+   "speaker": null,
+   "text": "Our three groups have committed to a joint",
+   "source": "whisper"
+  },
+  {
+   "id": "S-108",
+   "locator": {
+    "kind": "time",
+    "startSec": 417.04,
+    "endSec": 419.28
+   },
+   "speaker": null,
+   "text": "pro-European way to work together.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-109",
+   "locator": {
+    "kind": "time",
+    "startSec": 419.28,
+    "endSec": 422.12
+   },
+   "speaker": null,
+   "text": "We agreed on a new quality and new mindset",
+   "source": "whisper"
+  },
+  {
+   "id": "S-110",
+   "locator": {
+    "kind": "time",
+    "startSec": 422.12,
+    "endSec": 425
+   },
+   "speaker": null,
+   "text": "when it comes to shape legislation in this house.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-111",
+   "locator": {
+    "kind": "time",
+    "startSec": 425,
+    "endSec": 430.76
+   },
+   "speaker": null,
+   "text": "Share priorities and a consistent, structured way of working together in order to deliver",
+   "source": "whisper"
+  },
+  {
+   "id": "S-112",
+   "locator": {
+    "kind": "time",
+    "startSec": 430.76,
+    "endSec": 432.76
+   },
+   "speaker": null,
+   "text": "for our citizens.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-113",
+   "locator": {
+    "kind": "time",
+    "startSec": 432.76,
+    "endSec": 438.24
+   },
+   "speaker": null,
+   "text": "This new way will bring more political ownership and responsibility in the joint spirit we commit",
+   "source": "whisper"
+  },
+  {
+   "id": "S-114",
+   "locator": {
+    "kind": "time",
+    "startSec": 438.24,
+    "endSec": 439.4
+   },
+   "speaker": null,
+   "text": "to.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-115",
+   "locator": {
+    "kind": "time",
+    "startSec": 439.4,
+    "endSec": 446.68
+   },
+   "speaker": null,
+   "text": "It is a solid achievement of renewed cooperation going beyond cooperation at leaders level.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-116",
+   "locator": {
+    "kind": "time",
+    "startSec": 446.68,
+    "endSec": 451.44
+   },
+   "speaker": null,
+   "text": "Together we commit to be the constructive driving force",
+   "source": "whisper"
+  },
+  {
+   "id": "S-117",
+   "locator": {
+    "kind": "time",
+    "startSec": 451.44,
+    "endSec": 453.8
+   },
+   "speaker": null,
+   "text": "of the political center in this house.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-118",
+   "locator": {
+    "kind": "time",
+    "startSec": 453.8,
+    "endSec": 456.72
+   },
+   "speaker": null,
+   "text": "We owe these to our citizens to deliver",
+   "source": "whisper"
+  },
+  {
+   "id": "S-119",
+   "locator": {
+    "kind": "time",
+    "startSec": 456.72,
+    "endSec": 461.28
+   },
+   "speaker": null,
+   "text": "on a pro-European institutional stability and continuity.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-120",
+   "locator": {
+    "kind": "time",
+    "startSec": 461.28,
+    "endSec": 464.2
+   },
+   "speaker": null,
+   "text": "Key for our economy and for our freedom.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-121",
+   "locator": {
+    "kind": "time",
+    "startSec": 464.2,
+    "endSec": 466.7
+   },
+   "speaker": null,
+   "text": "For our collective steadfast and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-122",
+   "locator": {
+    "kind": "time",
+    "startSec": 466.7,
+    "endSec": 473.08
+   },
+   "speaker": null,
+   "text": "very very important for Ukraine as a priority at the heart of our joint action. When it comes",
+   "source": "whisper"
+  },
+  {
+   "id": "S-123",
+   "locator": {
+    "kind": "time",
+    "startSec": 473.08,
+    "endSec": 478.82
+   },
+   "speaker": null,
+   "text": "to joint action, policy is picking. When Europe is delighted having encode in our future",
+   "source": "whisper"
+  },
+  {
+   "id": "S-124",
+   "locator": {
+    "kind": "time",
+    "startSec": 478.82,
+    "endSec": 487.08
+   },
+   "speaker": null,
+   "text": "work, priorities such as removing barriers in the single market, civilian drones, geoterm, energy action plan,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-125",
+   "locator": {
+    "kind": "time",
+    "startSec": 487.08,
+    "endSec": 490.32
+   },
+   "speaker": null,
+   "text": "working together on AI, the automotive package,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-126",
+   "locator": {
+    "kind": "time",
+    "startSec": 490.32,
+    "endSec": 491.88
+   },
+   "speaker": null,
+   "text": "public procurement reform,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-127",
+   "locator": {
+    "kind": "time",
+    "startSec": 491.88,
+    "endSec": 496.08
+   },
+   "speaker": null,
+   "text": "or the new kids act to name just a few.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-128",
+   "locator": {
+    "kind": "time",
+    "startSec": 496.08,
+    "endSec": 497.52
+   },
+   "speaker": null,
+   "text": "Let's be clear.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-129",
+   "locator": {
+    "kind": "time",
+    "startSec": 497.52,
+    "endSec": 502.4
+   },
+   "speaker": null,
+   "text": "In a certain world, we as the pro-European center,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-130",
+   "locator": {
+    "kind": "time",
+    "startSec": 502.4,
+    "endSec": 507
+   },
+   "speaker": null,
+   "text": "we have the responsibility to uphold our shared values and deliver lasting",
+   "source": "whisper"
+  },
+  {
+   "id": "S-131",
+   "locator": {
+    "kind": "time",
+    "startSec": 507,
+    "endSec": 515.48
+   },
+   "speaker": null,
+   "text": "results. To make life more affordable for Europeans, regular, reliable and structured coordination",
+   "source": "whisper"
+  },
+  {
+   "id": "S-132",
+   "locator": {
+    "kind": "time",
+    "startSec": 515.48,
+    "endSec": 520.84
+   },
+   "speaker": null,
+   "text": "among our three groups at all levels will help us on our action to build the trust we need",
+   "source": "whisper"
+  },
+  {
+   "id": "S-133",
+   "locator": {
+    "kind": "time",
+    "startSec": 520.84,
+    "endSec": 530.48
+   },
+   "speaker": null,
+   "text": "to deliver for the citizens. I would like to thank you, Darmandred, the Erache, for the negotiated heart, but we kept the discussions",
+   "source": "whisper"
+  },
+  {
+   "id": "S-134",
+   "locator": {
+    "kind": "time",
+    "startSec": 530.48,
+    "endSec": 536.8
+   },
+   "speaker": null,
+   "text": "professional, determined and in a friendly tone. So let's continue with that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-135",
+   "locator": {
+    "kind": "time",
+    "startSec": 536.8,
+    "endSec": 541.84
+   },
+   "speaker": null,
+   "text": "spirit. So we are ready to shape the next few years together and deliver on what",
+   "source": "whisper"
+  },
+  {
+   "id": "S-136",
+   "locator": {
+    "kind": "time",
+    "startSec": 541.84,
+    "endSec": 545.88
+   },
+   "speaker": null,
+   "text": "we have committed and have agreed on for a stronger, prosperous,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-137",
+   "locator": {
+    "kind": "time",
+    "startSec": 545.88,
+    "endSec": 548.88
+   },
+   "speaker": null,
+   "text": "safer, and just our Europe. Thank you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-138",
+   "locator": {
+    "kind": "time",
+    "startSec": 548.88,
+    "endSec": 553.64
+   },
+   "speaker": null,
+   "text": "Thank you very much to all our platform leaders. We have the time for a handful of questions",
+   "source": "whisper"
+  },
+  {
+   "id": "S-139",
+   "locator": {
+    "kind": "time",
+    "startSec": 553.64,
+    "endSec": 563.68
+   },
+   "speaker": null,
+   "text": "I go just in the middle of a gentle Europe. Maybe take just three, like, back there, Valeria.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-140",
+   "locator": {
+    "kind": "time",
+    "startSec": 563.68,
+    "endSec": 566.32
+   },
+   "speaker": null,
+   "text": "And we take another round.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-141",
+   "locator": {
+    "kind": "time",
+    "startSec": 566.32,
+    "endSec": 571.04
+   },
+   "speaker": null,
+   "text": "Laura, maybe we will look how much time we have.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-142",
+   "locator": {
+    "kind": "time",
+    "startSec": 571.04,
+    "endSec": 575.6
+   },
+   "speaker": null,
+   "text": "We collect it, and then we just go for our first round.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-143",
+   "locator": {
+    "kind": "time",
+    "startSec": 575.6,
+    "endSec": 577.2
+   },
+   "speaker": null,
+   "text": "Yes, good morning, Mattubion,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-144",
+   "locator": {
+    "kind": "time",
+    "startSec": 577.2,
+    "endSec": 580.56
+   },
+   "speaker": null,
+   "text": "I'm from France, it's not going to be a joke.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-145",
+   "locator": {
+    "kind": "time",
+    "startSec": 580.56,
+    "endSec": 582.76
+   },
+   "speaker": null,
+   "text": "And what we have to understand is that with this agreement,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-146",
+   "locator": {
+    "kind": "time",
+    "startSec": 582.76,
+    "endSec": 586.92
+   },
+   "speaker": null,
+   "text": "there will be no candidacy, SND and renew",
+   "source": "whisper"
+  },
+  {
+   "id": "S-147",
+   "locator": {
+    "kind": "time",
+    "startSec": 586.92,
+    "endSec": 591.4
+   },
+   "speaker": null,
+   "text": "to the presidential election in January.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-148",
+   "locator": {
+    "kind": "time",
+    "startSec": 591.4,
+    "endSec": 597.68
+   },
+   "speaker": null,
+   "text": "The PPE estimates that for the European elections of 2009, the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-149",
+   "locator": {
+    "kind": "time",
+    "startSec": 597.68,
+    "endSec": 602.68
+   },
+   "speaker": null,
+   "text": "third policy will not be neither left nor the center, it will be the extreme right.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-150",
+   "locator": {
+    "kind": "time",
+    "startSec": 602.68,
+    "endSec": 608
+   },
+   "speaker": null,
+   "text": "So in fact, it is not what what the European electors are doing.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-151",
+   "locator": {
+    "kind": "time",
+    "startSec": 608,
+    "endSec": 617
+   },
+   "speaker": null,
+   "text": "The majority of the fans of Arleijn are lacking in the text and the text.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-152",
+   "locator": {
+    "kind": "time",
+    "startSec": 617,
+    "endSec": 621
+   },
+   "speaker": null,
+   "text": "And finally, to send the answer to the PPE,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-153",
+   "locator": {
+    "kind": "time",
+    "startSec": 621,
+    "endSec": 631
+   },
+   "speaker": null,
+   "text": "to make an alliance with the right extreme to establish, in some cases, the European project.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-154",
+   "locator": {
+    "kind": "time",
+    "startSec": 635,
+    "endSec": 638
+   },
+   "speaker": null,
+   "text": "And should I continue?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-155",
+   "locator": {
+    "kind": "time",
+    "startSec": 638,
+    "endSec": 640
+   },
+   "speaker": null,
+   "text": "Yeah, Valeria, please.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-156",
+   "locator": {
+    "kind": "time",
+    "startSec": 640,
+    "endSec": 647.98
+   },
+   "speaker": null,
+   "text": "Yes. Valeria and Ike for DPA have a question to Manfred Weber about the topics in which the possibility of seeking alternative",
+   "source": "whisper"
+  },
+  {
+   "id": "S-157",
+   "locator": {
+    "kind": "time",
+    "startSec": 647.98,
+    "endSec": 655.22
+   },
+   "speaker": null,
+   "text": "majorities was also to be kept open, which are the most important topics here for you. And why do you think that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-158",
+   "locator": {
+    "kind": "time",
+    "startSec": 655.22,
+    "endSec": 661.3
+   },
+   "speaker": null,
+   "text": "reaching agreements with the centrist groups may not necessarily be possible in these topics?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-159",
+   "locator": {
+    "kind": "time",
+    "startSec": 663.8,
+    "endSec": 666
+   },
+   "speaker": null,
+   "text": "And our yes. Thank you. Laura Tharnotha for the Spanish News Agency. I our yes, Laura.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-160",
+   "locator": {
+    "kind": "time",
+    "startSec": 666,
+    "endSec": 669
+   },
+   "speaker": null,
+   "text": "Laura Sanota for the Spanish News Agency.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-161",
+   "locator": {
+    "kind": "time",
+    "startSec": 669,
+    "endSec": 672
+   },
+   "speaker": null,
+   "text": "I was wondering if you could explain particularly for Mrs.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-162",
+   "locator": {
+    "kind": "time",
+    "startSec": 672,
+    "endSec": 680
+   },
+   "speaker": null,
+   "text": "Hire and Mrs. García what's the value of a deal that contains the issues that you already knew that you mostly agreed on and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-163",
+   "locator": {
+    "kind": "time",
+    "startSec": 680,
+    "endSec": 685.68
+   },
+   "speaker": null,
+   "text": "how the most difficult pieces of legislation where these new methods of work could be",
+   "source": "whisper"
+  },
+  {
+   "id": "S-164",
+   "locator": {
+    "kind": "time",
+    "startSec": 685.68,
+    "endSec": 691.12
+   },
+   "speaker": null,
+   "text": "useful to reach deals and especially a deal that does not include any measures or sanctions",
+   "source": "whisper"
+  },
+  {
+   "id": "S-165",
+   "locator": {
+    "kind": "time",
+    "startSec": 691.12,
+    "endSec": 695.96
+   },
+   "speaker": null,
+   "text": "if anyone leaves that it's mostly based on good faith. Thank you.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-166",
+   "locator": {
+    "kind": "time",
+    "startSec": 695.96,
+    "endSec": 703.88
+   },
+   "speaker": null,
+   "text": "Okay, for now, so we go to the leaders and start on my right, please, you have the floor.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-167",
+   "locator": {
+    "kind": "time",
+    "startSec": 703.88,
+    "endSec": 706.08
+   },
+   "speaker": null,
+   "text": "So thank you so much for the questions and considerations.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-168",
+   "locator": {
+    "kind": "time",
+    "startSec": 706.08,
+    "endSec": 711.72
+   },
+   "speaker": null,
+   "text": "So first of all, you said that in the topics",
+   "source": "whisper"
+  },
+  {
+   "id": "S-169",
+   "locator": {
+    "kind": "time",
+    "startSec": 711.72,
+    "endSec": 715.52
+   },
+   "speaker": null,
+   "text": "on the platform agreement that these are the issues where",
+   "source": "whisper"
+  },
+  {
+   "id": "S-170",
+   "locator": {
+    "kind": "time",
+    "startSec": 715.52,
+    "endSec": 716.76
+   },
+   "speaker": null,
+   "text": "it's easier to agree.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-171",
+   "locator": {
+    "kind": "time",
+    "startSec": 716.76,
+    "endSec": 721.16
+   },
+   "speaker": null,
+   "text": "I can assure you it's on all the issues difficult to agree",
+   "source": "whisper"
+  },
+  {
+   "id": "S-172",
+   "locator": {
+    "kind": "time",
+    "startSec": 721.16,
+    "endSec": 723.56
+   },
+   "speaker": null,
+   "text": "because we are representing different groups.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-173",
+   "locator": {
+    "kind": "time",
+    "startSec": 723.56,
+    "endSec": 734
+   },
+   "speaker": null,
+   "text": "And by the way, if you allow me to say this because I read in some of the comments that there is a question about the relationship between the leaders, I don't see it like this.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-174",
+   "locator": {
+    "kind": "time",
+    "startSec": 734,
+    "endSec": 740
+   },
+   "speaker": null,
+   "text": "We are representing our groups, but as personal, on personal level, we have very good meetings.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-175",
+   "locator": {
+    "kind": "time",
+    "startSec": 740,
+    "endSec": 748.7
+   },
+   "speaker": null,
+   "text": "Valerie said that there is really constructive co-ed atmosphere among us, where we are know about our responsibility and know what we have to deliver.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-176",
+   "locator": {
+    "kind": "time",
+    "startSec": 748.7,
+    "endSec": 752.4
+   },
+   "speaker": null,
+   "text": "Again, having said that this is not an easy-going thing.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-177",
+   "locator": {
+    "kind": "time",
+    "startSec": 752.4,
+    "endSec": 753.4
+   },
+   "speaker": null,
+   "text": "That's why we confirmed.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-178",
+   "locator": {
+    "kind": "time",
+    "startSec": 753.4,
+    "endSec": 754.6
+   },
+   "speaker": null,
+   "text": "And also from my point of view,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-179",
+   "locator": {
+    "kind": "time",
+    "startSec": 754.6,
+    "endSec": 756.3
+   },
+   "speaker": null,
+   "text": "I fully want to confirm the new working",
+   "source": "whisper"
+  },
+  {
+   "id": "S-180",
+   "locator": {
+    "kind": "time",
+    "startSec": 756.3,
+    "endSec": 759.8
+   },
+   "speaker": null,
+   "text": "method because that is what is in a way the innovation",
+   "source": "whisper"
+  },
+  {
+   "id": "S-181",
+   "locator": {
+    "kind": "time",
+    "startSec": 759.8,
+    "endSec": 763.5
+   },
+   "speaker": null,
+   "text": "in this text that we clarify what do we do in the preparatory work",
+   "source": "whisper"
+  },
+  {
+   "id": "S-182",
+   "locator": {
+    "kind": "time",
+    "startSec": 763.5,
+    "endSec": 768.98
+   },
+   "speaker": null,
+   "text": "with the commission and then afterwards in the legislative work in the house that we have agreed on this new",
+   "source": "whisper"
+  },
+  {
+   "id": "S-183",
+   "locator": {
+    "kind": "time",
+    "startSec": 768.98,
+    "endSec": 774.36
+   },
+   "speaker": null,
+   "text": "working message to assure ourselves that we have to do it inside of the platform.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-184",
+   "locator": {
+    "kind": "time",
+    "startSec": 774.36,
+    "endSec": 779.8
+   },
+   "speaker": null,
+   "text": "And I want to give you already a proof because for next week in Strasbourg this platform",
+   "source": "whisper"
+  },
+  {
+   "id": "S-185",
+   "locator": {
+    "kind": "time",
+    "startSec": 779.8,
+    "endSec": 784.3
+   },
+   "speaker": null,
+   "text": "has agreed on the cost package which is was an important issue.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-186",
+   "locator": {
+    "kind": "time",
+    "startSec": 784.3,
+    "endSec": 791.32
+   },
+   "speaker": null,
+   "text": "Find a good balance between economic challenges and the need of investment in climate protection.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-187",
+   "locator": {
+    "kind": "time",
+    "startSec": 791.32,
+    "endSec": 798.32
+   },
+   "speaker": null,
+   "text": "And the second agreement last night was about the Monday night was about the Industrial",
+   "source": "whisper"
+  },
+  {
+   "id": "S-188",
+   "locator": {
+    "kind": "time",
+    "startSec": 798.32,
+    "endSec": 803.32
+   },
+   "speaker": null,
+   "text": "Accelerator Act, also not an easy task inside of the groups to find a common understanding,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-189",
+   "locator": {
+    "kind": "time",
+    "startSec": 803.32,
+    "endSec": 810.08
+   },
+   "speaker": null,
+   "text": "but we have found it together and we do it together then in Strasbourg to vote on these two very important economic files.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-190",
+   "locator": {
+    "kind": "time",
+    "startSec": 810.08,
+    "endSec": 814.8
+   },
+   "speaker": null,
+   "text": "So in a way we see already in practical terms that it can work if we as leaders give",
+   "source": "whisper"
+  },
+  {
+   "id": "S-191",
+   "locator": {
+    "kind": "time",
+    "startSec": 814.8,
+    "endSec": 819.08
+   },
+   "speaker": null,
+   "text": "also clear direction and that is what we are doing today.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-192",
+   "locator": {
+    "kind": "time",
+    "startSec": 819.08,
+    "endSec": 820.08
+   },
+   "speaker": null,
+   "text": "Thank you very much.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-193",
+   "locator": {
+    "kind": "time",
+    "startSec": 820.08,
+    "endSec": 822.88
+   },
+   "speaker": null,
+   "text": "According to Group Size, SMD please, you have the floor.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-194",
+   "locator": {
+    "kind": "time",
+    "startSec": 822.88,
+    "endSec": 825.96
+   },
+   "speaker": null,
+   "text": "Thank you for the questions and I will respond in Spanish.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-195",
+   "locator": {
+    "kind": "time",
+    "startSec": 825.96,
+    "endSec": 829.96
+   },
+   "speaker": null,
+   "text": "Maybe some of you will let the translation.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-196",
+   "locator": {
+    "kind": "time",
+    "startSec": 829.96,
+    "endSec": 839.56
+   },
+   "speaker": null,
+   "text": "¿Seguramente muchos de ustedes me han oído responder a preguntas en distintos momentos",
+   "source": "whisper"
+  },
+  {
+   "id": "S-197",
+   "locator": {
+    "kind": "time",
+    "startSec": 839.56,
+    "endSec": 845.36
+   },
+   "speaker": null,
+   "text": "en los que hemos tenido oportunidad de encontrarnos con ustedes sobre estas negociaciones? Y desde hace unos meses desde el inicio de los trabajos... he has had the opportunity to meet us with you about these negotiations.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-198",
+   "locator": {
+    "kind": "time",
+    "startSec": 845.36,
+    "endSec": 851.52
+   },
+   "speaker": null,
+   "text": "And since a few months ago, from the beginning of the parliamentary work, after the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-199",
+   "locator": {
+    "kind": "time",
+    "startSec": 851.52,
+    "endSec": 856.6
+   },
+   "speaker": null,
+   "text": "summer, I have insisted a lot on a message that I think is important and that I want to",
+   "source": "whisper"
+  },
+  {
+   "id": "S-200",
+   "locator": {
+    "kind": "time",
+    "startSec": 856.6,
+    "endSec": 860.04
+   },
+   "speaker": null,
+   "text": "today give the importance that deserves.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-201",
+   "locator": {
+    "kind": "time",
+    "startSec": 860.04,
+    "endSec": 864.72
+   },
+   "speaker": null,
+   "text": "And it is that these negotiations will not be negotiations, at use, as in other",
+   "source": "whisper"
+  },
+  {
+   "id": "S-202",
+   "locator": {
+    "kind": "time",
+    "startSec": 864.72,
+    "endSec": 866.12
+   },
+   "speaker": null,
+   "text": "because Europe has many challenges, because there are many And it's that these negotiations are not going to be negotiations, at least, as in other occasions.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-203",
+   "locator": {
+    "kind": "time",
+    "startSec": 866.12,
+    "endSec": 869.04
+   },
+   "speaker": null,
+   "text": "Because Europe has many challenges.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-204",
+   "locator": {
+    "kind": "time",
+    "startSec": 869.04,
+    "endSec": 871.4
+   },
+   "speaker": null,
+   "text": "Because there are many uncertainties.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-205",
+   "locator": {
+    "kind": "time",
+    "startSec": 871.4,
+    "endSec": 875
+   },
+   "speaker": null,
+   "text": "Because in our citizens, there are many problems",
+   "source": "whisper"
+  },
+  {
+   "id": "S-206",
+   "locator": {
+    "kind": "time",
+    "startSec": 875,
+    "endSec": 876.8
+   },
+   "speaker": null,
+   "text": "in their daily life.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-207",
+   "locator": {
+    "kind": "time",
+    "startSec": 876.8,
+    "endSec": 880.84
+   },
+   "speaker": null,
+   "text": "They don't need us to be frustrated",
+   "source": "whisper"
+  },
+  {
+   "id": "S-208",
+   "locator": {
+    "kind": "time",
+    "startSec": 880.84,
+    "endSec": 883.84
+   },
+   "speaker": null,
+   "text": "in discussions exclusively about who will",
+   "source": "whisper"
+  },
+  {
+   "id": "S-209",
+   "locator": {
+    "kind": "time",
+    "startSec": 883.84,
+    "endSec": 885
+   },
+   "speaker": null,
+   "text": "preside. And therefore, insisting during all these months that negotiation... in discussions exclusively about who will be present.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-210",
+   "locator": {
+    "kind": "time",
+    "startSec": 885,
+    "endSec": 889
+   },
+   "speaker": null,
+   "text": "Therefore, I insisted, during all these months,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-211",
+   "locator": {
+    "kind": "time",
+    "startSec": 889,
+    "endSec": 892
+   },
+   "speaker": null,
+   "text": "that negotiation was something serious",
+   "source": "whisper"
+  },
+  {
+   "id": "S-212",
+   "locator": {
+    "kind": "time",
+    "startSec": 892,
+    "endSec": 895
+   },
+   "speaker": null,
+   "text": "and it is a commitment that we all assume",
+   "source": "whisper"
+  },
+  {
+   "id": "S-213",
+   "locator": {
+    "kind": "time",
+    "startSec": 895,
+    "endSec": 899
+   },
+   "speaker": null,
+   "text": "to be able to take out policies that today Europe needs",
+   "source": "whisper"
+  },
+  {
+   "id": "S-214",
+   "locator": {
+    "kind": "time",
+    "startSec": 899,
+    "endSec": 903
+   },
+   "speaker": null,
+   "text": "to impose on the citizens' faces,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-215",
+   "locator": {
+    "kind": "time",
+    "startSec": 903,
+    "endSec": 908
+   },
+   "speaker": null,
+   "text": "that the European project can be better and continue to be more useful.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-216",
+   "locator": {
+    "kind": "time",
+    "startSec": 908,
+    "endSec": 912
+   },
+   "speaker": null,
+   "text": "That is the answer that today I agree with.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-217",
+   "locator": {
+    "kind": "time",
+    "startSec": 912,
+    "endSec": 919
+   },
+   "speaker": null,
+   "text": "A answer about what citizens need, about how we can do the increase in the cost of life,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-218",
+   "locator": {
+    "kind": "time",
+    "startSec": 919,
+    "endSec": 924
+   },
+   "speaker": null,
+   "text": "about how Europe has to respond before challenges such as climate change,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-219",
+   "locator": {
+    "kind": "time",
+    "startSec": 924,
+    "endSec": 929.76
+   },
+   "speaker": null,
+   "text": "or as it is to return hope to to workers and European workers in a world of",
+   "source": "whisper"
+  },
+  {
+   "id": "S-220",
+   "locator": {
+    "kind": "time",
+    "startSec": 929.76,
+    "endSec": 935.12
+   },
+   "speaker": null,
+   "text": "uncertainty. As it is a Europe that is maintained firm in the defense of the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-221",
+   "locator": {
+    "kind": "time",
+    "startSec": 935.12,
+    "endSec": 940.96
+   },
+   "speaker": null,
+   "text": "international and European values facing other challenges that come out and",
+   "source": "whisper"
+  },
+  {
+   "id": "S-222",
+   "locator": {
+    "kind": "time",
+    "startSec": 940.96,
+    "endSec": 948.04
+   },
+   "speaker": null,
+   "text": "that we are actually planning problems. That is the responsibility that we have in these moments as Europeans. And for that we have to organize. de fuera y que nos plantean verdaderos problemas. Esa es la responsabilidad que tenemos en estos momentos como europeos.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-223",
+   "locator": {
+    "kind": "time",
+    "startSec": 948.04,
+    "endSec": 951.28
+   },
+   "speaker": null,
+   "text": "Y para eso tenemos que organizar esta casa, por supuesto.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-224",
+   "locator": {
+    "kind": "time",
+    "startSec": 951.28,
+    "endSec": 957.88
+   },
+   "speaker": null,
+   "text": "Y para eso vamos a tener que decidir en el mes de enero quien va a presidir la casa",
+   "source": "whisper"
+  },
+  {
+   "id": "S-225",
+   "locator": {
+    "kind": "time",
+    "startSec": 957.88,
+    "endSec": 963.32
+   },
+   "speaker": null,
+   "text": "del Parlamento europeo y por eso vamos apoyar a Roberto Metsola como presidenta del",
+   "source": "whisper"
+  },
+  {
+   "id": "S-226",
+   "locator": {
+    "kind": "time",
+    "startSec": 963.32,
+    "endSec": 964.56
+   },
+   "speaker": null,
+   "text": "Parlamento europeo.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-227",
+   "locator": {
+    "kind": "time",
+    "startSec": 964.56,
+    "endSec": 970.88
+   },
+   "speaker": null,
+   "text": "And that's why we're going to support the power of the three groups that are here today,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-228",
+   "locator": {
+    "kind": "time",
+    "startSec": 970.88,
+    "endSec": 977.4
+   },
+   "speaker": null,
+   "text": "a labor and an institutional presence as a means to give the guarantee of stability",
+   "source": "whisper"
+  },
+  {
+   "id": "S-229",
+   "locator": {
+    "kind": "time",
+    "startSec": 977.4,
+    "endSec": 980.56
+   },
+   "speaker": null,
+   "text": "that Europe needs at this moment.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-230",
+   "locator": {
+    "kind": "time",
+    "startSec": 980.56,
+    "endSec": 983.04
+   },
+   "speaker": null,
+   "text": "I insist.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-231",
+   "locator": {
+    "kind": "time",
+    "startSec": 983.04,
+    "endSec": 990
+   },
+   "speaker": null,
+   "text": "I understand that we have our own dynamics, but we put ourselves in the",
+   "source": "whisper"
+  },
+  {
+   "id": "S-232",
+   "locator": {
+    "kind": "time",
+    "startSec": 990,
+    "endSec": 999
+   },
+   "speaker": null,
+   "text": "person of a citizen, of Berlin, of Lyon, or of a town of Valladolid, of my city.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-233",
+   "locator": {
+    "kind": "time",
+    "startSec": 999,
+    "endSec": 1009
+   },
+   "speaker": null,
+   "text": "They are not concerned about these discussions, they are concerned about whether Europe will respond to their problems.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-234",
+   "locator": {
+    "kind": "time",
+    "startSec": 1009,
+    "endSec": 1012
+   },
+   "speaker": null,
+   "text": "And we are what we do with this agreement,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-235",
+   "locator": {
+    "kind": "time",
+    "startSec": 1012,
+    "endSec": 1016.4
+   },
+   "speaker": null,
+   "text": "it is to assume a compromise and to say that we want to work so that it is.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-236",
+   "locator": {
+    "kind": "time",
+    "startSec": 1016.4,
+    "endSec": 1020.4
+   },
+   "speaker": null,
+   "text": "From there, there has also been a question about the work methods,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-237",
+   "locator": {
+    "kind": "time",
+    "startSec": 1020.4,
+    "endSec": 1025.2
+   },
+   "speaker": null,
+   "text": "obviously the political agreement speaks of the content of these policies,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-238",
+   "locator": {
+    "kind": "time",
+    "startSec": 1025.2,
+    "endSec": 1029.92
+   },
+   "speaker": null,
+   "text": "it also speaks of a permanent structure to make it possible that what we have",
+   "source": "whisper"
+  },
+  {
+   "id": "S-239",
+   "locator": {
+    "kind": "time",
+    "startSec": 1029.92,
+    "endSec": 1034.32
+   },
+   "speaker": null,
+   "text": "agreed to is completed. Obviously, first, it has to be a principle of trust",
+   "source": "whisper"
+  },
+  {
+   "id": "S-240",
+   "locator": {
+    "kind": "time",
+    "startSec": 1034.32,
+    "endSec": 1039.28
+   },
+   "speaker": null,
+   "text": "between us, but also we have created a permanent structure between the three groups",
+   "source": "whisper"
+  },
+  {
+   "id": "S-241",
+   "locator": {
+    "kind": "time",
+    "startSec": 1039.28,
+    "endSec": 1044
+   },
+   "speaker": null,
+   "text": "that make a commitment so that there is a complement of the compromises that we",
+   "source": "whisper"
+  },
+  {
+   "id": "S-242",
+   "locator": {
+    "kind": "time",
+    "startSec": 1044,
+    "endSec": 1062.2
+   },
+   "speaker": null,
+   "text": "assume. It will be easy, obviously, we will find ourselves with many more difficulties, but also... Thank you very much. I renew chair has to floor for mercy cat him from my family in French.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-243",
+   "locator": {
+    "kind": "time",
+    "startSec": 1062.2,
+    "endSec": 1087.16
+   },
+   "speaker": null,
+   "text": "I would like to insist on what I said at the beginning of my proposal. This agreement is... I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, of European Parliament, a coalition agreement, formal, with a common vision,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-244",
+   "locator": {
+    "kind": "time",
+    "startSec": 1087.16,
+    "endSec": 1091.6
+   },
+   "speaker": null,
+   "text": "a priority text and a method of work.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-245",
+   "locator": {
+    "kind": "time",
+    "startSec": 1091.6,
+    "endSec": 1094.72
+   },
+   "speaker": null,
+   "text": "It is unprecedented in the history of European Parliament.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-246",
+   "locator": {
+    "kind": "time",
+    "startSec": 1094.72,
+    "endSec": 1097.68
+   },
+   "speaker": null,
+   "text": "And the political message of our country is extremely clear.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-247",
+   "locator": {
+    "kind": "time",
+    "startSec": 1097.68,
+    "endSec": 1102.12
+   },
+   "speaker": null,
+   "text": "We want to work together in the interest of Europeans.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-248",
+   "locator": {
+    "kind": "time",
+    "startSec": 1102.12,
+    "endSec": 1109
+   },
+   "speaker": null,
+   "text": "And for this, in the meeting we always said we And for this, on the other hand, we have always said that we wanted to first discuss",
+   "source": "whisper"
+  },
+  {
+   "id": "S-249",
+   "locator": {
+    "kind": "time",
+    "startSec": 1109,
+    "endSec": 1112
+   },
+   "speaker": null,
+   "text": "the background of what we wanted to deliver together for European countries",
+   "source": "whisper"
+  },
+  {
+   "id": "S-250",
+   "locator": {
+    "kind": "time",
+    "startSec": 1112,
+    "endSec": 1114
+   },
+   "speaker": null,
+   "text": "and then of the question of the post.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-251",
+   "locator": {
+    "kind": "time",
+    "startSec": 1114,
+    "endSec": 1118
+   },
+   "speaker": null,
+   "text": "Obviously, I would say very clearly that we will support the candidature",
+   "source": "whisper"
+  },
+  {
+   "id": "S-252",
+   "locator": {
+    "kind": "time",
+    "startSec": 1118,
+    "endSec": 1121
+   },
+   "speaker": null,
+   "text": "of Roberta Metsola at the President of the European Parliament.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-253",
+   "locator": {
+    "kind": "time",
+    "startSec": 1121,
+    "endSec": 1124
+   },
+   "speaker": null,
+   "text": "I would say that the congratulations, after the results of the meeting",
+   "source": "whisper"
+  },
+  {
+   "id": "S-254",
+   "locator": {
+    "kind": "time",
+    "startSec": 1124,
+    "endSec": 1128
+   },
+   "speaker": null,
+   "text": "that was held this morning in the meeting of the PPE meeting, it was part of global",
+   "source": "whisper"
+  },
+  {
+   "id": "S-255",
+   "locator": {
+    "kind": "time",
+    "startSec": 1128,
+    "endSec": 1130
+   },
+   "speaker": null,
+   "text": "global warming.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-256",
+   "locator": {
+    "kind": "time",
+    "startSec": 1130,
+    "endSec": 1133
+   },
+   "speaker": null,
+   "text": "I would also like to react to what was said on the list of texts",
+   "source": "whisper"
+  },
+  {
+   "id": "S-257",
+   "locator": {
+    "kind": "time",
+    "startSec": 1133,
+    "endSec": 1136
+   },
+   "speaker": null,
+   "text": "that were in this agreement, like the Diman-Fried and the Soudénier",
+   "source": "whisper"
+  },
+  {
+   "id": "S-258",
+   "locator": {
+    "kind": "time",
+    "startSec": 1136,
+    "endSec": 1137
+   },
+   "speaker": null,
+   "text": "also mentioned.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-259",
+   "locator": {
+    "kind": "time",
+    "startSec": 1137,
+    "endSec": 1140
+   },
+   "speaker": null,
+   "text": "I don't think that because we have a deal,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-260",
+   "locator": {
+    "kind": "time",
+    "startSec": 1140,
+    "endSec": 1142
+   },
+   "speaker": null,
+   "text": "and when we present you a deal that is,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-261",
+   "locator": {
+    "kind": "time",
+    "startSec": 1142,
+    "endSec": 1144
+   },
+   "speaker": null,
+   "text": "or on texts, I mean,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-262",
+   "locator": {
+    "kind": "time",
+    "startSec": 1144,
+    "endSec": 1146.24
+   },
+   "speaker": null,
+   "text": "which is largely supported in the arts",
+   "source": "whisper"
+  },
+  {
+   "id": "S-263",
+   "locator": {
+    "kind": "time",
+    "startSec": 1146.24,
+    "endSec": 1148.74
+   },
+   "speaker": null,
+   "text": "and in the commissions and in the music,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-264",
+   "locator": {
+    "kind": "time",
+    "startSec": 1148.74,
+    "endSec": 1151.94
+   },
+   "speaker": null,
+   "text": "I didn't think it was easy to do it every time.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-265",
+   "locator": {
+    "kind": "time",
+    "startSec": 1151.94,
+    "endSec": 1154.62
+   },
+   "speaker": null,
+   "text": "It's time for negotiation.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-266",
+   "locator": {
+    "kind": "time",
+    "startSec": 1154.62,
+    "endSec": 1156.76
+   },
+   "speaker": null,
+   "text": "Contrary to the past, sometimes,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-267",
+   "locator": {
+    "kind": "time",
+    "startSec": 1156.76,
+    "endSec": 1158.22
+   },
+   "speaker": null,
+   "text": "between our groups,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-268",
+   "locator": {
+    "kind": "time",
+    "startSec": 1158.22,
+    "endSec": 1160.2
+   },
+   "speaker": null,
+   "text": "all negotiations seem to be",
+   "source": "whisper"
+  },
+  {
+   "id": "S-269",
+   "locator": {
+    "kind": "time",
+    "startSec": 1160.2,
+    "endSec": 1164.12
+   },
+   "speaker": null,
+   "text": "necessary for the commitment of the political will",
+   "source": "whisper"
+  },
+  {
+   "id": "S-270",
+   "locator": {
+    "kind": "time",
+    "startSec": 1164.12,
+    "endSec": 1165.64
+   },
+   "speaker": null,
+   "text": "because we are the European",
+   "source": "whisper"
+  },
+  {
+   "id": "S-271",
+   "locator": {
+    "kind": "time",
+    "startSec": 1165.64,
+    "endSec": 1169.48
+   },
+   "speaker": null,
+   "text": "convocations, but also our sensibility in each of our groups,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-272",
+   "locator": {
+    "kind": "time",
+    "startSec": 1169.48,
+    "endSec": 1172.24
+   },
+   "speaker": null,
+   "text": "in each of our members.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-273",
+   "locator": {
+    "kind": "time",
+    "startSec": 1172.24,
+    "endSec": 1177.52
+   },
+   "speaker": null,
+   "text": "And it is also the reflection of diversity of members who",
+   "source": "whisper"
+  },
+  {
+   "id": "S-274",
+   "locator": {
+    "kind": "time",
+    "startSec": 1177.52,
+    "endSec": 1179.64
+   },
+   "speaker": null,
+   "text": "compose our groups, but also diversity of the European",
+   "source": "whisper"
+  },
+  {
+   "id": "S-275",
+   "locator": {
+    "kind": "time",
+    "startSec": 1179.64,
+    "endSec": 1181.96
+   },
+   "speaker": null,
+   "text": "European Pro-Europeans, in the Sainte-Séparallemand-European.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-276",
+   "locator": {
+    "kind": "time",
+    "startSec": 1181.96,
+    "endSec": 1184.12
+   },
+   "speaker": null,
+   "text": "Why do we have this coalition agreement?",
+   "source": "whisper"
+  },
+  {
+   "id": "S-277",
+   "locator": {
+    "kind": "time",
+    "startSec": 1184.12,
+    "endSec": 1186
+   },
+   "speaker": null,
+   "text": "Because we have two very deep convictions.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-278",
+   "locator": {
+    "kind": "time",
+    "startSec": 1186,
+    "endSec": 1188
+   },
+   "speaker": null,
+   "text": "The first one is that we are European.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-279",
+   "locator": {
+    "kind": "time",
+    "startSec": 1188,
+    "endSec": 1190
+   },
+   "speaker": null,
+   "text": "And we have the conviction that",
+   "source": "whisper"
+  },
+  {
+   "id": "S-280",
+   "locator": {
+    "kind": "time",
+    "startSec": 1190,
+    "endSec": 1192
+   },
+   "speaker": null,
+   "text": "in more than a year, in the world,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-281",
+   "locator": {
+    "kind": "time",
+    "startSec": 1192,
+    "endSec": 1194
+   },
+   "speaker": null,
+   "text": "you have been multified, you have been multified,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-282",
+   "locator": {
+    "kind": "time",
+    "startSec": 1194,
+    "endSec": 1196
+   },
+   "speaker": null,
+   "text": "in which we have to face the challenges",
+   "source": "whisper"
+  },
+  {
+   "id": "S-283",
+   "locator": {
+    "kind": "time",
+    "startSec": 1196,
+    "endSec": 1200
+   },
+   "speaker": null,
+   "text": "that the EU will allow us to protect our citizens",
+   "source": "whisper"
+  },
+  {
+   "id": "S-284",
+   "locator": {
+    "kind": "time",
+    "startSec": 1200,
+    "endSec": 1202
+   },
+   "speaker": null,
+   "text": "and bring the competitiveness",
+   "source": "whisper"
+  },
+  {
+   "id": "S-285",
+   "locator": {
+    "kind": "time",
+    "startSec": 1202,
+    "endSec": 1204
+   },
+   "speaker": null,
+   "text": "to strengthen the security of the EU.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-286",
+   "locator": {
+    "kind": "time",
+    "startSec": 1204,
+    "endSec": 1207.32
+   },
+   "speaker": null,
+   "text": "The second element, the second very strong conviction,",
+   "source": "whisper"
+  },
+  {
+   "id": "S-287",
+   "locator": {
+    "kind": "time",
+    "startSec": 1207.32,
+    "endSec": 1211.88
+   },
+   "speaker": null,
+   "text": "only European nations can deliver",
+   "source": "whisper"
+  },
+  {
+   "id": "S-288",
+   "locator": {
+    "kind": "time",
+    "startSec": 1211.88,
+    "endSec": 1215.96
+   },
+   "speaker": null,
+   "text": "and ensure results for the daily European countries.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-289",
+   "locator": {
+    "kind": "time",
+    "startSec": 1215.96,
+    "endSec": 1218.32
+   },
+   "speaker": null,
+   "text": "So it's on the basis of these two very strong convictions",
+   "source": "whisper"
+  },
+  {
+   "id": "S-290",
+   "locator": {
+    "kind": "time",
+    "startSec": 1218.32,
+    "endSec": 1221.76
+   },
+   "speaker": null,
+   "text": "that we engage in renewing this cooperation",
+   "source": "whisper"
+  },
+  {
+   "id": "S-291",
+   "locator": {
+    "kind": "time",
+    "startSec": 1221.76,
+    "endSec": 1224.12
+   },
+   "speaker": null,
+   "text": "in the European Parliament, and I'm extremely confident",
+   "source": "whisper"
+  },
+  {
+   "id": "S-292",
+   "locator": {
+    "kind": "time",
+    "startSec": 1224.12,
+    "endSec": 1227.84
+   },
+   "speaker": null,
+   "text": "for the future. Thank you very much.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-293",
+   "locator": {
+    "kind": "time",
+    "startSec": 1227.84,
+    "endSec": 1232.84
+   },
+   "speaker": null,
+   "text": "We will take care of all your questions, but they have to go back to the group now.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-294",
+   "locator": {
+    "kind": "time",
+    "startSec": 1232.84,
+    "endSec": 1237.48
+   },
+   "speaker": null,
+   "text": "We need also for our audiovisual people.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-295",
+   "locator": {
+    "kind": "time",
+    "startSec": 1237.48,
+    "endSec": 1238.96
+   },
+   "speaker": null,
+   "text": "We also need a photo opportunity.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-296",
+   "locator": {
+    "kind": "time",
+    "startSec": 1238.96,
+    "endSec": 1242.16
+   },
+   "speaker": null,
+   "text": "So we go with the leaders in front here, with our agreement.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-297",
+   "locator": {
+    "kind": "time",
+    "startSec": 1242.16,
+    "endSec": 1246.76
+   },
+   "speaker": null,
+   "text": "We have a photo op and then we can do the agreement.",
+   "source": "whisper"
+  },
+  {
+   "id": "S-298",
+   "locator": {
+    "kind": "time",
+    "startSec": 1246.76,
+    "endSec": 1247.76
+   },
+   "speaker": null,
+   "text": "Thank you.",
+   "source": "whisper"
+  }
+ ]
+}

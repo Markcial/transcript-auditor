@@ -1,0 +1,14 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "entry": [
+    "src/main.tsx",
+    "src/workers/*.worker.ts",
+    "eval/run.ts",
+    "eval/run-real.ts",
+    "eval/wer/run.ts",
+    "eval/whisper/transcribe.ts"
+  ],
+  "project": ["src/**/*.{ts,tsx}", "eval/**/*.ts"],
+  "ignore": ["eval/register.mjs"],
+  "ignoreExportsUsedInFile": true
+}

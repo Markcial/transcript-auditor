@@ -1,0 +1,164 @@
+{
+  "_placeholder": true,
+  "_note": "PLACEHOLDER synthetic English interview, pending Marc's approval (spec open item O5). All people, companies and figures are invented.",
+  "id": "example-interview",
+  "kind": "text",
+  "language": "en",
+  "normalizationVersion": "1",
+  "segments": [
+    {
+      "id": "S-001",
+      "locator": {
+        "kind": "offset",
+        "startChar": 0,
+        "endChar": 85
+      },
+      "speaker": "Dana",
+      "text": "Welcome, Alex. Today we are talking about the Product Designer role at Harbor Studio.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-002",
+      "locator": {
+        "kind": "offset",
+        "startChar": 86,
+        "endChar": 157
+      },
+      "speaker": "Sam",
+      "text": "Thanks for having me. I have been designing mobile apps for five years.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-003",
+      "locator": {
+        "kind": "offset",
+        "startChar": 158,
+        "endChar": 190
+      },
+      "speaker": "Dana",
+      "text": "Tell me about your last project.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-004",
+      "locator": {
+        "kind": "offset",
+        "startChar": 191,
+        "endChar": 301
+      },
+      "speaker": "Sam",
+      "text": "I redesigned the onboarding flow for a banking app, and sign-up completion rose from 54 percent to 71 percent.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-005",
+      "locator": {
+        "kind": "offset",
+        "startChar": 302,
+        "endChar": 327
+      },
+      "speaker": "Dana",
+      "text": "How did you measure that?",
+      "source": "user-text"
+    },
+    {
+      "id": "S-006",
+      "locator": {
+        "kind": "offset",
+        "startChar": 328,
+        "endChar": 382
+      },
+      "speaker": "Sam",
+      "text": "We ran an A/B test with 12,000 users over three weeks.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-007",
+      "locator": {
+        "kind": "offset",
+        "startChar": 383,
+        "endChar": 415
+      },
+      "speaker": "Dana",
+      "text": "What tools do you use every day?",
+      "source": "user-text"
+    },
+    {
+      "id": "S-008",
+      "locator": {
+        "kind": "offset",
+        "startChar": 416,
+        "endChar": 466
+      },
+      "speaker": "Sam",
+      "text": "Mostly Figma for design and Maze for user testing.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-009",
+      "locator": {
+        "kind": "offset",
+        "startChar": 467,
+        "endChar": 499
+      },
+      "speaker": "Dana",
+      "text": "How do you work with developers?",
+      "source": "user-text"
+    },
+    {
+      "id": "S-010",
+      "locator": {
+        "kind": "offset",
+        "startChar": 500,
+        "endChar": 578
+      },
+      "speaker": "Sam",
+      "text": "I hold a weekly handoff session and keep a shared checklist of open questions.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-011",
+      "locator": {
+        "kind": "offset",
+        "startChar": 579,
+        "endChar": 655
+      },
+      "speaker": "Dana",
+      "text": "The team has six people and works from Berlin, with one remote day per week.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-012",
+      "locator": {
+        "kind": "offset",
+        "startChar": 656,
+        "endChar": 706
+      },
+      "speaker": "Sam",
+      "text": "That works well for me. When would the role begin?",
+      "source": "user-text"
+    },
+    {
+      "id": "S-013",
+      "locator": {
+        "kind": "offset",
+        "startChar": 707,
+        "endChar": 792
+      },
+      "speaker": "Dana",
+      "text": "The start date is the first of April, and the salary range is 60,000 to 70,000 euros.",
+      "source": "user-text"
+    },
+    {
+      "id": "S-014",
+      "locator": {
+        "kind": "offset",
+        "startChar": 793,
+        "endChar": 856
+      },
+      "speaker": "Sam",
+      "text": "Thank you, that is helpful. I will send my portfolio by Monday.",
+      "source": "user-text"
+    }
+  ]
+}
