@@ -5,6 +5,7 @@
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { WhisperChunk } from "../../src/normalize/whisper";
+import { collapseRepeats } from "../../src/normalize/repetition";
 import { between, htmlToText, stripCueSpeaker, stripMoncloaLabels, subtitleCues } from "./references";
 import { WER_ITEMS, type WerReference } from "./sources";
 import { normalizeWords, wordErrorRate, type WerResult } from "./wer";
@@ -50,7 +51,7 @@ async function main(): Promise<void> {
   const outPath = arg("--out", "eval/wer/results.json");
   const files = readdirSync(runsDir).filter((f) => f.endsWith(".json") && !f.endsWith(".doc.json"));
   const items = [];
-  const lines = ["| Item | Run | Reference | Ref words | S / D / I | WER | Audio | Transcribe (CPU) | RTF |", "|---|---|---|---|---|---|---|---|---|"];
+  const lines = ["| Item | Run | Reference | Ref words | S / D / I | WER (raw Whisper) | WER (app, loops collapsed) | Audio | Transcribe (CPU) | RTF |", "|---|---|---|---|---|---|---|---|---|---|"];
   for (const item of WER_ITEMS) {
     const refs: [string, WerReference][] = [["primary", item.reference]];
     if (item.secondary) refs.push(["secondary", item.secondary]);
@@ -62,14 +63,19 @@ async function main(): Promise<void> {
       const hyp = normalizeWords(run.chunks.map((c) => c.text).join(" "), item.lang);
       const loops = run.chunks.filter(isLoop);
       const hypNoLoops = normalizeWords(run.chunks.filter((c) => !isLoop(c)).map((c) => c.text).join(" "), item.lang);
+      // What the app stores and shows: Whisper output after the repetition-loop collapse.
+      const collapsed = collapseRepeats(run.chunks);
+      const hypApp = normalizeWords(collapsed.chunks.map((c) => c.text).join(" "), item.lang);
       const results: Record<string, WerResult> = {};
+      const appView: Record<string, WerResult> = {};
       const noLoops: Record<string, WerResult> = {};
       for (const [k] of refs) {
         const r = wordErrorRate(refWords.get(k)!, hyp);
         results[k] = r;
+        appView[k] = wordErrorRate(refWords.get(k)!, hypApp);
         if (loops.length > 0) noLoops[k] = wordErrorRate(refWords.get(k)!, hypNoLoops);
         lines.push(
-          `| ${item.id} | ${f.replace(/\.json$/, "")} | ${k} | ${r.refWords} | ${r.substitutions} / ${r.deletions} / ${r.insertions} | **${pct(r.wer)}** | ${run.audioDurationSec}s | ${run.timing.transcribeSec}s | ${run.timing.realTimeFactor} |`,
+          `| ${item.id} | ${f.replace(/\.json$/, "")} | ${k} | ${r.refWords} | ${r.substitutions} / ${r.deletions} / ${r.insertions} | **${pct(r.wer)}** | ${pct(appView[k]!.wer)} | ${run.audioDurationSec}s | ${run.timing.transcribeSec}s | ${run.timing.realTimeFactor} |`,
         );
       }
       runs.push({
@@ -82,6 +88,8 @@ async function main(): Promise<void> {
         transcribeSec: run.timing.transcribeSec,
         realTimeFactor: run.timing.realTimeFactor,
         wer: results,
+        werAppView: appView,
+        collapsedLoops: collapsed.loops,
         repetitionLoops: loops.map((c) => ({ timestamp: c.timestamp, words: c.text.trim().split(/\s+/).length })),
         ...(loops.length > 0 ? { werExcludingLoops_diagnosticOnly: noLoops } : {}),
       });

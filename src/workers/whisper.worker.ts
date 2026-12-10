@@ -4,7 +4,7 @@ import { webGpuUsable } from "../config/webgpu";
 import { pipeline, type AutomaticSpeechRecognitionPipeline } from "@huggingface/transformers";
 import type { WhisperChunk } from "../normalize/whisper";
 import type { WhisperRequest, WhisperResponse } from "./whisper-protocol";
-import { WHISPER_MODEL, WHISPER_OPTIONS } from "../media/whisper-options";
+import { WHISPER_MODEL, whisperCallOptions, type SpokenLanguage } from "../media/whisper-options";
 
 export { WHISPER_MODEL };
 
@@ -33,12 +33,12 @@ function load(): Promise<AutomaticSpeechRecognitionPipeline> {
   return asr;
 }
 
-async function transcribe(pcm: Float32Array, language?: "en" | "es"): Promise<WhisperChunk[]> {
+async function transcribe(pcm: Float32Array, language: SpokenLanguage): Promise<WhisperChunk[]> {
   const model = await load();
-  const out = (await model(pcm, {
-    ...WHISPER_OPTIONS,
-    ...(language ? { language } : {}),
-  } as Record<string, unknown>)) as { chunks?: WhisperChunk[]; text?: string };
+  const out = (await model(pcm, whisperCallOptions(language) as Record<string, unknown>)) as {
+    chunks?: WhisperChunk[];
+    text?: string;
+  };
   if (Array.isArray(out.chunks)) return out.chunks;
   // Fallback when the backend returns only flat text.
   return out.text ? [{ text: out.text, timestamp: [0, null] }] : [];

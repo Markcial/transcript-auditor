@@ -27,6 +27,29 @@ describe("eval data", () => {
   });
 });
 
+describe("NASA held-out set", () => {
+  const [nasa] = loadEvalSets("eval/data", ["nasa"]);
+
+  it("loads the bundled Whisper transcript and has valid gold IDs", () => {
+    expect(nasa?.doc.segments.length).toBeGreaterThan(300);
+    expect(nasa?.questions).toHaveLength(23);
+    const ids = new Set(nasa!.doc.segments.map((x) => x.id));
+    for (const q of nasa!.questions) {
+      expect(q.answerable).toBe(q.goldIds.length > 0);
+      for (const g of q.goldIds) expect(ids.has(g)).toBe(true);
+    }
+  });
+
+  it("the mock run reports strict and lenient abstention separately", async () => {
+    const { report, traces } = await runSet(nasa!, mockProvider());
+    expect(traces).toHaveLength(23);
+    const u = report.outcomes.unanswerable;
+    expect(u.notStated + u.unverified + u.answered).toBe(11);
+    const md = formatReport([{ name: nasa!.name, report }], "mock");
+    expect(md).toContain("Not-stated recall (strict");
+  });
+});
+
 describe("runSet with the mock provider (no model weights)", () => {
   const sets: EvalSet[] = loadEvalSets("eval/data");
   const en = sets.find((s) => s.doc.language === "en")!;

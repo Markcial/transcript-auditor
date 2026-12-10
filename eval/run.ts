@@ -4,7 +4,7 @@
 //   node --import ./eval/register.mjs eval/run.ts --provider mock
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import type { ContentDoc, ModelAnswer, Retrieved } from "../src/domain/types";
+import type { ContentDoc, ModelAnswer, Retrieved, Verdict } from "../src/domain/types";
 import { parseContentDoc } from "../src/example/load";
 import { ask, type AnswerProvider, type RetrieveFn } from "../src/qa/ask";
 import { buildBm25, rankBm25 } from "../src/retrieval/bm25";
@@ -71,36 +71,77 @@ function parseQuestions(
 
 // "en-job-interview.json" -> "EN job interview"
 function displayName(transcriptFile: string): string {
-  const [lang = "", ...rest] = transcriptFile.replace(/\.json$/, "").split("-");
+  const base = transcriptFile.split("/").pop() ?? transcriptFile;
+  const [lang = "", ...rest] = base.replace(/\.json$/, "").split("-");
   return [lang.toUpperCase(), ...rest].join(" ");
 }
 
-// Loads every `*-questions.json` in `dir` together with the transcript it names.
-export function loadEvalSets(dir: string): EvalSet[] {
+// The question files, in report order. The two synthetic sets are the TUNING sets (verifier
+// thresholds were chosen on them); the NASA set runs on the bundled Whisper transcript and is
+// HELD OUT (nothing was tuned on it).
+export const EVAL_FILES = {
+  en: "en-questions.json",
+  es: "es-questions.json",
+  nasa: "nasa-questions.json",
+} as const;
+export type EvalSetKey = keyof typeof EVAL_FILES;
+
+// Loads question sets from `dir` with the transcripts they name (paths relative to `dir`).
+// Defaults to the two synthetic sets.
+export function loadEvalSets(dir: string, keys: EvalSetKey[] = ["en", "es"]): EvalSet[] {
   const readJson = (f: string): unknown => JSON.parse(readFileSync(join(dir, f), "utf8"));
-  return ["en-questions.json", "es-questions.json"].map((qf) => {
+  return keys.map((key) => {
+    const qf = EVAL_FILES[key];
     const { transcript, questions } = parseQuestions(readJson(qf), qf);
-    return { name: displayName(transcript), doc: parseContentDoc(readJson(transcript)), questions };
+    const name = key === "nasa" ? "NASA Crew-9 (Whisper)" : displayName(transcript);
+    return { name, doc: parseContentDoc(readJson(transcript)), questions };
   });
+}
+
+// Per-question record of one run, for dumps and run-to-run stability.
+export interface ItemTrace {
+  id: string;
+  question: string;
+  answerable: boolean;
+  goldIds: string[];
+  raw: string | null;
+  parsed: ModelAnswer | null;
+  retrieved: Retrieved[];
+  verdict: Verdict;
 }
 
 export async function runSet(
   set: EvalSet,
   provider: EvalProvider,
-): Promise<{ items: EvalItem[]; report: Report }> {
+): Promise<{ items: EvalItem[]; report: Report; traces: ItemTrace[] }> {
   const retrieve = await provider.retrieverFor(set.doc);
   const items: EvalItem[] = [];
+  const traces: ItemTrace[] = [];
   for (const q of set.questions) {
     // Capture the raw model output (verifier OFF) of the last LLM call made by ask().
     let lastParsed: ModelAnswer | null = null;
+    let lastRaw: string | null = null;
     const llm: AnswerProvider = {
       async answer(req) {
         const out = await provider.llm.answer(req);
         lastParsed = out.parsed;
+        lastRaw = out.raw;
         return out;
       },
     };
-    const verdict = await ask(q.question, set.doc, retrieve, llm);
+    let lastRetrieved: Retrieved[] = [];
+    const tracedRetrieve: RetrieveFn = async (question) => (lastRetrieved = await retrieve(question));
+    const verdict = await ask(q.question, set.doc, tracedRetrieve, llm);
+    traces.push({
+      id: q.id,
+      question: q.question,
+      answerable: q.answerable,
+      goldIds: q.goldIds,
+      raw: lastRaw,
+      parsed: lastParsed,
+      retrieved: lastRetrieved,
+      verdict,
+    });
     items.push({
       id: q.id,
       answerable: q.answerable,
@@ -109,7 +150,7 @@ export async function runSet(
       on: shownFromVerdict(verdict),
     });
   }
-  return { items, report: computeReport(items, set.doc) };
+  return { items, report: computeReport(items, set.doc), traces };
 }
 
 // Weight-free stand-in: BM25-only retrieval + an extractive "LLM" that answers with the top
@@ -166,7 +207,16 @@ export function formatReport(
     line("Segment precision", (r) => pr(r.segments)[0]),
     line("Segment recall", (r) => pr(r.segments)[1]),
     line("Abstention precision", (r) => pr(r.abstention)[0]),
-    line("Abstention recall", (r) => pr(r.abstention)[1]),
+    line("Abstention recall (unverified counted as abstention)", (r) => pr(r.abstention)[1]),
+    line("Not-stated recall (strict: only \"Not stated\")", (r) => pct(r.notStatedRecall)),
+    line("Unanswerable: not stated / unverified / answered", (r) => {
+      const u = r.outcomes.unanswerable;
+      return `${u.notStated} / ${u.unverified} / ${u.answered}`;
+    }),
+    line("Answerable: correct / wrong evidence / unverified / not stated", (r) => {
+      const a = r.outcomes.answerable;
+      return `${a.correct} / ${a.wrongEvidence} / ${a.unverified} / ${a.notStated}`;
+    }),
     line("Overclaim rate, verifier OFF", (r) => oc(r.overclaimOff)),
     line("Overclaim rate, verifier ON", (r) => oc(r.overclaimOn)),
     line("Fabricated citations, OFF", (r) => String(r.fabricatedOff)),

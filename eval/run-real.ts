@@ -1,22 +1,43 @@
 // Weight-backed evaluation: real granite embeddings + Qwen3-0.6B, both on CPU in Node.
-//   node --import ./eval/register.mjs eval/run-real.ts
+//   node --import ./eval/register.mjs eval/run-real.ts [--sets en,es,nasa] [--threads 1] [--json out.json]
+//
+// --sets     which question sets to run (default en,es; nasa = held-out set on the Whisper example)
+// --threads  onnxruntime intra-op threads for BOTH models (default: onnxruntime's own choice,
+//            i.e. all cores). Multi-threaded int8 kernels are not bit-reproducible across
+//            processes; 1 thread is.
+// --json     write per-question traces (raw model output, parsed answer, verdict) + the reports
 //
 // Downloads ~455 MB of weights on first run and is slow on CPU. Prints the metrics table,
 // plus an abstention-signal calibration analysis (RRF top-1 score vs max dense cosine).
 import { pipeline } from "@huggingface/transformers";
-import { EMBEDDING_MODEL } from "../src/retrieval/embeddings";
+import { EMBEDDING_DTYPE, EMBEDDING_MODEL } from "../src/retrieval/embeddings";
 import { createLocalProvider } from "../src/llm/local";
 
 // model.worker.ts cannot be imported in Node (top-level `self.onmessage`), so mirror its id.
 const LLM_MODEL = "onnx-community/Qwen3-0.6B-ONNX-OPT";
 import { createRetriever, type EmbedFn } from "../src/retrieval/index";
+import { writeFileSync } from "node:fs";
 import {
+  EVAL_FILES,
   formatReport,
   loadEvalSets,
   runSet,
   type EvalProvider,
   type EvalSet,
+  type EvalSetKey,
+  type ItemTrace,
 } from "./run";
+
+function arg(name: string): string | undefined {
+  const i = process.argv.indexOf(name);
+  return i >= 0 ? process.argv[i + 1] : undefined;
+}
+
+function parseSets(v: string | undefined): EvalSetKey[] {
+  const keys = (v ?? "en,es").split(",").map((k) => k.trim());
+  for (const k of keys) if (!(k in EVAL_FILES)) throw new Error(`unknown set "${k}"`);
+  return keys as EvalSetKey[];
+}
 
 function cosine(a: number[], b: number[]): number {
   let d = 0;
@@ -26,9 +47,14 @@ function cosine(a: number[], b: number[]): number {
 
 async function main(): Promise<void> {
   const t0 = Date.now();
+  const sets = loadEvalSets("eval/data", parseSets(arg("--sets")));
+  const threadsArg = arg("--threads");
+  const threads = threadsArg ? Number(threadsArg) : undefined;
+  const sessionOpts = threads ? { session_options: { intraOpNumThreads: threads, interOpNumThreads: 1 } } : {};
   const extractor = await pipeline("feature-extraction", EMBEDDING_MODEL, {
-    dtype: "q8",
+    dtype: EMBEDDING_DTYPE,
     device: "cpu",
+    ...sessionOpts,
   });
   const embed: EmbedFn = async (texts) => {
     const out: number[][] = [];
@@ -38,7 +64,11 @@ async function main(): Promise<void> {
     }
     return out;
   };
-  const generator = await pipeline("text-generation", LLM_MODEL, { dtype: "q4", device: "cpu" });
+  const generator = await pipeline("text-generation", LLM_MODEL, {
+    dtype: "q4",
+    device: "cpu",
+    ...sessionOpts,
+  });
   const generate = async (system: string, user: string): Promise<string> => {
     const out = (await generator(
       [
@@ -67,20 +97,29 @@ async function main(): Promise<void> {
     llm: createLocalProvider(generate),
   };
 
-  const sets = loadEvalSets("eval/data");
   const rows: { name: string; report: Awaited<ReturnType<typeof runSet>>["report"] }[] = [];
+  const traces: Record<string, ItemTrace[]> = {};
   const calib: { answerable: boolean; rrfTop1: number; maxCos: number }[] = [];
 
   for (const set of sets) {
     const t = Date.now();
-    const { report } = await runSet(set, provider);
+    const { report, traces: tr } = await runSet(set, provider);
     rows.push({ name: set.name, report });
+    traces[set.name] = tr;
     process.stderr.write(`ran "${set.name}" in ${((Date.now() - t) / 1000).toFixed(1)}s\n`);
     await collectCalibration(set, embed, provider, calib);
   }
 
-  process.stdout.write(formatReport(rows, provider.name));
+  const settings = `threads=${threads ?? "default"}`;
+  process.stdout.write(formatReport(rows, `${provider.name} (${settings})`));
   process.stdout.write("\n\n" + calibrationReport(calib));
+  const jsonPath = arg("--json");
+  if (jsonPath) {
+    writeFileSync(
+      jsonPath,
+      JSON.stringify({ provider: provider.name, settings: { threads: threads ?? null }, rows, traces }, null, 1) + "\n",
+    );
+  }
 }
 
 // For each question collect the RRF top-1 score (what ask() thresholds on today) and the max

@@ -16,14 +16,22 @@ export function cosine(a: ArrayLike<number>, b: ArrayLike<number>): number {
   return dot / (Math.sqrt(na) * Math.sqrt(nb));
 }
 
+// Segments with their cosine similarity to the query vector, best first.
+export function scoreByCosine(
+  ids: string[],
+  vectors: ArrayLike<number>[],
+  query: ArrayLike<number>,
+): { id: string; score: number }[] {
+  return ids
+    .map((id, i) => ({ id, score: cosine(vectors[i]!, query) }))
+    .sort((x, y) => y.score - x.score);
+}
+
 // Segment ids ordered by cosine similarity to the query vector, best first.
 export function rankByCosine(
   ids: string[],
   vectors: ArrayLike<number>[],
   query: ArrayLike<number>,
 ): string[] {
-  return ids
-    .map((id, i) => ({ id, score: cosine(vectors[i]!, query) }))
-    .sort((x, y) => y.score - x.score)
-    .map((r) => r.id);
+  return scoreByCosine(ids, vectors, query).map((r) => r.id);
 }

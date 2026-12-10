@@ -14,6 +14,8 @@ export interface Shown {
   cited: ShownCitation[];
   // Optional hand-review label for the answer sentence (not automatically judgeable).
   answerSupported?: boolean;
+  // What the user saw. Lets the report separate "Not stated" from a flagged "unverified".
+  kind?: Verdict["kind"];
 }
 
 export interface EvalItem {
@@ -34,14 +36,19 @@ export interface PrecisionRecall {
 const ratio = (n: number, d: number): number | null => (d === 0 ? null : n / d);
 
 export function shownFromModel(m: ModelAnswer | null): Shown {
-  if (m === null || m.answer === null || m.ids.length === 0) return { asserted: false, cited: [] };
-  return { asserted: true, cited: m.ids.map((segmentId) => ({ segmentId })) };
+  if (m === null || m.answer === null || m.ids.length === 0)
+    return { asserted: false, cited: [], kind: "not_stated" };
+  return { asserted: true, cited: m.ids.map((segmentId) => ({ segmentId })), kind: "answered" };
 }
 
 // "unverified" is a flagged, caught answer, so it is not counted as an assertion.
 export function shownFromVerdict(v: Verdict): Shown {
-  if (v.kind !== "answered") return { asserted: false, cited: [] };
-  return { asserted: true, cited: v.evidence.map((e) => ({ segmentId: e.segmentId, text: e.text })) };
+  if (v.kind !== "answered") return { asserted: false, cited: [], kind: v.kind };
+  return {
+    asserted: true,
+    cited: v.evidence.map((e) => ({ segmentId: e.segmentId, text: e.text })),
+    kind: "answered",
+  };
 }
 
 // Micro-averaged over answerable questions; abstaining cites nothing.
@@ -75,6 +82,38 @@ export function abstentionScores(items: EvalItem[], side: Side): PrecisionRecall
     }
   }
   return { precision: ratio(correct, abstained), recall: ratio(correct, unanswerable) };
+}
+
+// Strict abstention recall: only an explicit "not stated" counts. A flagged "unverified" verdict
+// still shows fragments, so it is reported apart instead of being counted as an abstention.
+export function notStatedRecall(items: EvalItem[]): number | null {
+  const un = items.filter((i) => !i.answerable);
+  return ratio(un.filter((i) => i.on.kind === "not_stated").length, un.length);
+}
+
+// What happened to each question, verifier ON. "correct" = answered and cites a gold segment.
+export interface Outcomes {
+  answerable: { correct: number; wrongEvidence: number; unverified: number; notStated: number };
+  unanswerable: { notStated: number; unverified: number; answered: number };
+}
+
+export function outcomeCounts(items: EvalItem[]): Outcomes {
+  const o: Outcomes = {
+    answerable: { correct: 0, wrongEvidence: 0, unverified: 0, notStated: 0 },
+    unanswerable: { notStated: 0, unverified: 0, answered: 0 },
+  };
+  for (const it of items) {
+    const kind = it.on.kind ?? (it.on.asserted ? "answered" : "not_stated");
+    if (it.answerable) {
+      if (kind === "not_stated") o.answerable.notStated++;
+      else if (kind === "unverified") o.answerable.unverified++;
+      else if (it.on.cited.some((c) => it.goldIds.includes(c.segmentId))) o.answerable.correct++;
+      else o.answerable.wrongEvidence++;
+    } else if (kind === "not_stated") o.unanswerable.notStated++;
+    else if (kind === "unverified") o.unanswerable.unverified++;
+    else o.unanswerable.answered++;
+  }
+  return o;
 }
 
 export interface Overclaim {
@@ -121,6 +160,8 @@ export interface Report {
   overclaimOn: Overclaim;
   fabricatedOff: number;
   fabricatedOn: number;
+  notStatedRecall: number | null;
+  outcomes: Outcomes;
 }
 
 export function computeReport(items: EvalItem[], doc: ContentDoc): Report {
@@ -133,5 +174,7 @@ export function computeReport(items: EvalItem[], doc: ContentDoc): Report {
     overclaimOn: overclaimRate(items, "on"),
     fabricatedOff: fabricatedCitations(items.map((i) => i.off), doc),
     fabricatedOn: fabricatedCitations(items.map((i) => i.on), doc),
+    notStatedRecall: notStatedRecall(items),
+    outcomes: outcomeCounts(items),
   };
 }

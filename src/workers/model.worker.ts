@@ -1,11 +1,17 @@
 // Model worker: owns the transformers.js pipelines (embeddings + Qwen3 generation).
 // NOT runtime-verified in the sandbox (needs a browser, WebGPU/WASM and weight downloads).
 import { webGpuUsable } from "../config/webgpu";
-import { pipeline, type TextGenerationPipeline } from "@huggingface/transformers";
+import { env, pipeline, type TextGenerationPipeline } from "@huggingface/transformers";
 import { embedTexts } from "../retrieval/embeddings";
 import type { WorkerRequest, WorkerResponse } from "./protocol";
 
 export const LLM_MODEL = "onnx-community/Qwen3-0.6B-ONNX-OPT";
+
+// Repeatability over speed: multi-threaded int8/q4 CPU kernels sum in a different order from run
+// to run, which changed retrieval and answers in the Node eval; one thread made runs identical.
+// The WASM backend is single-threaded anyway unless the page is cross-origin isolated; this
+// keeps it so if isolation is added later. (WebGPU repeatability is not verified.)
+if (env.backends.onnx.wasm) env.backends.onnx.wasm.numThreads = 1;
 
 let generator: Promise<TextGenerationPipeline> | null = null;
 

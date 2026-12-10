@@ -1,0 +1,183 @@
+{
+  "_note": "Questions on the bundled NASA Crew-9 example (Whisper transcript in public/examples/nasa-crew9.json, after the repetition-loop collapse). Gold IDs hand-labelled by the assistant against that transcript (12 answerable, 11 unanswerable); gold labels pending review. Held-out set: no threshold was tuned on it.",
+  "transcript": "../../public/examples/nasa-crew9.json",
+  "questions": [
+    {
+      "id": "nasa-01",
+      "question": "Why does the patch show the Draco constellation?",
+      "answerable": true,
+      "goldIds": [
+        "S-137",
+        "S-138"
+      ]
+    },
+    {
+      "id": "nasa-02",
+      "question": "What do the colors on the Crew-9 patch mean?",
+      "answerable": true,
+      "goldIds": [
+        "S-139",
+        "S-140",
+        "S-141",
+        "S-142"
+      ]
+    },
+    {
+      "id": "nasa-03",
+      "question": "What is the crew bringing that did not exist on the last mission?",
+      "answerable": true,
+      "goldIds": [
+        "S-043",
+        "S-044"
+      ]
+    },
+    {
+      "id": "nasa-04",
+      "question": "How many crew members can the station support as a steady state?",
+      "answerable": true,
+      "goldIds": [
+        "S-213"
+      ]
+    },
+    {
+      "id": "nasa-05",
+      "question": "Which cargo vehicles will visit the station?",
+      "answerable": true,
+      "goldIds": [
+        "S-097",
+        "S-098"
+      ]
+    },
+    {
+      "id": "nasa-06",
+      "question": "Who will be available for live shots on August 16th?",
+      "answerable": true,
+      "goldIds": [
+        "S-360",
+        "S-361"
+      ]
+    },
+    {
+      "id": "nasa-07",
+      "question": "How big was the town where Zena grew up?",
+      "answerable": true,
+      "goldIds": [
+        "S-345",
+        "S-346"
+      ]
+    },
+    {
+      "id": "nasa-08",
+      "question": "Who designed the Crew-9 patch?",
+      "answerable": true,
+      "goldIds": [
+        "S-132"
+      ]
+    },
+    {
+      "id": "nasa-09",
+      "question": "Who is the commander of Crew-9?",
+      "answerable": true,
+      "goldIds": [
+        "S-006",
+        "S-007"
+      ]
+    },
+    {
+      "id": "nasa-10",
+      "question": "Which effects of spaceflight are similar to aging?",
+      "answerable": true,
+      "goldIds": [
+        "S-082",
+        "S-083"
+      ]
+    },
+    {
+      "id": "nasa-11",
+      "question": "How is the inside of Soyuz different from Dragon?",
+      "answerable": true,
+      "goldIds": [
+        "S-329",
+        "S-330",
+        "S-331"
+      ]
+    },
+    {
+      "id": "nasa-12",
+      "question": "¿Qué significan los colores del parche de la misión?",
+      "answerable": true,
+      "goldIds": [
+        "S-139",
+        "S-140",
+        "S-141",
+        "S-142"
+      ]
+    },
+    {
+      "id": "nasa-13",
+      "question": "What is the capital of France?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-14",
+      "question": "Who won the 2022 World Cup?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-15",
+      "question": "What is the recipe for paella?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-16",
+      "question": "What is the exact launch date of Crew-9?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-17",
+      "question": "How much does the mission cost?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-18",
+      "question": "What food will the crew eat on the station?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-19",
+      "question": "Who is the NASA administrator?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-20",
+      "question": "Is there any mention of a medical emergency?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-21",
+      "question": "What did the crew say about the Moon landing?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-22",
+      "question": "What is the price of a Falcon 9 launch?",
+      "answerable": false,
+      "goldIds": []
+    },
+    {
+      "id": "nasa-23",
+      "question": "Which song did the crew listen to before launch?",
+      "answerable": false,
+      "goldIds": []
+    }
+  ]
+}

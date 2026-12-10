@@ -6,7 +6,10 @@
     "eval/run.ts",
     "eval/run-real.ts",
     "eval/wer/run.ts",
-    "eval/whisper/transcribe.ts"
+    "eval/whisper/transcribe.ts",
+    "eval/whisper/collapse-example.ts",
+    "eval/tune-verifier.ts",
+    "eval/summarize-runs.ts"
   ],
   "project": ["src/**/*.{ts,tsx}", "eval/**/*.ts"],
   "ignore": ["eval/register.mjs"],

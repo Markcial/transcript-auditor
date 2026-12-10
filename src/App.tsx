@@ -4,6 +4,7 @@ import { TEXT_LENGTH_CAP_WORDS } from "./config/limits";
 import type { ContentDoc } from "./domain/types";
 import type { MediaKind } from "./input/media-gate";
 import type { Progress } from "./media/transcriber";
+import type { SpokenLanguage } from "./media/whisper-options";
 import { normalize, type NormalizerInput } from "./normalize";
 import type { AnswerProvider, RetrieveFn } from "./qa/ask";
 import { onDownloadProgress } from "./workers/progress-bus";
@@ -43,6 +44,7 @@ export interface AppProps {
     kind: MediaKind,
     docId: string,
     onProgress?: (p: Progress) => void,
+    language?: SpokenLanguage,
   ) => Promise<ContentDoc>;
 }
 
@@ -108,11 +110,11 @@ export default function App({
 
   const onSubmit = (input: NormalizerInput) => void start(() => ({ doc: normalize(input, "user-doc") }));
 
-  const onMedia = (file: File, kind: MediaKind) =>
+  const onMedia = (file: File, kind: MediaKind, language: SpokenLanguage) =>
     void start(async () => {
       if (!transcribe) throw new Error("Audio and video are not available yet.");
       const src = URL.createObjectURL(file);
-      const doc = await transcribe(file, kind, "user-doc", setProgress);
+      const doc = await transcribe(file, kind, "user-doc", setProgress, language);
       return { doc, media: { src, kind } };
     });
 

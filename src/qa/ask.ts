@@ -1,7 +1,13 @@
 import type { ContentDoc, ModelAnswer, Retrieved, Segment, Verdict } from "../domain/types";
 import { ABSTENTION_THRESHOLD } from "../config/retrieval";
 import { detectLanguage } from "../lang/detect";
+import { foldText } from "../normalize/text-norm";
 import { verify } from "../verifier/verify";
+
+// Cache key for a question on a document: case, accents and punctuation do not matter.
+export function questionKey(doc: ContentDoc, question: string): string {
+  return `${doc.id}:${doc.normalizationVersion}:${foldText(question)}`;
+}
 
 export type Candidate = Pick<Segment, "id" | "speaker" | "text">;
 
@@ -41,7 +47,7 @@ export async function ask(
   }
 
   const ql = resolveQuestionLanguage(question, doc);
-  return verify({ output: parsed, retrieved, doc, questionLanguage: ql });
+  return verify({ output: parsed, retrieved, doc, questionLanguage: ql, question });
 }
 
 function resolveQuestionLanguage(question: string, doc: ContentDoc): "en" | "es" {

@@ -3,10 +3,13 @@
 // and the same assembler (whisperToDoc + detectLanguage) as src/media/transcriber.ts.
 //
 //   node --import ./eval/register.mjs eval/whisper/transcribe.ts <media file> --out <run.json>
-//        [--dtype fp32|q8] [--language en|es] [--doc <contentdoc.json> --id <doc id> --kind audio|video]
+//        [--dtype fp32|q8] [--language en|es] [--no-repeat-ngram N]
+//        [--doc <contentdoc.json> --id <doc id> --kind audio|video]
 //
-// Without --language this does what the app does today: transcriber.ts never passes a language,
-// and transformers.js then logs "No language specified - defaulting to English (en)".
+// The app now always passes the language the user picked. Without --language this reproduces
+// the old behaviour (no language: transformers.js logs "No language specified - defaulting to
+// English (en)" and translates Spanish). The repetition-loop collapse is applied in whisperToDoc,
+// so only --doc output has it; the raw chunks in --out are Whisper's own output.
 //
 // Differences from the browser, stated so nobody over-reads the numbers:
 // - Decoding: ffmpeg (-ac 1 -ar 16000, f32le) instead of Web Audio decodeAudioData +
@@ -17,7 +20,7 @@
 import { spawnSync } from "node:child_process";
 import { writeFileSync } from "node:fs";
 import { pipeline, type AutomaticSpeechRecognitionPipeline } from "@huggingface/transformers";
-import { WHISPER_MODEL, WHISPER_OPTIONS } from "../../src/media/whisper-options";
+import { WHISPER_MODEL, WHISPER_OPTIONS, whisperCallOptions } from "../../src/media/whisper-options";
 import { whisperToDoc, type WhisperChunk } from "../../src/normalize/whisper";
 import { detectLanguage } from "../../src/lang/detect";
 
@@ -59,10 +62,12 @@ async function main(): Promise<void> {
     dtype,
   })) as AutomaticSpeechRecognitionPipeline;
   const t2 = Date.now();
-  const out = (await asr(pcm, {
-    ...WHISPER_OPTIONS,
-    ...(language ? { language } : {}),
-  } as Record<string, unknown>)) as {
+  // Without --language this reproduces the OLD app behaviour (no language => decoded as English).
+  const base = language ? whisperCallOptions(language) : WHISPER_OPTIONS;
+  // Experiment knob: --no-repeat-ngram N overrides the decoder's no_repeat_ngram_size.
+  const nr = arg("--no-repeat-ngram");
+  const call = nr !== undefined ? { ...base, no_repeat_ngram_size: Number(nr) } : base;
+  const out = (await asr(pcm, call as Record<string, unknown>)) as {
     chunks?: WhisperChunk[];
     text?: string;
   };
@@ -77,7 +82,8 @@ async function main(): Promise<void> {
   const run = {
     model: WHISPER_MODEL,
     dtype,
-    language: language ?? "not set (app default)",
+    language: language ?? "not set (old app behaviour)",
+    callOptions: call,
     device: "cpu (onnxruntime-node)",
     options: WHISPER_OPTIONS,
     audioDurationSec: Math.round(durationSec * 10) / 10,

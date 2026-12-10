@@ -1,3 +1,4 @@
+import type { SpokenLanguage } from "../media/whisper-options";
 import type { WhisperChunk } from "../normalize/whisper";
 import { emitDownloadProgress } from "./progress-bus";
 import type { WhisperRequest, WhisperResponse } from "./whisper-protocol";
@@ -39,7 +40,7 @@ function getWorker(): Worker {
 
 export function transcribeViaWorker(
   pcm: Float32Array,
-  opts: { language?: "en" | "es"; onProgress?: (fraction: number) => void } = {},
+  opts: { language: SpokenLanguage; onProgress?: (fraction: number) => void },
 ): Promise<WhisperChunk[]> {
   const id = nextId++;
   return new Promise((resolve, reject) => {
@@ -48,7 +49,7 @@ export function transcribeViaWorker(
       id,
       type: "transcribe",
       pcm,
-      ...(opts.language ? { language: opts.language } : {}),
+      language: opts.language,
     };
     getWorker().postMessage(req);
   });

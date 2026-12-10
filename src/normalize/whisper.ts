@@ -1,5 +1,6 @@
 import type { ContentDoc, Segment } from "../domain/types";
 import { NORMALIZATION_VERSION } from "./plain";
+import { collapseRepeats } from "./repetition";
 
 // One Whisper timestamped chunk. `timestamp` is [startSec, endSec]; the end can be null
 // for a dangling final chunk.
@@ -8,7 +9,9 @@ export interface WhisperChunk {
   timestamp: [number, number | null];
 }
 
-// Assemble Whisper output into a timed ContentDoc. No speakers; evidence is the chunk text verbatim after trimming.
+// Assemble Whisper output into a timed ContentDoc. No speakers; evidence is the chunk text verbatim
+// after trimming, except that Whisper repetition loops are collapsed to one copy first
+// (normalize/repetition.ts).
 export function whisperToDoc(
   chunks: WhisperChunk[],
   docId: string,
@@ -16,7 +19,7 @@ export function whisperToDoc(
 ): ContentDoc {
   const segments: Segment[] = [];
   let n = 0;
-  for (const chunk of chunks) {
+  for (const chunk of collapseRepeats(chunks).chunks) {
     const text = chunk.text.trim();
     const [startSec, endSec] = chunk.timestamp;
     if (text === "" || endSec === null) continue;
