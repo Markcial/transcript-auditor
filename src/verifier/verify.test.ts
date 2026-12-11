@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { verify } from "./verify";
+import { DEFAULT_POLICY, verify, type VerifierPolicy } from "./verify";
 import type { ContentDoc, ModelAnswer, Retrieved, Segment } from "../domain/types";
 
 function seg(id: string, text: string): Segment {
@@ -34,8 +34,11 @@ const RETRIEVED: Retrieved[] = SEGMENTS.slice(0, 8).map((s, i) => ({
   denseRank: i,
 }));
 
-function run(output: ModelAnswer, questionLanguage: "en" | "es" = "en") {
-  return verify({ output, retrieved: RETRIEVED, doc: DOC, questionLanguage });
+// The original checks are tested in isolation, with the strict (grounding/relevance) checks off.
+const OFF: VerifierPolicy = { groundingMin: null, relevanceMinCosine: null };
+
+function run(output: ModelAnswer, questionLanguage: "en" | "es" = "en", policy: VerifierPolicy = OFF) {
+  return verify({ output, retrieved: RETRIEVED, doc: DOC, questionLanguage, policy });
 }
 
 describe("verifier", () => {
@@ -98,5 +101,66 @@ describe("verifier", () => {
   it("no valid fragment remains => not_stated no_valid_evidence", () => {
     const v = run({ ids: ["S-009"], answer: "Something about Berlin." });
     expect(v).toEqual({ kind: "not_stated", reason: "no_valid_evidence" });
+  });
+});
+
+describe("strict verifier (default policy)", () => {
+  const strict = (output: ModelAnswer, q: "en" | "es" = "en", p: VerifierPolicy = DEFAULT_POLICY) =>
+    run(output, q, p);
+
+  it("a grounded answer is still answered", () => {
+    expect(strict({ ids: ["S-001"], answer: "The Apollo 11 launch was in 1969." }).kind).toBe("answered");
+    // Short answers with no content words are left to the other checks.
+    expect(strict({ ids: ["S-004"], answer: "3.5" }).kind).toBe("answered");
+  });
+
+  it("an answer whose words are not in the cited segment => not_stated unsupported", () => {
+    const v = strict({ ids: ["S-003"], answer: "Paella is a rice dish with onions and garlic." });
+    expect(v).toEqual({ kind: "not_stated", reason: "unsupported" });
+  });
+
+  it("words echoed from the question are not judged", () => {
+    const out: ModelAnswer = { ids: ["S-004"], answer: "The budget for the marine biology research project at the coastal station was 3.5 million dollars." };
+    const ask = (question: string) =>
+      verify({ output: out, retrieved: RETRIEVED, doc: DOC, questionLanguage: "en", question, policy: DEFAULT_POLICY });
+    expect(ask("What was the budget for the marine biology research project at the coastal station?").kind).toBe("answered");
+    expect(ask("How much money was there?")).toEqual({ kind: "not_stated", reason: "unsupported" });
+  });
+
+  it("a refusal written as a sentence => not_stated model_declined", () => {
+    for (const answer of [
+      "The mission cost is not mentioned in the provided segments.",
+      "The segments don't specify the launch date.",
+      "El coste no se menciona en los segmentos.",
+      "No hay información sobre eso.",
+    ]) {
+      expect(strict({ ids: ["S-001"], answer }, answer.startsWith("The") ? "en" : "es")).toEqual({
+        kind: "not_stated",
+        reason: "model_declined",
+      });
+    }
+  });
+
+  it("a grounded answer with an unsupported number stays unverified (fragments shown)", () => {
+    const v = strict({ ids: ["S-001"], answer: "The Apollo launch happened in 1972 from Florida." });
+    expect(v.kind).toBe("unverified");
+  });
+
+  it("grounding is skipped when the question is in another language than the transcript", () => {
+    const v = strict({ ids: ["S-002"], answer: "Ella estudió biología marina durante muchos años." }, "es");
+    expect(v.kind).toBe("answered");
+  });
+
+  it("relevance: below the cosine floor => not_stated unsupported; no cosine => check skipped", () => {
+    const withCos = RETRIEVED.map((r, i) => ({ ...r, cosine: i === 0 ? 0.6 : 0.9 }));
+    const p: VerifierPolicy = { groundingMin: null, relevanceMinCosine: 0.8 };
+    const out: ModelAnswer = { ids: ["S-001"], answer: "The Apollo 11 launch was in 1969." };
+    expect(verify({ output: out, retrieved: withCos, doc: DOC, questionLanguage: "en", policy: p })).toEqual({
+      kind: "not_stated",
+      reason: "unsupported",
+    });
+    expect(verify({ output: out, retrieved: RETRIEVED, doc: DOC, questionLanguage: "en", policy: p }).kind).toBe(
+      "answered",
+    );
   });
 });

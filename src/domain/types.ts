@@ -35,6 +35,8 @@ export interface Retrieved {
   score: number;
   bm25Rank: number;
   denseRank: number;
+  // Dense cosine between the question and this segment, when the retriever computed it.
+  cosine?: number;
 }
 
 export type VerifierCheck =
@@ -42,12 +44,21 @@ export type VerifierCheck =
   | "max_3_ids"
   | "answer_present_iff_ids"
   | "numbers_dates_names_supported"
-  | "answer_language_matches";
+  | "answer_language_matches"
+  | "answer_grounded"
+  | "question_relevant";
 
 export type Verdict =
   | { kind: "answered"; answer: string; evidence: Evidence[] }
   | {
       kind: "not_stated";
-      reason: "model" | "below_threshold" | "malformed_twice" | "empty_ids" | "no_valid_evidence";
+      reason:
+        | "model"
+        | "model_declined"
+        | "below_threshold"
+        | "malformed_twice"
+        | "empty_ids"
+        | "no_valid_evidence"
+        | "unsupported";
     }
   | { kind: "unverified"; evidence: Evidence[]; failedChecks: VerifierCheck[] };

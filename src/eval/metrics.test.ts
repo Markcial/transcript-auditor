@@ -3,6 +3,8 @@ import {
   abstentionScores,
   computeReport,
   fabricatedCitations,
+  notStatedRecall,
+  outcomeCounts,
   overclaimRate,
   segmentScores,
   shownFromModel,
@@ -103,7 +105,7 @@ describe("adapters", () => {
   it("shownFromModel treats null / null answer as abstain", () => {
     expect(shownFromModel(null).asserted).toBe(false);
     expect(shownFromModel({ ids: [], answer: null }).asserted).toBe(false);
-    expect(shownFromModel({ ids: ["S-1"], answer: "x" })).toEqual(ans("S-1"));
+    expect(shownFromModel({ ids: ["S-1"], answer: "x" })).toEqual({ ...ans("S-1"), kind: "answered" });
   });
   it("shownFromVerdict: answered asserts with evidence text; others do not", () => {
     const answered: Verdict = {
@@ -111,9 +113,50 @@ describe("adapters", () => {
       answer: "x",
       evidence: [{ segmentId: "S-1", locator: { kind: "offset", startChar: 0, endChar: 1 }, text: "T", speaker: null }],
     };
-    expect(shownFromVerdict(answered)).toEqual({ asserted: true, cited: [{ segmentId: "S-1", text: "T" }] });
+    expect(shownFromVerdict(answered)).toEqual({
+      asserted: true,
+      cited: [{ segmentId: "S-1", text: "T" }],
+      kind: "answered",
+    });
     expect(shownFromVerdict({ kind: "not_stated", reason: "model" }).asserted).toBe(false);
     const unv = shownFromVerdict({ kind: "unverified", evidence: [], failedChecks: ["max_3_ids"] });
     expect(unv.asserted).toBe(false);
+    expect(unv.kind).toBe("unverified");
+  });
+});
+
+describe("strict abstention and outcomes", () => {
+  const notStated: Shown = { asserted: false, cited: [], kind: "not_stated" };
+  const unverified: Shown = { asserted: false, cited: [], kind: "unverified" };
+  const item = (answerable: boolean, on: Shown, goldIds: string[] = answerable ? ["S-1"] : []): EvalItem => ({
+    id: "q",
+    answerable,
+    goldIds,
+    off: on,
+    on,
+  });
+
+  it("notStatedRecall does not count unverified as an abstention", () => {
+    const items = [item(false, notStated), item(false, unverified), item(false, ans("S-2")), item(true, notStated)];
+    expect(notStatedRecall(items)).toBeCloseTo(1 / 3);
+    // The lenient metric still counts both.
+    expect(abstentionScores(items, "on").recall).toBeCloseTo(2 / 3);
+    expect(notStatedRecall([item(true, notStated)])).toBeNull();
+  });
+
+  it("outcomeCounts splits answerable and unanswerable questions by verdict", () => {
+    const items = [
+      item(true, { ...ans("S-1"), kind: "answered" }),
+      item(true, { ...ans("S-7"), kind: "answered" }),
+      item(true, unverified),
+      item(true, notStated),
+      item(false, notStated),
+      item(false, unverified),
+      item(false, { ...ans("S-3"), kind: "answered" }),
+    ];
+    expect(outcomeCounts(items)).toEqual({
+      answerable: { correct: 1, wrongEvidence: 1, unverified: 1, notStated: 1 },
+      unanswerable: { notStated: 1, unverified: 1, answered: 1 },
+    });
   });
 });

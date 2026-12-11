@@ -1,6 +1,6 @@
 # Whisper word error rate (WER)
 
-Measures the app's speech-recognition path against published human references. Eval only:
+Measures the app's speech-recognition path against published human references. The tables up to "What the numbers say" describe `main` before the language fix; see "After the fix". Eval only:
 neither recording is a web example. **Nothing here changes the README eval tables.**
 
 - Model and call: `onnx-community/whisper-base_timestamped`, transformers.js 4.3.2,
@@ -50,6 +50,31 @@ Secondary Spanish reference (the official subtitle file, provenance not stated):
    Comunicación"): false starts, interjections and the closing "Lo dejamos aquí" are missing, so
    the Spanish WER is an **upper bound**. The English reference is the Commons subtitle file with
    speaker labels, close to verbatim.
+
+## After the fix (measured 2026-12-10, this branch)
+
+The app now always passes the language the user picks (EN/ES picker on the entry page; default:
+the first English or Spanish browser language), and Whisper repetition loops are collapsed before
+they become segments (`src/normalize/repetition.ts`, applied in `whisperToDoc`). fp32, Node CPU,
+same references and normalization as above. Whisper fp32 on CPU gave identical output on repeat
+(the `es` run matched the earlier one word for word).
+
+| Item | Before (app on `main`) | After: language passed, raw Whisper | **After: what the app stores (loops collapsed)** |
+|---|---|---|---|
+| EN · Obama & Bill Nye | 9.1% | 9.1% | **9.1%** (no loop) |
+| ES · La Moncloa (primary ref) | 95.6% (translated to English) | 31.6% | **15.9%** |
+| ES · La Moncloa (subtitle ref) | 95.6% | 32.0% | **16.3%** |
+| ES · La Moncloa, q8 (WASM default) | 105.0% | 39.4% | 34.5% |
+
+- The collapse removed the 454-word "de la" loop at 9:04; nothing else in the EN file changed.
+- **NASA Crew-9 loop (24:42–25:05):** raw Whisper still produces it (20 copies of "I'm going to go
+  back to the meeting" plus "the building and" ×8 at 18:38). After the collapse the transcript has
+  one copy of each; the bundled example went from 383 to 363 segments. The words actually spoken
+  in that stretch (a reporter's question) were never transcribed and are not recovered.
+- The bundled European Parliament example also had a loop ("I'm sorry," ×109 at 17:42), now collapsed.
+- Raw numbers: `results-after.json` (written by `eval/wer/run.ts` over the after runs).
+- Tried and **rejected**: decoder `no_repeat_ngram_size: 3`. It avoided the ES loop (17.1%) but
+  made English worse (9.1% → 12.7%) and Spanish worse than the collapse (17.1% vs 15.9%).
 
 ## Items, sources and licences
 

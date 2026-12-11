@@ -1,7 +1,7 @@
 import type { ContentDoc, Retrieved } from "../domain/types";
 import { idbGet, idbSet } from "../storage/idb";
 import { buildBm25, rankBm25, type Bm25Index } from "./bm25";
-import { rankByCosine } from "./dense";
+import { scoreByCosine } from "./dense";
 import { reciprocalRankFusion } from "./fuse";
 
 export type IndexHandle = string;
@@ -56,8 +56,14 @@ export function createRetriever(embed: EmbedFn): Retriever {
         .filter((h) => h.score > 0)
         .map((h) => h.segmentId);
       const [qv] = await embed([query]);
-      const denseRanked = qv ? rankByCosine(idx.ids, idx.vectors, qv) : [];
-      return reciprocalRankFusion(bm25Ranked, denseRanked).slice(0, k);
+      const dense = qv ? scoreByCosine(idx.ids, idx.vectors, qv) : [];
+      const cos = new Map(dense.map((d) => [d.id, d.score]));
+      return reciprocalRankFusion(
+        bm25Ranked,
+        dense.map((d) => d.id),
+      )
+        .slice(0, k)
+        .map((r) => (cos.has(r.segmentId) ? { ...r, cosine: cos.get(r.segmentId)! } : r));
     },
   };
 }

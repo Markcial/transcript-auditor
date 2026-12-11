@@ -1,12 +1,13 @@
 // postMessage protocol between the main thread and the SEPARATE Whisper worker,
 // kept independent of the generation/embeddings model worker.
+import type { SpokenLanguage } from "../media/whisper-options";
 import type { WhisperChunk } from "../normalize/whisper";
 
 export type WhisperRequest = {
   id: number;
   type: "transcribe";
   pcm: Float32Array;
-  language?: "en" | "es";
+  language: SpokenLanguage;
 };
 
 export type WhisperResponse =

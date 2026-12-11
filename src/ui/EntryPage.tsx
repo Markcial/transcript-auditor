@@ -1,13 +1,14 @@
 import { useState, type ChangeEvent, type DragEvent } from "react";
 import { gateInput, detectInputKind } from "../input/gate";
 import { detectMediaKind, type MediaKind } from "../input/media-gate";
+import { defaultSpokenLanguage, type SpokenLanguage } from "../media/whisper-options";
 import type { NormalizerInput } from "../normalize";
 import { LocalityNotice } from "./LocalityNotice";
 
 export interface EntryPageProps {
   onSubmit: (input: NormalizerInput) => void;
   /** Handles an uploaded audio/video file. */
-  onMedia?: (file: File, kind: MediaKind) => void;
+  onMedia?: (file: File, kind: MediaKind, language: SpokenLanguage) => void;
   /** Opens the examples gallery; shown only when examples are available. */
   onShowExamples?: () => void;
   /** Word cap passed to gateInput; null = not enforced. */
@@ -17,6 +18,9 @@ export interface EntryPageProps {
 export function EntryPage({ onSubmit, onMedia, onShowExamples, cap }: EntryPageProps) {
   const [text, setText] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [spoken, setSpoken] = useState<SpokenLanguage>(() =>
+    defaultSpokenLanguage(typeof navigator === "undefined" ? [] : navigator.languages ?? [navigator.language]),
+  );
 
   function submit(filename: string, content: string) {
     const input: NormalizerInput = { kind: detectInputKind(filename, content), content };
@@ -38,7 +42,7 @@ export function EntryPage({ onSubmit, onMedia, onShowExamples, cap }: EntryPageP
         return;
       }
       setError(null);
-      onMedia(file, media);
+      onMedia(file, media, spoken);
       return;
     }
     try {
@@ -83,6 +87,18 @@ export function EntryPage({ onSubmit, onMedia, onShowExamples, cap }: EntryPageP
           </label>
           <span className="file-hint">.txt, .vtt, .srt, audio or video — or drop it above</span>
         </div>
+        {onMedia && (
+          <div className="file-row">
+            <label className="lang-pick">
+              Spoken language (audio and video)
+              <select value={spoken} onChange={(e) => setSpoken(e.target.value === "es" ? "es" : "en")}>
+                <option value="en">English</option>
+                <option value="es">Español</option>
+              </select>
+            </label>
+            <span className="file-hint">Tells the speech model what to expect, so Spanish is not translated.</span>
+          </div>
+        )}
       </div>
       {error !== null && <p role="alert">{error}</p>}
       <div className="entry-actions">

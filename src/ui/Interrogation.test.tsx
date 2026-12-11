@@ -36,6 +36,16 @@ describe("Interrogation", () => {
     expect(marked[0]!.getAttribute("data-segment-id")).toBe("S-002");
   });
 
+  it("asking the same question again reuses the first verdict (no second model call)", async () => {
+    const answer = vi.fn(llm.answer);
+    render(<Interrogation doc={doc} retrieve={retrieve} llm={{ answer }} />);
+    askQ("What is the budget?");
+    expect(await screen.findByText("The budget is 50,000 euros.")).toBeTruthy();
+    askQ("what is the BUDGET");
+    expect(await screen.findByText("The budget is 50,000 euros.")).toBeTruthy();
+    expect(answer).toHaveBeenCalledTimes(1);
+  });
+
   it("shows not stated when retrieval is empty", async () => {
     render(<Interrogation doc={doc} retrieve={async () => []} llm={llm} />);
     askQ("Who won the world cup?");

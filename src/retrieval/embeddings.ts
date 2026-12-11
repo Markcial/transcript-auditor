@@ -7,6 +7,14 @@ import { pipeline, type FeatureExtractionPipeline } from "@huggingface/transform
 export const EMBEDDING_MODEL = "onnx-community/granite-embedding-97m-multilingual-r2-ONNX";
 const BATCH = 16;
 
+// Weight file. NOT "q8": that resolves to the signed-int8 export (model_quantized.onnx), which on
+// onnxruntime CPU gave different vectors on repeated calls with the same input, even with one
+// thread, and was far from the fp32 model (mean cosine 0.87, worst 0.31 on the EN eval
+// transcript). The uint8 export is the same size (98 MB), gave bit-identical vectors across calls
+// and processes, and stays close to fp32 (mean cosine 0.96, worst 0.94). Measured in Node; the
+// browser backends are not measured. See eval/README.md.
+export const EMBEDDING_DTYPE = "uint8" as const;
+
 export type ProgressCb = (ev: { status?: string; progress?: number }) => void;
 
 let extractor: Promise<FeatureExtractionPipeline> | null = null;
@@ -14,7 +22,7 @@ let extractor: Promise<FeatureExtractionPipeline> | null = null;
 function load(onProgress?: ProgressCb): Promise<FeatureExtractionPipeline> {
   extractor ??= (async () => {
     const hasWebGpu = await webGpuUsable();
-    const opts = { dtype: "q8" as const, ...(onProgress ? { progress_callback: onProgress } : {}) };
+    const opts = { dtype: EMBEDDING_DTYPE, ...(onProgress ? { progress_callback: onProgress } : {}) };
     const make = (device: "webgpu" | "wasm") =>
       pipeline("feature-extraction", EMBEDDING_MODEL, { ...opts, device });
     try {

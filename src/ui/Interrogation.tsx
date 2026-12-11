@@ -1,8 +1,8 @@
-import { useMemo, useState, type FormEvent } from "react";
+import { useMemo, useRef, useState, type FormEvent } from "react";
 import { buildCard } from "../card/build";
 import type { ContentDoc, Locator, Verdict } from "../domain/types";
 import type { Media } from "../app-types";
-import { ask, type AnswerProvider, type RetrieveFn } from "../qa/ask";
+import { ask, questionKey, type AnswerProvider, type RetrieveFn } from "../qa/ask";
 import { Answer } from "./Answer";
 import { Card } from "./Card";
 import { ContentPane } from "./ContentPane";
@@ -23,15 +23,26 @@ export function Interrogation({ doc, retrieve, llm, media }: InterrogationProps)
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // Same question on the same content => same verdict, even where the backend is not repeatable.
+  const answered = useRef(new Map<string, Verdict>());
 
   async function onAsk(e: FormEvent) {
     e.preventDefault();
     const q = question.trim();
     if (q === "" || busy) return;
+    const key = questionKey(doc, q);
+    const cached = answered.current.get(key);
+    if (cached) {
+      setError(null);
+      setVerdict(cached);
+      return;
+    }
     setBusy(true);
     setError(null);
     try {
-      setVerdict(await ask(q, doc, retrieve, llm));
+      const v = await ask(q, doc, retrieve, llm);
+      answered.current.set(key, v);
+      setVerdict(v);
     } catch (err) {
       setVerdict(null);
       setError(err instanceof Error ? err.message : String(err));

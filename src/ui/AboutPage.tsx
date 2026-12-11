@@ -12,7 +12,7 @@ const PIPELINE = [
 ] as const;
 
 const MODELS = [
-  ["Embeddings", "granite-embedding-97m (int8)", "~98 MB"],
+  ["Embeddings", "granite-embedding-97m (uint8)", "~98 MB"],
   ["Answers", "Qwen3-0.6B (q4)", "~355 MB"],
   ["Transcription", "whisper-base", "~92 MB"],
 ] as const;

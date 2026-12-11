@@ -65,7 +65,7 @@ Downloaded from Hugging Face on the first visit only. The onnxruntime-web WASM r
 
 | Role | Model | Size |
 |---|---|---|
-| Embeddings | `granite-embedding-97m-multilingual-r2-ONNX` (int8) | ~98 MB |
+| Embeddings | `granite-embedding-97m-multilingual-r2-ONNX` (uint8) | ~98 MB |
 | Generation | `Qwen3-0.6B-ONNX-OPT` (q4 / q4f16) | ~355 MB |
 | Transcription | `whisper-base_timestamped` | ~92 MB |
 
@@ -107,14 +107,31 @@ E2E_BASE_PATH=/transcript-auditor/ npm run e2e
 
 ## 📏 Evaluation
 
-[`eval/README.md`](eval/README.md) describes a small synthetic English and Spanish set (36 questions, about 30% unanswerable). It measures how often the app asserts an answer it should not (overclaim rate, verifier off against on), abstention, segment precision and recall, and fabricated citations. Fabricated citations were 0 in every run, by construction.
+Measured with the real models on Node CPU (granite uint8 + Qwen3-0.6B q4, greedy decoding), **3 runs per
+configuration**; after this change, all 3 runs gave identical results. Small sets: 24 + 12 synthetic
+questions (English/Spanish, used to tune the verifier threshold, so in-sample) and 23 questions on the
+NASA example (**held out**; gold labels pending review). Full tables, before/after and method:
+[`eval/README.md`](eval/README.md).
 
-> **Pending re-measurement.** Later runs of the same harness did not reproduce the earlier overclaim and abstention figures, so none are quoted here. They will be published once the eval is re-run and made repeatable. Whisper word error rates for English and Spanish are in [`eval/wer/README.md`](eval/wer/README.md).
+| Held-out NASA set (23 questions, 11 unanswerable) | Before | After |
+|---|---|---|
+| Unanswerable questions answered "Not stated" | 9% (0–18%) | 82% (9/11) |
+| Overclaim rate, verifier on | 70% (64–80%) | 30% (3/10) |
+| Answerable questions answered correctly | 4 of 12 (3–5) | 7 of 12 |
+| Answerable questions wrongly "Not stated" | 0.3 | 2 |
+| Same answer in every run | 0 of 23 | 23 of 23 |
+
+- **Fabricated citations: 0**, before and after: evidence is always an exact stored segment.
+- **Whisper:** Spanish audio is now transcribed instead of translated (word error rate 95.6% → 15.9%
+  on a 17-minute press conference); English unchanged at 9.1% ([`eval/wer/README.md`](eval/wer/README.md)).
+- **Limitations:** a 0.6B model still gives some confident wrong answers that reuse the transcript's
+  words; the verifier checks words, numbers and names, not meaning. Some answerable questions now get
+  "Not stated" (2 of 12 on NASA). Only Node CPU was measured; browser backends were not.
 
 ## ⚠️ Known limits
 
 - 🎮 **The answer model needs WebGPU.** Embeddings and transcription fall back to WASM on the CPU, but the Qwen3 q4 build does not run on the WASM backend (checked in Chromium without a GPU adapter: `GatherBlockQuantized` is not implemented). Use a browser with WebGPU.
-- 🇪🇸 **Spanish audio and video are transcribed without a language hint**, so Whisper may translate them into English. Spanish text and subtitle files are not affected. The measurements are in [`eval/wer/README.md`](eval/wer/README.md).
+- 🇪🇸 **Audio and video are transcribed in the spoken language picked on the entry page** (English or Spanish), which Whisper is told, so Spanish is transcribed rather than translated. Pick it before uploading; a wrong choice degrades the transcript. The measurements are in [`eval/wer/README.md`](eval/wer/README.md).
 - 🧾 The answer sentence is written by a 0.6B model. The verifier checks its numbers, dates and names but **not its meaning**, so a sentence can still misread a real citation.
 - 🔢 Number words ("twenty") against digits ("20") are reported as a check failure, not silently matched.
 - 🏷️ Proper-noun detection is heuristic and weak on ALL-CAPS subtitles.

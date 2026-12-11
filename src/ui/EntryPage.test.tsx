@@ -57,4 +57,18 @@ describe("EntryPage", () => {
       expect(onSubmit).toHaveBeenCalledWith({ kind: "plain", content: "Hello from a file" }),
     );
   });
+
+  it("passes the picked spoken language with an uploaded audio file", async () => {
+    const onMedia = vi.fn();
+    render(<EntryPage onSubmit={() => {}} onMedia={onMedia} cap={null} />);
+    fireEvent.change(screen.getByRole("combobox", { name: /spoken language/i }), { target: { value: "es" } });
+    const file = new File(["x"], "rueda.mp3", { type: "audio/mpeg" });
+    fireEvent.change(document.querySelector('input[type="file"]')!, { target: { files: [file] } });
+    await vi.waitFor(() => expect(onMedia).toHaveBeenCalledWith(file, "audio", "es"));
+  });
+
+  it("hides the spoken-language picker when media is not supported", () => {
+    render(<EntryPage onSubmit={() => {}} cap={null} />);
+    expect(screen.queryByRole("combobox", { name: /spoken language/i })).toBeNull();
+  });
 });
